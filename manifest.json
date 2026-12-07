@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "bn": {
+    "pools": {
+      "cdp": 1,
+      "bengali": 1,
+      "english": 1,
+      "math": 1,
+      "evs": 1
+    },
+    "sets": {
+      "1": 1
+    }
+  },
+  "en": {
+    "pools": {
+      "cdp": 1,
+      "bengali": 1,
+      "english": 1,
+      "math": 1,
+      "evs": 1
+    },
+    "sets": {}
+  }
+}
