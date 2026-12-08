@@ -1,0 +1,140 @@
+name: Auto Update manifest.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "bn/**"
+      - "en/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Update manifest.json
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, subprocess
+          from pathlib import Path
+
+          SUBJECTS = ["cdp", "bengali", "english", "math", "evs"]
+          SET_RE = re.compile(r"^set(\d+)\.txt$", re.IGNORECASE)
+          manifest_path = Path("manifest.json")
+
+          if manifest_path.exists():
+              try:
+                  old = json.loads(manifest_path.read_text(encoding="utf-8"))
+              except Exception:
+                  old = {}
+          else:
+              old = {}
+
+          changed = set()
+          before = os.environ.get("BEFORE_SHA", "")
+          current = os.environ.get("CURRENT_SHA", "")
+          if before and current and set(before) != {"0"}:
+              res = subprocess.run(
+                  ["git", "diff", "--name-only", before, current],
+                  capture_output=True,
+                  text=True,
+              )
+              if res.returncode == 0:
+                  changed = {line.strip() for line in res.stdout.splitlines() if line.strip()}
+
+          new_manifest = {"version": int(old.get("version", 0))}
+
+          for med in ("bn", "en"):
+              old_med = old.get(med, {}) if isinstance(old.get(med), dict) else {}
+              old_pools = old_med.get("pools", {}) if isinstance(old_med.get("pools"), dict) else {}
+              old_sets = old_med.get("sets", {}) if isinstance(old_med.get("sets"), dict) else {}
+
+              # 1) Subject pools
+              pools = {}
+              for subj in SUBJECTS:
+                  rel = f"{med}/{subj}.txt"
+                  p = Path(rel)
+                  prev = int(old_pools.get(subj, 0)) if str(old_pools.get(subj, 0)).isdigit() else 0
+                  if p.is_file() and p.stat().st_size > 0:
+                      if prev <= 0:
+                          pools[subj] = 1
+                      elif rel in changed:
+                          pools[subj] = prev + 1
+                      else:
+                          pools[subj] = prev
+                  else:
+                      pools[subj] = 0
+
+              # 2) Curated 150-mark sets (sets/set1.txt, set2.txt ...)
+              sets = {}
+              sets_dir = Path(med) / "sets"
+              if sets_dir.is_dir():
+                  found_nums = []
+                  for f in sets_dir.iterdir():
+                      m = SET_RE.match(f.name)
+                      if m and f.is_file() and f.stat().st_size > 0:
+                          found_nums.append((int(m.group(1)), f.name))
+                  for num, fname in sorted(found_nums):
+                      key = str(num)
+                      rel = f"{med}/sets/{fname}"
+                      prev = int(old_sets.get(key, 0)) if str(old_sets.get(key, 0)).isdigit() else 0
+                      if prev <= 0:
+                          sets[key] = 1
+                      elif rel in changed:
+                          sets[key] = prev + 1
+                      else:
+                          sets[key] = prev
+
+              # 3) Optional quick revision notes.txt
+              notes_rel = f"{med}/notes.txt"
+              notes_p = Path(notes_rel)
+              prev_notes = int(old_med.get("notes", 0)) if str(old_med.get("notes", 0)).isdigit() else 0
+              if notes_p.is_file() and notes_p.stat().st_size > 0:
+                  if prev_notes <= 0:
+                      notes_ver = 1
+                  elif notes_rel in changed:
+                      notes_ver = prev_notes + 1
+                  else:
+                      notes_ver = prev_notes
+              else:
+                  notes_ver = 0
+
+              new_manifest[med] = {
+                  "pools": pools,
+                  "sets": sets,
+                  "notes": notes_ver,
+              }
+
+          old_body = {k: old.get(k) for k in ("bn", "en")}
+          new_body = {k: new_manifest.get(k) for k in ("bn", "en")}
+          if old_body != new_body or not manifest_path.exists():
+              new_manifest["version"] = int(old.get("version", 0)) + 1
+              manifest_path.write_text(json.dumps(new_manifest, indent=2) + "\n", encoding="utf-8")
+              print("Updated manifest.json to version", new_manifest["version"])
+          else:
+              print("No manifest changes needed.")
+          EOF
+
+      - name: Commit updated manifest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain manifest.json)" ]; then
+            git add manifest.json
+            git commit -m "Auto-update manifest.json [skip ci]"
+            git push
+          else
+            echo "manifest.json already up to date."
+          fi
