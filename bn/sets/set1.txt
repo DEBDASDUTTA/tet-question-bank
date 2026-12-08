@@ -1,0 +1,1509 @@
+SUBJECT: cdp
+ID: SET1_CDP_01
+T: piaget
+Q: জ্যাঁ পিয়াজের প্রজ্ঞামূলক বিকাশের কোন স্তরে শিশুর মধ্যে 'বস্তুর স্থায়িত্ব' (Object Permanence) ধারণাটি গড়ে ওঠে?
+A: প্রাক-সক্রিয়তা স্তর
+B: সংবেদন-সঞ্চালন স্তর
+C: মূর্ত সক্রিয়তা স্তর
+D: যৌক্তিক সক্রিয়তা স্তর
+ANS: B
+EXP: সংবেদন-সঞ্চালন স্তরে (০–২ বছর) শিশুরা বুঝতে শেখে যে কোনো বস্তু চোখের আড়ালে গেলেও তার অস্তিত্ব নষ্ট হয় না।
+---
+ID: SET1_CDP_02
+T: vygotsky
+Q: ভাইগটস্কির সামাজিক নির্মিতিবাদ তত্ত্ব অনুসারে, একজন শিক্ষার্থী একা যতটা করতে পারে এবং দক্ষ ব্যক্তির সহায়তায় যতটা করতে পারে—তার মধ্যবর্তী ব্যবধানকে কী বলে?
+A: স্কিমা (Schema)
+B: নৈকট্য বিকাশের সীমা (ZPD)
+C: সহযোজন (Accommodation)
+D: আত্মীকরণ (Assimilation)
+ANS: B
+EXP: ভাইগটস্কি শিক্ষার্থীর নিজস্ব ক্ষমতা এবং সহায়তাসহ সম্ভাব্য ক্ষমতার মধ্যবর্তী ক্ষেত্রটিকে Zone of Proximal Development (ZPD) বলেছেন।
+---
+ID: SET1_CDP_03
+T: kohlberg
+Q: কোহলবার্গের নৈতিক বিকাশের কোন পর্যায়ে শিশুরা 'ভালো ছেলে / ভালো মেয়ে' (Good boy–Nice girl) হিসেবে সমাজের প্রশংসা পাওয়ার জন্য নিয়ম মেনে চলে?
+A: প্রাক-প্রথাগত পর্যায়
+B: প্রথাগত পর্যায়
+C: উত্তর-প্রথাগত পর্যায়
+D: সংবেদন-সঞ্চালন পর্যায়
+ANS: B
+EXP: প্রথাগত পর্যায়ের (Conventional Level) তৃতীয় স্তরে অন্যের অনুমোদন ও সামাজিক প্রশংসা লাভের উদ্দেশ্যে নৈতিক আচরণ করা হয়।
+---
+ID: SET1_CDP_04
+T: erikson
+Q: এরিকসনের মনোসামাজিক বিকাশ তত্ত্ব অনুসারে, কৈশোরকালে (১২–১৮ বছর) শিক্ষার্থীর প্রধান সংকট কোনটি?
+A: বিশ্বাস বনাম অবিশ্বাস
+B: উদ্যোগ বনাম অপরাধবোধ
+C: আত্মপরিচয় বনাম ভূমিকা বিভ্রান্তি
+D: কর্মোদ্যম বনাম হীনম্মন্যতা
+ANS: C
+EXP: কৈশোরকালে কিশোর-কিশোরীরা নিজের পরিচয়, লক্ষ্য ও সামাজিক ভূমিকা নির্ধারণের চেষ্টা করে, যাকে এরিকসন 'Identity vs Role Confusion' বলেছেন।
+---
+ID: SET1_CDP_05
+T: pavlov_classical
+Q: আইভ্যান পাভলভের প্রাচীন অনুবর্তন (Classical Conditioning) পরীক্ষায় ঘণ্টাধ্বনি কী ধরনের উদ্দীপক হিসেবে কাজ করেছিল?
+A: অননুবর্তিত উদ্দীপক (UCS)
+B: অনুবর্তিত উদ্দীপক (CS)
+C: অননুবর্তিত প্রতিক্রিয়া (UCR)
+D: ঋণাত্মক বলবর্ধক
+ANS: B
+EXP: খাদ্য (UCS)-এর সঙ্গে বারবার ঘণ্টাধ্বনি যুক্ত করায় ঘণ্টাধ্বনিটি নিরপেক্ষ উদ্দীপক থেকে অনুবর্তিত উদ্দীপকে (CS) পরিণত হয়।
+---
+ID: SET1_CDP_06
+T: skinner_operant
+Q: বি. এফ. স্কিনারের সক্রিয় অনুবর্তন (Operant Conditioning) তত্ত্বের মূল ভিত্তি কোনটি?
+A: অন্তর্দৃষ্টিমূলক শিখন
+B: বলবর্ধন বা শক্তিদায়ী উদ্দীপক (Reinforcement)
+C: পর্যবেক্ষণমূলক অনুকরণ
+D: অবচেতন মনের দ্বন্দ্ব
+ANS: B
+EXP: স্কিনারের মতে, কোনো আচরণের পর ধনাত্মক বা ঋণাত্মক বলবর্ধন (Reinforcement) প্রদান করলে সেই আচরণ পুনরাবৃত্তির সম্ভাবনা বাড়ে।
+---
+ID: SET1_CDP_07
+T: thorndike_laws
+Q: থর্নডাইকের শিখনের কোন মূল সূত্রটি নির্দেশ করে যে কোনো কাজের ফলাফল সন্তোষজনক হলে সেই শিখন দৃঢ় হয়?
+A: প্রস্তুতির সূত্র (Law of Readiness)
+B: অনুশীলনের সূত্র (Law of Exercise)
+C: ফললাভের সূত্র (Law of Effect)
+D: বহুমুখী প্রতিক্রিয়ার সূত্র
+ANS: C
+EXP: ফললাভের সূত্র (Law of Effect) অনুযায়ী উদ্দীপক ও প্রতিক্রিয়ার সংযোগের ফলে তৃপ্তি এলে সংযোগটি শক্তিশালী হয়।
+---
+ID: SET1_CDP_08
+T: bandura_social
+Q: অ্যালবার্ট বান্দুরার সামাজিক শিখন তত্ত্বের (Social Learning Theory) প্রধান চারটি ধাপের সঠিক ক্রম কোনটি?
+A: মনোযোগ → ধারণ → পুনরুত্পাদন → প্রেষণা
+B: প্রেষণা → মনোযোগ → অনুকরণ → মূল্যায়ন
+C: ধারণ → মনোযোগ → প্রেষণা → পুনরুত্পাদন
+D: অনুশীলন → ধারণ → মনোযোগ → প্রেষণা
+ANS: A
+EXP: বান্দুরার পর্যবেক্ষণমূলক শিখনের চারটি ধাপ হলো: Attention (মনোযোগ), Retention (ধারণ), Reproduction (পুনরুত্পাদন) ও Motivation (প্রেষণা)।
+---
+ID: SET1_CDP_09
+T: gestalt_insight
+Q: কোহলারের শিম্পাঞ্জি (সুলতান)-র ওপর করা পরীক্ষাটি কোন ধরনের শিখনকে সমর্থন করে?
+A: প্রচেষ্টা ও ভুলের শিখন
+B: অন্তর্দৃষ্টিমূলক শিখন (Insightful Learning)
+C: প্রাচীন অনুবর্তন
+D: যান্ত্রিক মুখস্থবিদ্যা
+ANS: B
+EXP: গেস্টাল্ট মনোবিদ উলফগ্যাং কোহলার দেখান যে সমগ্র পরিস্থিতি উপলব্ধি করে হঠাৎ সমাধান খুঁজে পাওয়াই অন্তর্দৃষ্টিমূলক শিখন।
+---
+ID: SET1_CDP_10
+T: bruner_ausubel
+Q: জেরোম ব্রুনারের বৌদ্ধিক বিকাশ তত্ত্বের তিনটি পর্যায়ের সঠিক ক্রম কোনটি?
+A: সাংকেতিক → প্রতিমূর্তি → সক্রিয়তামূলক
+B: প্রতিমূর্তি → সক্রিয়তামূলক → সাংকেতিক
+C: সক্রিয়তামূলক → প্রতিমূর্তি → সাংকেতিক
+D: সক্রিয়তামূলক → সাংকেতিক → প্রতিমূর্তি
+ANS: C
+EXP: ব্রুনারের মতে শিশু প্রথমে কাজের মাধ্যমে (Enactive), পরে ছবির মাধ্যমে (Iconic) এবং শেষে ভাষা বা প্রতীকের মাধ্যমে (Symbolic) শেখে।
+---
+ID: SET1_CDP_11
+T: maslow_rogers
+Q: আব্রাহাম ম্যাসলোর চাহিদার স্তরবিন্যাস তত্ত্বের (Hierarchy of Needs) সর্বোচ্চ স্তর কোনটি?
+A: নিরাপত্তার চাহিদা
+B: ভালোবাসা ও একাত্মতার চাহিদা
+C: আত্মসম্মানের চাহিদা
+D: আত্মপ্রতিষ্ঠার চাহিদা (Self-Actualization)
+ANS: D
+EXP: ম্যাসলোর পিরামিডের সর্বনিম্নে জৈবিক চাহিদা এবং সর্বোচ্চে আত্মপ্রতিষ্ঠা বা স্ব-উপলব্ধির (Self-Actualization) চাহিদা অবস্থান করে।
+---
+ID: SET1_CDP_12
+T: multiple_intelligence
+Q: হাওয়ার্ড গার্ডনারের বহু-বুদ্ধি তত্ত্ব (Theory of Multiple Intelligences) অনুসারে, নিজের অনুভূতি, দুর্বলতা ও উদ্দেশ্য গভীরভাবে বুঝতে পারার ক্ষমতাকে কী বলে?
+A: আন্তঃব্যক্তিক বুদ্ধি (Interpersonal)
+B: অন্তঃব্যক্তিক বুদ্ধি (Intrapersonal)
+C: স্থানিক বুদ্ধি (Spatial)
+D: প্রকৃতিবাদী বুদ্ধি (Naturalistic)
+ANS: B
+EXP: অন্যদের বুঝতে পারা হলো আন্তঃব্যক্তিক (Interpersonal) বুদ্ধি, আর নিজেকে গভীরভাবে চিনতে পারা হলো অন্তঃব্যক্তিক (Intrapersonal) বুদ্ধি।
+---
+ID: SET1_CDP_13
+T: intelligence_iq
+Q: কোনো ১০ বছর বয়সি শিশুর মানসিক বয়স (Mental Age) ১২ বছর হলে, টারম্যানের সূত্র অনুযায়ী তার বুদ্ধ্যাঙ্ক (IQ) কত হবে?
+A: ১০০
+B: ১১০
+C: ১২০
+D: ১৩০
+ANS: C
+EXP: IQ = (মানসিক বয়স / প্রকৃত বয়স) × ১০০ = (১২ / ১০) × ১০০ = ১২০।
+---
+ID: SET1_CDP_14
+T: motivation
+Q: নিচের কোনটি অভ্যন্তরীণ প্রেষণার (Intrinsic Motivation) উদাহরণ?
+A: পরীক্ষায় প্রথম হয়ে পুরস্কার জেতার জন্য পড়াশোনা করা
+B: শিক্ষকের বকুনির ভয়ে বাড়ির কাজ করা
+C: কোনো গল্পের বই পড়তে ভালো লাগে বলে স্বতঃস্ফূর্তভাবে পড়া
+D: বাবার কাছ থেকে সাইকেল পাওয়ার লোভে অঙ্ক করা
+ANS: C
+EXP: বাহ্যিক পুরস্কার বা শাস্তির ভয় ছাড়াই কাজের প্রতি নিজস্ব আনন্দ ও আগ্রহ থেকে কাজ করাই অভ্যন্তরীণ প্রেষণা।
+---
+ID: SET1_CDP_15
+T: creativity
+Q: জে. পি. গিলফোর্ডের মতে, সৃজনশীল চিন্তনের (Creative Thinking) সঙ্গে কোন ধরনের চিন্তন সবচেয়ে নিবিড়ভাবে যুক্ত?
+A: অভিসারী চিন্তন (Convergent Thinking)
+B: অপসারী চিন্তন (Divergent Thinking)
+C: যান্ত্রিক চিন্তন
+D: অনুকরণমূলক চিন্তন
+ANS: B
+EXP: একটি সমস্যার বহু মৌলিক ও অভিনব সমাধান খোঁজার প্রক্রিয়াই হলো অপসারী চিন্তন (Divergent Thinking), যা সৃজনশীলতার মূল ভিত্তি।
+---
+ID: SET1_CDP_16
+T: transfer_learning
+Q: সাইকেল চালানো শেখার অভিজ্ঞতা যখন স্কুটার বা মোটরসাইকেল চালানো শিখতে সাহায্য করে, তখন তাকে কী ধরনের শিখন সঞ্চালন বলে?
+A: ঋণাত্মক সঞ্চালন (Negative Transfer)
+B: শূন্য সঞ্চালন (Zero Transfer)
+C: ধনাত্মক সঞ্চালন (Positive Transfer)
+D: বিপরীতমুখী সঞ্চালন
+ANS: C
+EXP: পূর্বের অর্জিত দক্ষতা নতুন কোনো কাজ শিখতে সহায়তা করলে তাকে ধনাত্মক শিখন সঞ্চালন (Positive Transfer) বলে।
+---
+ID: SET1_CDP_17
+T: memory_forgetting
+Q: হেরমান এবিংহাসের বিস্মরণ লেখচিত্র (Forgetting Curve) অনুসারে, নতুন তথ্য শেখার পর বিস্মরণের হার কখন সবচেয়ে বেশি হয়?
+A: এক সপ্তাহ পরে
+B: শেখার প্রথম কয়েক ঘণ্টা ও দিনের মধ্যে
+C: এক মাস পরে
+D: সবসময় একই হারে থাকে
+ANS: B
+EXP: এবিংহাসের পরীক্ষা অনুযায়ী পুনরালোচনা না করলে শেখার প্রথম ২০ মিনিট থেকে ২৪ ঘণ্টার মধ্যে সর্বাধিক অংশ ভুলে যাওয়ার প্রবণতা দেখা যায়।
+---
+ID: SET1_CDP_18
+T: heredity_environment
+Q: শিশুর বৃদ্ধি ও বিকাশ সম্পর্কিত নিচের কোন বক্তব্যটি সবচেয়ে বিজ্ঞানসম্মত?
+A: বিকাশ কেবল বংশগতির ওপর নির্ভরশীল
+B: বিকাশ কেবল পরিবেশের ওপর নির্ভরশীল
+C: বিকাশ বংশগতি ও পরিবেশের পারস্পরিক মিথস্ক্রিয়ার ফল
+D: বংশগতি ও পরিবেশের মধ্যে কোনো সম্পর্ক নেই
+ANS: C
+EXP: আধুনিক মনোবিজ্ঞান অনুযায়ী শিশুর বিকাশ বংশগতি (Heredity) এবং পরিবেশ (Environment)-এর যৌথ মিথস্ক্রিয়ার ফলাফল।
+---
+ID: SET1_CDP_19
+T: infancy_childhood
+Q: শিশুদের শিক্ষাদানের ক্ষেত্রে 'কিন্ডারগার্টেন' (Kindergarten) পদ্ধতির প্রবর্তক কে?
+A: মারিয়া মন্তেসরি
+B: ফ্রেডরিক ফ্রয়েবেল
+C: জন ডিউই
+D: রুশো
+ANS: B
+EXP: জার্মান শিক্ষাবিদ ফ্রেডরিক ফ্রয়েবেল খেলা, গান ও উপহারের (Gifts & Occupations) মাধ্যমে শিশুশিক্ষার কিন্ডারগার্টেন পদ্ধতি প্রবর্তন করেন।
+---
+ID: SET1_CDP_20
+T: adolescence
+Q: কৈশোরকালকে 'ঝড়-ঝঞ্ঝা ও পীড়নের কাল' (Period of Storm and Stress) হিসেবে কে অভিহিত করেছেন?
+A: স্ট্যানলি হল
+B: আর্নেস্ট জোন্স
+C: জ্যাঁ পিয়াজে
+D: সিগমুন্ড ফ্রয়েড
+ANS: A
+EXP: মনোবিদ জি. স্ট্যানলি হল কৈশোরকালের তীব্র শারীরিক ও প্রাক্ষোভিক পরিবর্তনের কারণে একে 'Storm and Stress'-এর পর্যায় বলেছেন।
+---
+ID: SET1_CDP_21
+T: socialization_gender
+Q: একজন প্রাথমিক শিক্ষক শ্রেণিকক্ষে কেবল ছেলেদের বেঞ্চ সরাতে এবং মেয়েদের ঘর গোছাতে বললেন। এটি কীসের পরিচায়ক?
+A: লিঙ্গ সাম্য (Gender Equity)
+B: লিঙ্গ বৈষম্যমূলক গতানুগতিক ধারণা (Gender Stereotyping)
+C: অন্তর্ভুক্তিমূলক আচরণ
+D: ব্যক্তিস্বাতন্ত্র্যকে সম্মান
+ANS: B
+EXP: লিঙ্গের ভিত্তিতে নির্দিষ্ট কাজ ভাগ করে দেওয়া লিঙ্গ-গতানুগতিকতা (Gender Stereotype)-কে উৎসাহিত করে, যা শ্রেণিকক্ষে পরিহার করা উচিত।
+---
+ID: SET1_CDP_22
+T: inclusive_cwsn
+Q: অন্তর্ভুক্তিমূলক শিক্ষাব্যবস্থার (Inclusive Education) মূল নীতি কোনটি?
+A: বিশেষ চাহিদাসম্পন্ন শিশুদের জন্য সম্পূর্ণ আলাদা বিদ্যালয় স্থাপন
+B: কেবল মেধাবী শিক্ষার্থীদের জন্য বিশেষ শ্রেণির ব্যবস্থা
+C: সব ধরনের শিক্ষার্থীকে একই সাধারণ শ্রেণিকক্ষে প্রয়োজনীয় সহায়তা দিয়ে শিক্ষাদান
+D: পিছিয়ে পড়া শিক্ষার্থীদের প্রাথমিক স্তরে বাদ দেওয়া
+ANS: C
+EXP: অন্তর্ভুক্তিমূলক শিক্ষা বৈচিত্র্যকে স্বাগত জানায় এবং শারীরিক, মানসিক বা সামাজিক পার্থক্য নির্বিশেষে সব শিশুকে একত্রে শেখার সুযোগ দেয়।
+---
+ID: SET1_CDP_23
+T: learning_disabilities
+Q: একজন শিক্ষার্থী প্রায়ই 'b' কে 'd', 'was' কে 'saw' পড়ে এবং পাঠ্যবই পড়তে গিয়ে লাইন হারিয়ে ফেলে। তার মধ্যে কোন শিখন অক্ষমতার লক্ষণ রয়েছে?
+A: ডিসক্যালকুলিয়া (Dyscalculia)
+B: ডিসলেক্সিয়া (Dyslexia)
+C: ডিসপ্র্যাক্সিয়া (Dyspraxia)
+D: অ্যাসপার্জার সিনড্রোম
+ANS: B
+EXP: ডিসলেক্সিয়া হলো পঠন-সংক্রান্ত শিখন অক্ষমতা, যেখানে বর্ণ চেনা, ধ্বনি মেলানো এবং সাবলীলভাবে পড়তে অসুবিধা হয়।
+---
+ID: SET1_CDP_24
+T: gifted_slow
+Q: শ্রেণিকক্ষে প্রতিভাবান (Gifted) শিক্ষার্থীদের আগ্রহ ধরে রাখার জন্য শিক্ষকের সবচেয়ে উপযুক্ত পদক্ষেপ কোনটি?
+A: তাদের অন্যদের থেকে আলাদা ঘরে বসিয়ে রাখা
+B: প্রতিদিন একই সহজ অঙ্ক বারবার করতে দেওয়া
+C: সমৃদ্ধকরণমূলক (Enrichment) ও উচ্চতর চিন্তনমূলক প্রকল্প কাজ দেওয়া
+D: তাদের ওপর অতিরিক্ত শাস্তিমূলক শৃঙ্খলা আরোপ করা
+ANS: C
+EXP: প্রতিভাবান শিক্ষার্থীদের বৌদ্ধিক ক্ষুধা মেটাতে সমৃদ্ধকরণ (Enrichment), অনুসন্ধানমূলক প্রকল্প ও সৃজনশীল চ্যালেঞ্জ দেওয়া কার্যকর।
+---
+ID: SET1_CDP_25
+T: assessment_cce
+Q: 'শিখনের জন্য মূল্যায়ন' (Assessment for Learning)-এর প্রধান উদ্দেশ্য কী?
+A: বছরের শেষে শিক্ষার্থীদের নম্বর দিয়ে প্রথম-দ্বিতীয় নির্ধারণ করা
+B: শিক্ষণ-শিখন চলাকালীন দুর্বলতা চিহ্নিত করে তাৎক্ষণিক উন্নতি ঘটানো
+C: শিক্ষার্থীদের পাস-ফেল ঘোষণা করা
+D: অভিভাবকদের কাছে শুধু রিপোর্ট কার্ড পাঠানো
+ANS: B
+EXP: গঠনগত মূল্যায়ন বা Assessment for Learning পাঠদান চলাকালীন ফিডব্যাক দিয়ে শিক্ষণ ও শিখন উভয়কেই উন্নত করে।
+---
+ID: SET1_CDP_26
+T: bloom_taxonomy
+Q: সংশোধিত ব্লুমের ট্যাক্সোনমি (Revised Bloom's Taxonomy, ২০০১) অনুসারে জ্ঞানমূলক ক্ষেত্রের সর্বোচ্চ স্তর কোনটি?
+A: বিশ্লেষণ (Analyzing)
+B: মূল্যায়ন (Evaluating)
+C: সৃজন (Creating)
+D: প্রয়োগ (Applying)
+ANS: C
+EXP: অ্যান্ডারসন ও ক্রাথওহলের সংশোধিত ট্যাক্সোনমির ক্রম: স্মরণ → বোধ → প্রয়োগ → বিশ্লেষণ → মূল্যায়ন → সৃজন (Creating)।
+---
+ID: SET1_CDP_27
+T: teaching_methods
+Q: শিক্ষাবিদ উইলিয়াম হার্ড কিলপ্যাট্রিক কোন শিক্ষণ পদ্ধতির প্রবক্তা হিসেবে পরিচিত?
+A: প্রকল্প পদ্ধতি (Project Method)
+B: বক্তৃতা পদ্ধতি
+C: অবরোহী পদ্ধতি
+D: ডাল্টন পরিকল্পনা
+ANS: A
+EXP: জন ডিউই-এর প্রয়োগবাদ দর্শনের ওপর ভিত্তি করে কিলপ্যাট্রিক উদ্দেশ্যমূলক ও বাস্তবভিত্তিক প্রকল্প পদ্ধতি (Project Method) জনপ্রিয় করেন।
+---
+ID: SET1_CDP_28
+T: lesson_plan_micro
+Q: অণুশিক্ষণ (Micro-teaching) প্রক্রিয়ার মূল উদ্দেশ্য কী?
+A: খুব ছোট শ্রেণিকক্ষে পাঠদান করা
+B: শিক্ষক-শিক্ষণার্থীদের নির্দিষ্ট একটি শিক্ষণ দক্ষতা নিয়ন্ত্রিত পরিবেশে অনুশীলন করানো
+C: পাঠ্যবইয়ের অধ্যায় ছোট করে দেওয়া
+D: কেবল ক্ষুদ্র পরীক্ষার প্রশ্ন তৈরি করা
+ANS: B
+EXP: অণুশিক্ষণ হলো স্বল্প সময়ে (৫–১০ মিনিট) ছোট দলে একটি নির্দিষ্ট শিক্ষণ দক্ষতা অনুশীলন ও তাৎক্ষণিক ফিডব্যাক নেওয়ার প্রশিক্ষণ কৌশল।
+---
+ID: SET1_CDP_29
+T: ncf_nep_rte
+Q: শিক্ষার অধিকার আইন (RTE Act, ২০০৯) অনুসারে প্রাথমিক স্তরে (প্রথম থেকে পঞ্চম শ্রেণি) আদর্শ শিক্ষক-শিক্ষার্থী অনুপাত (PTR) কত নির্ধারিত হয়েছে?
+A: ১ : ২০
+B: ১ : ৩০
+C: ১ : ৪০
+D: ১ : ৫০
+ANS: B
+EXP: RTE Act ২০০৯ অনুযায়ী প্রাথমিক বিদ্যালয়ে (১ম–৫ম শ্রেণি) শিক্ষক-শিক্ষার্থী অনুপাত ১:৩০ এবং উচ্চ প্রাথমিকে ১:৩৫ হওয়া বাঞ্ছনীয়।
+---
+ID: SET1_CDP_30
+T: commissions_post_indep
+Q: জাতীয় শিক্ষানীতি ২০২০ (NEP 2020) অনুসারে বিদ্যালয় শিক্ষার নতুন পাঠ্যক্রম কাঠামো কোনটি?
+A: ১০ + ২ + ৩
+B: ৫ + ৩ + ৩ + ৪
+C: ৪ + ৪ + ২ + ২
+D: ৬ + ৩ + ৩ + ৩
+ANS: B
+EXP: NEP 2020-এ প্রাক-প্রাথমিক থেকে দ্বাদশ শ্রেণি পর্যন্ত ৫ (Foundational) + ৩ (Preparatory) + ৩ (Middle) + ৪ (Secondary) কাঠামো প্রস্তাবিত হয়েছে।
+---
+SUBJECT: bengali
+PASSAGE:
+নদীর তীরে ছোট্ট গ্রাম শালবন। শরতের ভোরে যখন কাশফুলের সাদা ঢেউ বাতাসে দোলে, তখন গ্রামের রাখাল ছেলেরা গোরু নিয়ে মাঠে বের হয়। গ্রামের প্রান্তে একটি প্রাচীন বটগাছের ছায়ায় প্রতি বছর মেলা বসে। মেলার দিন কুমোরপাড়ার মাটির পুতুল, বাঁশের বাঁশি আর রঙিন কাচের চুড়ি কিনতে দূর-দূরান্ত থেকে মানুষ আসে। গ্রামের প্রবীণ শিক্ষক হরিমোহনবাবু বিশ্বাস করেন, এই মেলা কেবল কেনাবেচার জায়গা নয়, এটি মানুষের সঙ্গে মানুষের মিলনের উৎসব। প্রকৃতির কোলে গড়ে ওঠা এই শান্ত গ্রামটির প্রতিটি মানুষ বিপদে একে অপরের পাশে দাঁড়ায়। আধুনিক শহরের কোলাহল এখনো শালবনের নির্মল বাতাসকে কলুষিত করতে পারেনি।
+---
+ID: SET1_BN_01
+Q: অনুচ্ছেদ অনুসারে শালবন গ্রামে প্রতি বছর মেলা কোথায় বসে?
+A: নদীর মাঝখানে চরে
+B: প্রাচীন বটগাছের ছায়ায়
+C: বিদ্যালয়ের প্রাঙ্গণে
+D: কুমোরপাড়ার উঠোনে
+ANS: B
+EXP: অনুচ্ছেদে স্পষ্ট বলা হয়েছে—গ্রামের প্রান্তে একটি প্রাচীন বটগাছের ছায়ায় প্রতি বছর মেলা বসে।
+---
+ID: SET1_BN_02
+Q: প্রবীণ শিক্ষক হরিমোহনবাবুর মতে মেলা আসলে কীসের উৎসব?
+A: কেবল মাটির পুতুল বিক্রির
+B: শহরের মানুষের বিনোদনের
+C: মানুষের সঙ্গে মানুষের মিলনের
+D: ফসল তোলার প্রতিযোগিতার
+ANS: C
+EXP: হরিমোহনবাবু বিশ্বাস করেন, মেলা কেবল কেনাবেচার জায়গা নয়, এটি মানুষের সঙ্গে মানুষের মিলনের উৎসব।
+---
+ID: SET1_BN_03
+Q: অনুচ্ছেদে ব্যবহৃত 'উৎসব' শব্দটির সঠিক সন্ধি বিচ্ছেদ কোনটি?
+A: উৎ + সব
+B: উদ্ + সব
+C: উঃ + সব
+D: উত + সব
+ANS: B
+EXP: ব্যঞ্জনসন্ধির নিয়ম অনুসারে 'দ'-এর পর অঘোষ ব্যঞ্জন 'স' থাকলে 'দ' স্থানে 'ত' হয় (উদ্ + সব = উৎসব)।
+---
+ID: SET1_BN_04
+Q: 'কুমোরপাড়ার মাটির পুতুল' — এখানে 'মাটির' পদটি কোন কারকে কোন বিভক্তি?
+A: কর্তৃকারকে 'র' বিভক্তি
+B: কর্মকারকে 'র' বিভক্তি
+C: সম্বন্ধ পদে 'র' বিভক্তি
+D: অধিকরণ কারকে 'র' বিভক্তি
+ANS: C
+EXP: 'মাটির' পদটির সঙ্গে ক্রিয়াপদের সরাসরি সম্পর্ক নেই, বরং 'পুতুল' বিশেষ্যপদের সঙ্গে সম্পর্ক থাকায় এটি সম্বন্ধ পদ।
+---
+ID: SET1_BN_05
+Q: অনুচ্ছেদের 'নির্মল' শব্দটির সঠিক বিপরীতার্থক শব্দ কোনটি?
+A: স্বচ্ছ
+B: পবিত্র
+C: কলুষিত বা মলিন
+D: উজ্জ্বল
+ANS: C
+EXP: 'নির্মল' অর্থ মলিনতাহীন বা শুদ্ধ; এর বিপরীত শব্দ হলো 'মলিন' বা 'কলুষিত'।
+---
+ID: SET1_BN_06
+Q: 'রাখাল ছেলেরা গোরু নিয়ে মাঠে বের হয়' — বাক্যটিতে 'মাঠে' পদটি কোন কারক?
+A: করণ কারক
+B: অপাদান কারক
+C: অধিকরণ কারক
+D: নিমিত্ত কারক
+ANS: C
+EXP: ক্রিয়া সম্পাদনের স্থান ('মাঠে') বোঝানোয় এটি স্থানাধিকরণ বা অধিকরণ কারক।
+---
+ID: SET1_BN_07
+Q: 'শান্ত গ্রাম' — এখানে 'শান্ত' পদটি কোন শ্রেণির পদ?
+A: বিশেষ্য
+B: বিশেষণ
+C: সর্বনাম
+D: অব্যয়
+ANS: B
+EXP: 'শান্ত' পদটি 'গ্রাম' নামক বিশেষ্যের অবস্থা বা গুণ প্রকাশ করছে, তাই এটি বিশেষণ পদ।
+---
+ID: SET1_BN_08
+Q: 'কাশফুল' শব্দটি কোন সমাসের উদাহরণ?
+A: দ্বন্দ্ব সমাস
+B: মধ্যপদলোপী কর্মধারয় বা ষষ্ঠী তৎপুরুষ
+C: দ্বিগু সমাস
+D: অব্যয়ীভাব সমাস
+ANS: B
+EXP: 'কাশের ফুল' ব্যাসবাক্য করলে ষষ্ঠী তৎপুরুষ (অথবা 'কাশ রূপ ফুল' করলে রূপক কর্মধারয়) হয়; প্রচলিত অর্থে ষষ্ঠী তৎপুরুষ/কর্মধারয় রূপে গণ্য।
+---
+END_PASSAGE
+---
+PASSAGE:
+ভোরের আলোয় জাগল পাখি,
+শিশিরভেজা ঘাসের পরে,
+সোনালি রোদ হাসল এসে
+মাটির ছোট্ট কুঁড়েঘরে।
+কলস কাঁখে গাঁয়ের বধূ
+চলল ধীরে দীঘির পাড়ে,
+দুঃখ ভুলে নতুন আশায়
+জীবন জাগে বারে বারে।
+---
+ID: SET1_BN_09
+Q: কবিতাংশে সোনালি রোদ কোথায় এসে হাসল বলে কবি উল্লেখ করেছেন?
+A: রাজপ্রাসাদের চূড়ায়
+B: মাটির ছোট্ট কুঁড়েঘরে
+C: গভীর অরণ্যের মাঝে
+D: পাহাড়ের শিখরে
+ANS: B
+EXP: কবিতার চতুর্থ চরণে বলা হয়েছে—সোনালি রোদ এসে হাসল 'মাটির ছোট্ট কুঁড়েঘরে'।
+---
+ID: SET1_BN_10
+Q: গাঁয়ের বধূ কলস কাঁখে কোথায় চলল?
+A: নদীর ঘাটে
+B: দীঘির পাড়ে
+C: মাঠের ধারে
+D: হাটের পথে
+ANS: B
+EXP: কবিতাংশ অনুযায়ী গাঁয়ের বধূ কলস কাঁখে ধীরে ধীরে 'দীঘির পাড়ে' চলল।
+---
+ID: SET1_BN_11
+Q: 'শিশিরভেজা' শব্দটির ব্যাসবাক্য ও সমাস কোনটি?
+A: শিশির ও ভেজা — দ্বন্দ্ব
+B: শিশির দ্বারা ভেজা — করণ তৎপুরুষ
+C: শিশিরের ন্যায় ভেজা — উপমান কর্মধারয়
+D: শিশির নেই যাতে — নঞ বহুব্রীহি
+ANS: B
+EXP: 'শিশির দ্বারা ভেজা' ব্যাসবাক্যে করণ কারকের 'দ্বারা' অনুসর্গ লোপ পাওয়ায় এটি করণ তৎপুরুষ সমাস।
+---
+ID: SET1_BN_12
+Q: কবিতাংশে ব্যবহৃত 'পাখি' শব্দটির সমার্থক শব্দ নিচের কোনটি নয়?
+A: বিহগ
+B: খগ
+C: অণ্ডজ
+D: তটিনী
+ANS: D
+EXP: বিহগ, খগ ও অণ্ডজ পাখির প্রতিশব্দ; 'তটিনী' শব্দের অর্থ নদী।
+---
+ID: SET1_BN_13
+Q: 'চলল ধীরে দীঘির পাড়ে' — এখানে 'ধীরে' পদটি কী ধরনের পদ?
+A: ক্রিয়াবিশেষণ
+B: সর্বনাম
+C: বিশেষ্য
+D: অনুসর্গ
+ANS: A
+EXP: 'ধীরে' পদটি 'চলল' ক্রিয়াপদের ধরন বা রীতি নির্দেশ করছে, তাই এটি ক্রিয়াবিশেষণ।
+---
+ID: SET1_BN_14
+Q: কবিতাংশের 'বারে বারে' পদটির ব্যাকরণগত পরিচয় কী?
+A: অনুকার শব্দ
+B: দ্বিরুক্ত বা শব্দদ্বৈত (বীপ্সার্থে)
+C: যৌগিক ক্রিয়া
+D: উপসর্গজাত শব্দ
+ANS: B
+EXP: একই শব্দ দুবার ব্যবহৃত হয়ে পুনঃপুন বা নিরবচ্ছিন্নতা (বীপ্সা) বোঝালে তাকে শব্দদ্বৈত বা দ্বিরুক্ত শব্দ বলে।
+---
+ID: SET1_BN_15
+Q: কবিতাংশটির মূল ভাব কী?
+A: শহরের যান্ত্রিক জীবনের ক্লান্তি
+B: প্রকৃতির ভোরের স্নিগ্ধতা ও নতুন আশার জাগরণ
+C: বর্ষার ভয়াল রূপের বর্ণনা
+D: যুদ্ধের বিভীষিকা
+ANS: B
+EXP: কবিতাংশটিতে ভোরের গ্রামীণ সৌন্দর্য এবং দুঃখ ভুলে নতুন আশায় জীবন জেগে ওঠার বার্তা প্রকাশ পেয়েছে।
+---
+END_PASSAGE
+---
+ID: SET1_BN_16
+T: language_pedagogy
+Q: ভাষা আয়ত্তিকরণ (Language Acquisition) ও ভাষা শিখন (Language Learning)-এর মধ্যে মূল পার্থক্য কী?
+A: আয়ত্তিকরণ সচেতন ও ব্যাকরণনির্ভর, আর শিখন অবচেতন
+B: আয়ত্তিকরণ স্বাভাবিক ও অবচেতন প্রক্রিয়া, আর শিখন সচেতন ও প্রথাগত প্রক্রিয়া
+C: দুটিই কেবল বিদ্যালয়ে ঘটে
+D: উভয়ের মধ্যে কোনো পার্থক্য নেই
+ANS: B
+EXP: শিশু স্বাভাবিক পরিবেশে অবচেতনভাবে মাতৃভাষা আয়ত্ত করে (Acquisition), কিন্তু ব্যাকরণ ও অনুশীলনের মাধ্যমে সচেতনভাবে ভাষা শেখে (Learning)।
+---
+ID: SET1_BN_17
+T: lsrw_skills
+Q: ভাষার চারটি মৌলিক দক্ষতার (LSRW) স্বাভাবিক বিকাশের সঠিক ক্রম কোনটি?
+A: পঠন → লিখন → শ্রবণ → কথন
+B: শ্রবণ → কথন → পঠন → লিখন
+C: কথন → শ্রবণ → লিখন → পঠন
+D: লিখন → পঠন → কথন → শ্রবণ
+ANS: B
+EXP: শিশুর ভাষাদক্ষতা স্বাভাবিকভাবে প্রথমে শ্রবণ (Listening), তারপর কথন (Speaking), এরপর পঠন (Reading) এবং শেষে লিখন (Writing) ক্রমে বিকশিত হয়।
+---
+ID: SET1_BN_18
+T: lsrw_skills
+Q: প্রাথমিক স্তরে কোন ধরনের পাঠ শিক্ষার্থীদের সঠিক উচ্চারণ, যতিচিহ্ন ও স্বরভঙ্গি আয়ত্ত করতে সবচেয়ে বেশি সাহায্য করে?
+A: নীরব পাঠ (Silent Reading)
+B: সরব পাঠ (Loud Reading)
+C: দ্রুত চোখ বুলানো পাঠ
+D: কেবল মুখস্থ পাঠ
+ANS: B
+EXP: প্রাথমিক শ্রেণিতে সরব পাঠের মাধ্যমে শিক্ষক শিক্ষার্থীর উচ্চারণ ত্রুটি, বিরামচিহ্নের প্রয়োগ ও পড়ার সাবলীলতা তাৎক্ষণিক সংশোধন করতে পারেন।
+---
+ID: SET1_BN_19
+T: language_pedagogy
+Q: প্রাথমিক স্তরে ব্যাকরণ শিক্ষাদানের সবচেয়ে বিজ্ঞানসম্মত ও কার্যকর পদ্ধতি কোনটি?
+A: প্রথমে সূত্র মুখস্থ করিয়ে পরে উদাহরণ দেওয়া (অবরোহী পদ্ধতি)
+B: পাঠ্যবইয়ের প্রাসঙ্গিক উদাহরণ থেকে শিক্ষার্থীদের সাহায্যে নিয়মে পৌঁছানো (আরোহী পদ্ধতি)
+C: কেবল সংজ্ঞা লিখিয়ে মুখস্থ করতে বলা
+D: ব্যাকরণ সম্পূর্ণ বাদ দেওয়া
+ANS: B
+EXP: আরোহী (Inductive) পদ্ধতিতে চেনা বাক্য ও উদাহরণ বিশ্লেষণ করে নিয়ম আবিষ্কার করলে শিক্ষার্থীর বোধগম্যতা ও আগ্রহ দুটোই বাড়ে।
+---
+ID: SET1_BN_20
+T: language_pedagogy
+Q: একটি বহুভাষিক (Multilingual) প্রাথমিক শ্রেণিকক্ষে শিক্ষকের দৃষ্টিভঙ্গি কেমন হওয়া উচিত?
+A: মাতৃভাষায় কথা বললে শাস্তি দেওয়া
+B: শিশুদের ঘরের ভাষাকে শিক্ষণের একটি মূল্যবান সম্পদ (Resource) হিসেবে ব্যবহার করা
+C: কেবল একটি নির্দিষ্ট উপভাষাকেই স্বীকৃতি দেওয়া
+D: ভিন্নভাষী শিশুদের আলাদা সারিতে বসানো
+ANS: B
+EXP: NCF 2005 ও NEP 2020 অনুযায়ী বহুভাষিকতা কোনো বাধা নয়, বরং এটি শ্রেণিকক্ষে সংযোগ স্থাপন ও বৌদ্ধিক বিকাশের অন্যতম সম্পদ।
+---
+ID: SET1_BN_21
+T: language_pedagogy
+Q: শিক্ষণ-শিখন প্রদীপন (TLM) হিসেবে প্রাথমিক বাংলা ক্লাসে গল্পের ছবি-কার্ড (Picture Story Cards) ব্যবহারের প্রধান সুবিধা কী?
+A: শিক্ষকের পরিশ্রম কমে যায়
+B: শিক্ষার্থীদের কল্পনাশক্তি, পর্যবেক্ষণ ও মৌখিক প্রকাশক্ষমতা বিকশিত হয়
+C: শ্রেণিকক্ষ সম্পূর্ণ নিঃশব্দ থাকে
+D: হাতের লেখা দ্রুত সুন্দর হয়
+ANS: B
+EXP: ছবি-কার্ড দেখে শিশুরা ঘটনার ধারাবাহিকতা সাজাতে ও নিজের ভাষায় গল্প বলতে উৎসাহিত হয়, যা কথন ও চিন্তন দক্ষতা বাড়ায়।
+---
+ID: SET1_BN_22
+T: language_pedagogy
+Q: বাংলা বানান ও লিখনে বারবার অক্ষর উল্টে লেখা বা অস্পষ্ট হাতের লেখার শিখন সমস্যাটিকে কী বলে?
+A: ডিসগ্রাফিয়া (Dysgraphia)
+B: ডিসক্যালকুলিয়া (Dyscalculia)
+C: ডিসফ্যাজিয়া
+D: অ্যালোপেসিয়া
+ANS: A
+EXP: লিখন দক্ষতা, অক্ষর গঠন ও বানান বিন্যাসের স্নায়বিক শিখন অসুবিধাকে ডিসগ্রাফিয়া (Dysgraphia) বলা হয়।
+---
+ID: SET1_BN_23
+T: language_pedagogy
+Q: ভাষার কোন দুটি দক্ষতাকে 'গ্রহণমূলক দক্ষতা' (Receptive Skills) বলা হয়?
+A: কথন ও লিখন
+B: শ্রবণ ও পঠন
+C: শ্রবণ ও কথন
+D: পঠন ও লিখন
+ANS: B
+EXP: শ্রবণ (Listening) ও পঠন (Reading)-এর মাধ্যমে আমরা অর্থ গ্রহণ করি, তাই এগুলো গ্রহণমূলক দক্ষতা; আর কথন ও লিখন হলো উৎপাদনমূলক দক্ষতা।
+---
+ID: SET1_BN_24
+T: language_pedagogy
+Q: সংশোধনমূলক শিক্ষণ (Remedial Teaching) শুরু করার আগে শিক্ষকের কোন কাজটি অপরিহার্য?
+A: বার্ষিক পরীক্ষা নেওয়া
+B: নির্ণায়ক অভীক্ষা (Diagnostic Test)-এর মাধ্যমে শিক্ষার্থীর নির্দিষ্ট দুর্বলতা চিহ্নিত করা
+C: অভিভাবকদের কাছে নালিশ করা
+D: কঠিন প্রশ্নপত্র তৈরি করা
+ANS: B
+EXP: নির্ণায়ক অভীক্ষার মাধ্যমে শিক্ষার্থীর ঠিক কোথায় ও কেন ভুল হচ্ছে তা না জানলে কার্যকর সংশোধনমূলক শিক্ষণ দেওয়া সম্ভব নয়।
+---
+ID: SET1_BN_25
+T: language_pedagogy
+Q: ভাষাবিজ্ঞানী নোয়াম চমস্কির মতে, প্রতিটি শিশু ভাষা শেখার কোন সহজাত যন্ত্র নিয়ে জন্মায়?
+A: LAD (Language Acquisition Device)
+B: ZPD (Zone of Proximal Development)
+C: IQ (Intelligence Quotient)
+D: CCE (Continuous Evaluation)
+ANS: A
+EXP: চমস্কির মতে মানুষের মস্তিষ্কে জন্মগতভাবেই LAD (Language Acquisition Device) থাকে, যা বিশ্বজনীন ব্যাকরণের মাধ্যমে ভাষা আয়ত্তে সাহায্য করে।
+---
+ID: SET1_BN_26
+T: lsrw_skills
+Q: কোনো অনুচ্ছেদ থেকে কেবল একটি নির্দিষ্ট তারিখ বা নাম দ্রুত খুঁজে বের করার পঠন কৌশলটিকে কী বলা হয়?
+A: স্কিমিং (Skimming)
+B: স্ক্যানিং (Scanning)
+C: চর্বণা পাঠ (Intensive Reading)
+D: আবৃত্তি পাঠ
+ANS: B
+EXP: নির্দিষ্ট কোনো তথ্য, সংখ্যা বা নাম দ্রুত খুঁজে বের করার কৌশলকে স্ক্যানিং (Scanning) এবং সারমর্ম বোঝার দ্রুত পাঠকে স্কিমিং (Skimming) বলে।
+---
+ID: SET1_BN_27
+T: language_pedagogy
+Q: প্রাথমিক স্তরে বাংলা পাঠ্যপুস্তক নির্বাচনের সময় কোন বৈশিষ্ট্যটি সবচেয়ে গুরুত্বপূর্ণ?
+A: কঠিন সংস্কৃত শব্দের আধিক্য
+B: শিশুর বয়সোপযোগী ভাষা, রঙিন ছবি ও পরিচিত পরিবেশের গল্প-কবিতা
+C: শুধু ব্যাকরণের সংজ্ঞার তালিকা
+D: খুব ছোট অক্ষরে বেশি পৃষ্ঠা
+ANS: B
+EXP: প্রাথমিক পাঠ্যপুস্তক শিশুর অভিজ্ঞতার জগৎ, সহজ-স্বাভাবিক ভাষা ও আকর্ষণীয় চিত্রসমৃদ্ধ হলে তবেই পঠনের প্রতি আগ্রহ জন্মায়।
+---
+ID: SET1_BN_28
+T: language_pedagogy
+Q: শিক্ষার্থীদের ভাষাগত অগ্রগতির ধারাবাহিক নমুনা (যেমন—হাতের লেখা, গল্পরচনা, চিত্রাঙ্কন) একটি ফাইলে সংরক্ষণ করে মূল্যায়ন করার পদ্ধতিকে কী বলে?
+A: নৈর্ব্যক্তিক পরীক্ষা
+B: পোর্টফোলিও (Portfolio)
+C: মৌখিক অভীক্ষা
+D: চেকলিস্ট
+ANS: B
+EXP: পোর্টফোলিও হলো নির্দিষ্ট সময় ধরে শিক্ষার্থীর সেরা ও ধারাবাহিক কাজের সংগ্রহ, যা তার সামগ্রিক ভাষাগত উন্নতি মূল্যায়নে সাহায্য করে।
+---
+ID: SET1_BN_29
+T: language_pedagogy
+Q: শ্রেণিকক্ষে শিক্ষার্থীরা বাংলা বলার বা লেখার সময় ভুল করলে শিক্ষকের কী করা উচিত?
+A: সঙ্গে সঙ্গে সবার সামনে তিরস্কার করা
+B: ভুলটিকে শিখন প্রক্রিয়ার স্বাভাবিক অংশ হিসেবে দেখে ইতিবাচক ফিডব্যাক দেওয়া
+C: সম্পূর্ণ খাতা কেটে শূন্য বসিয়ে দেওয়া
+D: ভুল সম্পূর্ণ উপেক্ষা করা
+ANS: B
+EXP: শিক্ষার্থীর ত্রুটি তার চিন্তন প্রক্রিয়ার জানালা (Window to learning); সহানুভূতির সঙ্গে কারণ বুঝে সংশোধন করলে আত্মবিশ্বাস নষ্ট হয় না।
+---
+ID: SET1_BN_30
+T: language_pedagogy
+Q: জাতীয় শিক্ষানীতি ২০২০ (NEP 2020) অনুসারে প্রাথমিক স্তরে (অন্তত পঞ্চম শ্রেণি পর্যন্ত) শিক্ষার মাধ্যম হিসেবে কোন ভাষাকে অগ্রাধিকার দেওয়া হয়েছে?
+A: কেবল ইংরেজি
+B: মাতৃভাষা বা আঞ্চলিক ভাষা
+C: বিদেশি ভাষা
+D: কেবল ধ্রুপদী ভাষা
+ANS: B
+EXP: NEP 2020 অনুযায়ী শিশুরা মাতৃভাষা বা ঘরের ভাষায় জটিল ধারণা সবচেয়ে দ্রুত ও গভীরভাবে বুঝতে পারে, তাই প্রাথমিক স্তরে মাতৃভাষাকে অগ্রাধিকার দেওয়া হয়েছে।
+---
+SUBJECT: english
+PASSAGE:
+Every morning, Meera walked along the quiet canal that bordered her town. She carried a small notebook in which she sketched birds, wild herbs, and the changing colours of the water. Although many neighbours considered her habit a waste of time, Meera noticed subtle patterns that others overlooked. One summer, she observed that fewer kingfishers returned to the reeds after plastic waste began collecting near the bridge. Alarmed by this decline, she showed her dated sketches to her school headmaster and local council members. Moved by the clear evidence, the town organised a weekend clean-up drive. Within a few months, the clear stream welcomed the bright blue kingfishers back.
+---
+ID: SET1_EN_01
+Q: Why did Meera carry a small notebook on her morning walks?
+A: To write down shopping lists for her family
+B: To sketch birds, wild herbs, and the changing colours of the water
+C: To record the names of her neighbours
+D: To solve mathematics exercises outdoors
+ANS: B
+EXP: The passage states that Meera carried a small notebook to sketch birds, wild herbs, and the changing colours of the water.
+---
+ID: SET1_EN_02
+Q: What alarmed Meera one summer?
+A: The canal dried up completely during a drought
+B: Fewer kingfishers returned after plastic waste collected near the bridge
+C: Her neighbours tore up her sketchbook
+D: The school headmaster cancelled morning walks
+ANS: B
+EXP: Meera noticed that fewer kingfishers returned to the reeds once plastic waste started accumulating near the bridge.
+---
+ID: SET1_EN_03
+Q: How did Meera convince the town to take action?
+A: By writing an angry letter to the newspaper
+B: By blocking the bridge with her friends
+C: By showing her dated sketches as clear evidence to her headmaster and council members
+D: By paying workers to clean the stream herself
+ANS: C
+EXP: She presented her dated sketches to her headmaster and local council members, prompting them to organise a weekend clean-up drive.
+---
+ID: SET1_EN_04
+Q: Which word from the passage is closest in meaning to 'gradual decrease'?
+A: Habit
+B: Decline
+C: Pattern
+D: Evidence
+ANS: B
+EXP: In the passage, 'decline' refers to the drop or gradual decrease in the number of kingfishers returning to the canal.
+---
+ID: SET1_EN_05
+Q: Choose the word that is opposite in meaning to 'subtle' as used in the passage.
+A: Delicate
+B: Faint
+C: Obvious
+D: Quiet
+ANS: C
+EXP: 'Subtle' means delicate or not immediately noticeable; its direct antonym is 'obvious'.
+---
+ID: SET1_EN_06
+Q: "Although many neighbours considered her habit a waste of time, Meera noticed subtle patterns." — What kind of sentence is this?
+A: Simple sentence
+B: Compound sentence
+C: Complex sentence
+D: Imperative sentence
+ANS: C
+EXP: The sentence contains a subordinate adverbial clause introduced by 'Although' and a main clause, making it a complex sentence.
+---
+ID: SET1_EN_07
+Q: Identify the passive voice of the sentence: "The town organised a weekend clean-up drive."
+A: A weekend clean-up drive is organised by the town.
+B: A weekend clean-up drive was organised by the town.
+C: A weekend clean-up drive has been organised by the town.
+D: A weekend clean-up drive had been organised by the town.
+ANS: B
+EXP: Simple past active ('organised') converts to 'was + past participle' ('was organised') in passive voice.
+---
+ID: SET1_EN_08
+Q: In the sentence "She walked along the quiet canal", what part of speech is the word 'along'?
+A: Conjunction
+B: Adverb
+C: Preposition
+D: Interjection
+ANS: C
+EXP: Here 'along' links the verb 'walked' to its object 'the quiet canal', functioning as a preposition.
+---
+END_PASSAGE
+---
+PASSAGE:
+Beneath the banyan's leafy shade,
+The weary traveller rests his head;
+The gentle breeze sings through the boughs,
+And whispers peace where shadows spread.
+No golden crown the old tree wears,
+Yet freely gives its cooling grace,
+A silent friend to bird and man,
+It stands with calm and timeless face.
+---
+ID: SET1_EN_09
+Q: Where does the weary traveller rest his head?
+A: Inside a marble palace
+B: Beneath the banyan's leafy shade
+C: Beside a roaring waterfall
+D: Upon a mountain ridge
+ANS: B
+EXP: The opening two lines clearly state that the weary traveller rests beneath the banyan's leafy shade.
+---
+ID: SET1_EN_10
+Q: Which figure of speech is used in "The gentle breeze sings through the boughs"?
+A: Simile
+B: Personification
+C: Oxymoron
+D: Hyperbole
+ANS: B
+EXP: Giving the human action of singing and whispering to a non-human element (the breeze) is personification.
+---
+ID: SET1_EN_11
+Q: What is the rhyme scheme of the second stanza (lines 5–8)?
+A: AABB
+B: ABAB
+C: ABCB
+D: AAAA
+ANS: C
+EXP: Lines 5–8 end with 'wears' (A), 'grace' (B), 'man' (C), and 'face' (B), forming an ABCB rhyme scheme.
+---
+ID: SET1_EN_12
+Q: In the poem, the word 'weary' means:
+A: Angry
+B: Tired
+C: Wealthy
+D: Curious
+ANS: B
+EXP: 'Weary' means exhausted or very tired after travel or effort.
+---
+ID: SET1_EN_13
+Q: Why does the poet call the banyan tree "a silent friend"?
+A: Because it drops gold coins for travellers
+B: Because it blocks sunlight from nearby crops
+C: Because it selflessly offers cool shade and shelter to both birds and humans
+D: Because it grows only inside quiet forests
+ANS: C
+EXP: The poet highlights the banyan tree's selfless generosity in giving cool grace and shelter to both bird and man without expecting reward.
+---
+ID: SET1_EN_14
+Q: Which word in the poem is an adjective describing the banyan's 'face'?
+A: Freely
+B: Timeless
+C: Whispers
+D: Boughs
+ANS: B
+EXP: Both 'calm' and 'timeless' modify the noun 'face', functioning as adjectives.
+---
+ID: SET1_EN_15
+Q: Choose the correct meaning of the word 'boughs' in the poem.
+A: Deep roots
+B: Main branches of a tree
+C: Fallen dry leaves
+D: Garden fences
+ANS: B
+EXP: 'Boughs' refers to the main, large branches of a tree.
+---
+END_PASSAGE
+---
+ID: SET1_EN_16
+T: language_acquisition
+Q: According to Stephen Krashen's Monitor Model, 'Comprehensible Input' is best represented by which formula?
+A: i - 1
+B: i + 1
+C: i × 2
+D: i + 0
+ANS: B
+EXP: Krashen's Input Hypothesis (i + 1) states that learners acquire language best when exposed to input slightly above their current level of competence (i).
+---
+ID: SET1_EN_17
+T: teaching_methods_en
+Q: Which method of teaching English completely avoids using the learners' mother tongue and emphasises direct association between word and object?
+A: Grammar-Translation Method
+B: Direct Method
+C: Bilingual Method
+D: Dr. West's New Method
+ANS: B
+EXP: The Direct Method teaches English exclusively in English through real objects, actions, and conversation without translation into the mother tongue.
+---
+ID: SET1_EN_18
+T: teaching_methods_en
+Q: What is the primary focus of Communicative Language Teaching (CLT)?
+A: Memorising long lists of irregular verbs
+B: Translating literary prose word for word
+C: Developing communicative competence through meaningful real-life interaction
+D: Practising silent handwriting drills only
+ANS: C
+EXP: CLT prioritises functional fluency and authentic communication over isolated memorisation of grammatical rules.
+---
+ID: SET1_EN_19
+T: lsrw_reading_writing
+Q: A teacher asks students to read a short story quickly to get the overall gist or central idea. This reading sub-skill is called:
+A: Scanning
+B: Skimming
+C: Proofreading
+D: Intensive reading
+ANS: B
+EXP: Skimming involves reading rapidly to capture the general overview or main idea, whereas scanning searches for a specific piece of data.
+---
+ID: SET1_EN_20
+T: lsrw_listening_speaking
+Q: Which pair represents the 'Productive Skills' (Active Skills) of language?
+A: Listening and Reading
+B: Speaking and Writing
+C: Listening and Speaking
+D: Reading and Writing
+ANS: B
+EXP: Speaking and Writing require learners to produce language output, making them productive skills; Listening and Reading are receptive skills.
+---
+ID: SET1_EN_21
+T: phonetics_phonics
+Q: The smallest unit of sound in a language that can distinguish one word from another (such as /p/ and /b/ in 'pat' and 'bat') is called a:
+A: Morpheme
+B: Phoneme
+C: Syntax
+D: Clause
+ANS: B
+EXP: A phoneme is the smallest distinctive sound unit in a language, whereas a morpheme is the smallest meaningful grammatical unit.
+---
+ID: SET1_EN_22
+T: phonetics_phonics
+Q: How many morphemes are present in the English word 'unhappily'?
+A: One
+B: Two
+C: Three
+D: Four
+ANS: C
+EXP: 'Unhappily' consists of three morphemes: the prefix 'un-' + root 'happy' + suffix '-ly'.
+---
+ID: SET1_EN_23
+T: multilingual_tlm
+Q: Using everyday real-life objects like bus tickets, menus, and fruit baskets in an English classroom is known as using:
+A: Realia
+B: Phonetics
+C: Dictation
+D: Translation
+ANS: A
+EXP: Realia refers to real, tangible objects from daily life brought into the classroom to make vocabulary and communication concrete and engaging.
+---
+ID: SET1_EN_24
+T: remedial_evaluation_en
+Q: Why should a primary English teacher view students' grammatical errors constructively?
+A: Errors show that the child cannot learn a second language
+B: Errors serve as indicators of the learner's developing understanding and guide remedial support
+C: Errors prove that English should only be taught in high school
+D: Errors should be ignored permanently without feedback
+ANS: B
+EXP: Error analysis reveals how learners are internalising language rules and helps the teacher plan targeted scaffolding and remedial instruction.
+---
+ID: SET1_EN_25
+T: lsrw_reading_writing
+Q: Reading long storybooks or magazines outside the syllabus primarily for pleasure and general fluency is known as:
+A: Intensive reading
+B: Extensive reading
+C: Loud drilling
+D: Mechanical decoding
+ANS: B
+EXP: Extensive reading encourages reading longer, enjoyable texts independently to build vocabulary, reading speed, and love for reading.
+---
+ID: SET1_EN_26
+T: teaching_methods_en
+Q: Which approach to teaching English was developed by C. J. Dodson and allows limited, strategic use of the mother tongue by the teacher only?
+A: Direct Method
+B: Bilingual Method
+C: Audio-Lingual Method
+D: Silent Way
+ANS: B
+EXP: C. J. Dodson's Bilingual Method permits the teacher to use the mother tongue briefly to clarify meanings of new words and patterns, saving time without constant translation by students.
+---
+ID: SET1_EN_27
+T: language_acquisition
+Q: According to Noam Chomsky, children acquire complex grammatical structures rapidly because they possess an innate:
+A: Stimulus-Response habit bank
+B: Language Acquisition Device (LAD)
+C: External dictionary memory
+D: Mechanical imitation reflex
+ANS: B
+EXP: Chomsky proposed that humans are biologically equipped with an innate Language Acquisition Device (LAD) governed by Universal Grammar.
+---
+ID: SET1_EN_28
+T: multilingual_tlm
+Q: In the Indian classroom context, the Three-Language Formula was originally recommended by the:
+A: Macaulay Minute
+B: Kothari Commission (1964–66)
+C: Hunter Commission
+D: Sadler Commission
+ANS: B
+EXP: The Kothari Commission (1964–66) recommended the Three-Language Formula (regional/mother tongue, Hindi/English, and a third modern language) to promote multilingual harmony.
+---
+ID: SET1_EN_29
+T: lsrw_listening_speaking
+Q: Which classroom activity is most effective for developing oral fluency and confidence among Class IV English learners?
+A: Copying ten pages from the textbook silently
+B: Pair work and role-play based on familiar situations like a shop or playground
+C: Memorising dictionary definitions alphabetically
+D: Taking weekly spelling dictation tests only
+ANS: B
+EXP: Interactive role-play and pair work give learners a safe, meaningful context to practise spoken English naturally.
+---
+ID: SET1_EN_30
+T: remedial_evaluation_en
+Q: Which of the following best describes Continuous and Comprehensive Evaluation (CCE) in an English language classroom?
+A: Testing only grammar rules in the final annual examination
+B: Ongoing assessment of listening, speaking, reading, writing, and classroom participation throughout the year
+C: Ranking students weekly based on handwriting neatness
+D: Giving only true/false worksheets once a semester
+ANS: B
+EXP: CCE assesses all four language skills and co-scholastic progress continuously across the academic year to support holistic growth.
+---
+SUBJECT: math
+ID: SET1_MATH_01
+T: number_system
+Q: ৪৭,২৭৫ সংখ্যাটিতে দুটি '৭'-এর স্থানীয় মানের (Place Value) পার্থক্য কত?
+A: ৬,৯৩০
+B: ৬,৯৭০
+C: ৭,০৭০
+D: ৬,৩০০
+ANS: A
+EXP: হাজারের ঘরের ৭-এর স্থানীয় মান = ৭০০০ এবং দশকের ঘরের ৭-এর স্থানীয় মান = ৭০; পার্থক্য = ৭০০০ − ৭০ = ৬,৯৩০।
+---
+ID: SET1_MATH_02
+T: prime_divisibility
+Q: প্রথম পাঁচটি মৌলিক সংখ্যার (Prime Numbers) যোগফল কত?
+A: ১৮
+B: ২৬
+C: ২৮
+D: ২৯
+ANS: C
+EXP: প্রথম পাঁচটি মৌলিক সংখ্যা হলো ২, ৩, ৫, ৭ ও ১১। এদের যোগফল = ২ + ৩ + ৫ + ৭ + ১১ = ২৮। (মনে রাখুন, ১ মৌলিক সংখ্যা নয়।)
+---
+ID: SET1_MATH_03
+T: lcm_hcf
+Q: দুটি সংখ্যার গ.সা.গু ১২ এবং ল.সা.গু ১৪৪। একটি সংখ্যা ৩৬ হলে, অপর সংখ্যাটি কত?
+A: ৪২
+B: ৪৮
+C: ৫৪
+D: ৬০
+ANS: B
+EXP: দুটি সংখ্যার গুণফল = ল.সা.গু × গ.সা.গু। সুতরাং অপর সংখ্যা = (১২ × ১৪৪) / ৩৬ = ৪৮।
+---
+ID: SET1_MATH_04
+T: fraction_decimal
+Q: নিচের ভগ্নাংশগুলির মধ্যে কোনটি বৃহত্তম?
+A: ২/৩
+B: ৩/৫
+C: ৫/৮
+D: ৭/১২
+ANS: A
+EXP: দশমিকে প্রকাশ করলে ২/৩ ≈ ০.৬৬৭, ৩/৫ = ০.৬০, ৫/৮ = ০.৬২৫, ৭/১২ ≈ ০.৫৮৩। তাই ২/৩ বৃহত্তম।
+---
+ID: SET1_MATH_05
+T: simplification_bodmas
+Q: সরল মান নির্ণয় করো: ৪৮ ÷ ৬ × ৪ + ১২ − ৫ = ?
+A: ৩৫
+B: ৩৯
+C: ৪১
+D: ৯
+ANS: B
+EXP: BODMAS নিয়ম অনুযায়ী: (৪৮ ÷ ৬) × ৪ + ১২ − ৫ = ৮ × ৪ + ১২ − ৫ = ৩২ + ১২ − ৫ = ৩৯।
+---
+ID: SET1_MATH_06
+T: percentage
+Q: ৪০০-এর ৩৫% + ১৫০-এর ২০% = কত?
+A: ১৫০
+B: ১৬০
+C: ১৭০
+D: ১৮৫
+ANS: C
+EXP: ৪০০-এর ৩৫% = ১৪০ এবং ১৫০-এর ২০% = ৩০; মোট = ১৪০ + ৩০ = ১৭০।
+---
+ID: SET1_MATH_07
+T: profit_loss
+Q: একটি ঘড়ির ক্রয়মূল্য ৮০০ টাকা। ১৫% লাভে বিক্রি করলে ঘড়িটির বিক্রয়মূল্য কত হবে?
+A: ৯০০ টাকা
+B: ৯২০ টাকা
+C: ৯৫০ টাকা
+D: ৮৮০ টাকা
+ANS: B
+EXP: লাভ = ৮০০-এর ১৫% = ১২০ টাকা। সুতরাং বিক্রয়মূল্য = ৮০০ + ১২০ = ৯২০ টাকা।
+---
+ID: SET1_MATH_08
+T: simple_interest
+Q: বার্ষিক ৮% সরল সুদের হারে ৫,০০০ টাকার ৩ বছরের সুদ কত টাকা হবে?
+A: ১,০০০ টাকা
+B: ১,১২০ টাকা
+C: ১,২০০ টাকা
+D: ১,৪০০ টাকা
+ANS: C
+EXP: সরল সুদ I = (P × R × T) / ১০০ = (৫০০০ × ৮ × ৩) / ১০০ = ১,২০০ টাকা।
+---
+ID: SET1_MATH_09
+T: ratio_proportion
+Q: ৬৩০ টাকাকে ৪ : ৫ অনুপাতে ভাগ করলে বৃহত্তর ভাগটি কত টাকা হবে?
+A: ২৮০ টাকা
+B: ৩২০ টাকা
+C: ৩৫০ টাকা
+D: ৩৬০ টাকা
+ANS: C
+EXP: অনুপাতের সমষ্টি = ৪ + ৫ = ৯। বৃহত্তর ভাগ = (৫/৯) × ৬৩০ = ৩৫০ টাকা।
+---
+ID: SET1_MATH_10
+T: average
+Q: পাঁচটি সংখ্যার গড় ২৪। যদি ওই সংখ্যাগুলির সঙ্গে আরও একটি সংখ্যা ৩৬ যুক্ত করা হয়, তবে ছয়টি সংখ্যার নতুন গড় কত হবে?
+A: ২৫
+B: ২৬
+C: ২৭
+D: ২৮
+ANS: B
+EXP: প্রথম ৫টি সংখ্যার সমষ্টি = ৫ × ২৪ = ১২০। ৩৬ যোগ করলে ৬টি সংখ্যার সমষ্টি = ১৫৬; নতুন গড় = ১৫৬ ÷ ৬ = ২৬।
+---
+ID: SET1_MATH_11
+T: time_work
+Q: 'ক' একটি কাজ ১২ দিনে এবং 'খ' ওই কাজটি ২৪ দিনে শেষ করতে পারে। দুজনে একত্রে কাজটি করলে কত দিনে শেষ হবে?
+A: ৬ দিনে
+B: ৮ দিনে
+C: ৯ দিনে
+D: ১০ দিনে
+ANS: B
+EXP: একত্রে ১ দিনের কাজ = ১/১২ + ১/২৪ = ৩/২৪ = ১/৮ অংশ। সুতরাং সম্পূর্ণ কাজটি ৮ দিনে শেষ হবে।
+---
+ID: SET1_MATH_12
+T: train_boat
+Q: ১৫০ মিটার দীর্ঘ একটি ট্রেন ১০ সেকেন্ডে একটি টেলিগ্রাফ পোস্ট অতিক্রম করে। ঘণ্টায় ট্রেনটির গতিবেগ কত কিমি?
+A: ৪৫ কিমি/ঘণ্টা
+B: ৫০ কিমি/ঘণ্টা
+C: ৫৪ কিমি/ঘণ্টা
+D: ৬০ কিমি/ঘণ্টা
+ANS: C
+EXP: গতিবেগ = ১৫০ / ১০ = ১৫ মিটার/সেকেন্ড = ১৫ × (১৮/৫) = ৫৪ কিমি/ঘণ্টা।
+---
+ID: SET1_MATH_13
+T: mensuration_2d
+Q: একটি আয়তক্ষেত্রের দৈর্ঘ্য ১৮ সেমি এবং প্রস্থ ১২ সেমি হলে, আয়তক্ষেত্রটির পরিসীমা কত?
+A: ৩০ সেমি
+B: ৫০ সেমি
+C: ৬০ সেমি
+D: ২১৬ সেমি
+ANS: C
+EXP: আয়তক্ষেত্রের পরিসীমা = ২ × (দৈর্ঘ্য + প্রস্থ) = ২ × (১৮ + ১২) = ৬০ সেমি।
+---
+ID: SET1_MATH_14
+T: mensuration_3d
+Q: একটি ঘনকের (Cube) প্রতিটি বাহুর দৈর্ঘ্য ৫ সেমি হলে, ঘনকটির সমগ্রতলের ক্ষেত্রফল কত বর্গসেমি?
+A: ১২৫ বর্গসেমি
+B: ১৫০ বর্গসেমি
+C: ১০০ বর্গসেমি
+D: ১৭৫ বর্গসেমি
+ANS: B
+EXP: ঘনকের সমগ্রতলের ক্ষেত্রফল = ৬ × (বাহু)² = ৬ × ২৫ = ১৫০ বর্গসেমি।
+---
+ID: SET1_MATH_15
+T: triangles_angles
+Q: একটি ত্রিভুজের দুটি কোণের মান যথাক্রমে ৪৫° এবং ৬৫° হলে, তৃতীয় কোণটির মান কত?
+A: ৬০°
+B: ৭০°
+C: ৭৫°
+D: ৮০°
+ANS: B
+EXP: ত্রিভুজের তিনটি কোণের সমষ্টি ১৮০°। সুতরাং তৃতীয় কোণ = ১৮০° − (৪৫° + ৬৫°) = ৭০°।
+---
+ID: SET1_MATH_16
+T: van_hiele_geometry
+Q: ভ্যান হিলে (Van Hiele)-এর জ্যামিতিক চিন্তনের স্তর অনুসারে, যে শিশু কেবল আকৃতি দেখে 'বর্গক্ষেত্র' বা 'ত্রিভুজ' চিনতে পারে কিন্তু বৈশিষ্ট্য বিশ্লেষণ করতে পারে না, সে কোন স্তরে রয়েছে?
+A: স্তর ০ — চাক্ষুষীকরণ (Visualization)
+B: স্তর ১ — বিশ্লেষণ (Analysis)
+C: স্তর ২ — অনানুষ্ঠানিক অবরোহণ
+D: স্তর ৩ — অবরোহণ (Deduction)
+ANS: A
+EXP: স্তর ০ (Visualization)-এ শিক্ষার্থীরা জ্যামিতিক চিত্রকে সামগ্রিক চেহারা বা পরিচিত বস্তুর (যেমন দরজা, চাকা) সঙ্গে তুলনা করে চেনে।
+---
+ID: SET1_MATH_17
+T: math_pedagogy_nature
+Q: NCF 2005 অনুসারে বিদ্যালয়ে গণিত শিক্ষার মূল লক্ষ্য কী হওয়া উচিত?
+A: কেবল দ্রুত নামতা মুখস্থ করানো
+B: শিশুর চিন্তন প্রক্রিয়ার গাণিতিকীকরণ (Mathematization of the child's thought processes)
+C: উচ্চতর ক্যালকুলাসের সূত্র প্রাথমিক শ্রেণিতে শেখানো
+D: পরীক্ষায় ১০০ শতাংশ নম্বর পাওয়ার কৌশল শেখানো
+ANS: B
+EXP: NCF 2005-এর মতে গণিত শিক্ষার সংকীর্ণ লক্ষ্য সংখ্যাগত দক্ষতা এবং উচ্চতর মূল লক্ষ্য হলো শিশুর যুক্তিবাদী চিন্তনকে গাণিতিকীকরণ করা।
+---
+ID: SET1_MATH_18
+T: math_pedagogy_nature
+Q: প্রাথমিক স্তরে 'স্থানীয় মান' (Place Value) এবং দশের বান্ডিলের ধারণা মূর্তভাবে বোঝানোর জন্য কোন শিক্ষণ উপকরণটি সবচেয়ে কার্যকর?
+A: চাঁদা (Protractor)
+B: ডিনস ব্লক (Dienes Blocks) বা অ্যাবাকাস
+C: কম্পাস
+D: গ্রাফ পেপার
+ANS: B
+EXP: ডিনস ব্লক (একক, দশক ও শতকের ব্লক) এবং অ্যাবাকাস হাতে-কলমে স্থানীয় মান ও হাতে রেখে যোগ-বিয়োগ বোঝানোর সেরা মূর্ত উপকরণ।
+---
+ID: SET1_MATH_19
+T: van_hiele_geometry
+Q: জিওবোর্ড (Geoboard) ও রাবার ব্যান্ড ব্যবহার করে প্রাথমিক শ্রেণির শিক্ষার্থীদের কোন ধারণাটি সবচেয়ে ভালোভাবে শেখানো যায়?
+A: ঘড়ির সময় দেখা
+B: মৌলিক জ্যামিতিক আকৃতি, পরিসীমা ও ক্ষেত্রফল
+C: দশমিকের ভাগ
+D: সরল সুদের হিসাব
+ANS: B
+EXP: জিওবোর্ডে পেরেক ও রাবার ব্যান্ডের সাহায্যে শিশুরা সহজেই ত্রিভুজ, বর্গক্ষেত্র, আয়তক্ষেত্র তৈরি করে তাদের পরিসীমা ও ক্ষেত্রফল বুঝতে পারে।
+---
+ID: SET1_MATH_20
+T: math_pedagogy_nature
+Q: 'বিশেষ উদাহরণ পর্যবেক্ষণ করে সাধারণ সূত্রে পৌঁছানো' — এটি গণিত শিক্ষণের কোন পদ্ধতি?
+A: অবরোহী পদ্ধতি (Deductive Method)
+B: আরোহী পদ্ধতি (Inductive Method)
+C: বক্তৃতা পদ্ধতি
+D: বিশ্লেষণ পদ্ধতি
+ANS: B
+EXP: আরোহী পদ্ধতিতে (Inductive Method) একাধিক মূর্ত উদাহরণ পরীক্ষা করে শিক্ষার্থীরা নিজেরাই সাধারণ সূত্র আবিষ্কার করে, যা প্রাথমিক স্তরের জন্য আদর্শ।
+---
+ID: SET1_MATH_21
+T: math_pedagogy_nature
+Q: জর্জ পোলিয়া (George Polya) প্রদত্ত গাণিতিক সমস্যা সমাধানের চারটি ধাপের সঠিক ক্রম কোনটি?
+A: পরিকল্পনা → সমস্যা বোঝা → সমাধান → যাচাই
+B: সমস্যা বোঝা → পরিকল্পনা তৈরি → পরিকল্পনা কার্যকর করা → পুনর্বিবেচনা/যাচাই
+C: সমাধান → যাচাই → সমস্যা বোঝা → মুখস্থ করা
+D: সূত্র লেখা → গুণ করা → উত্তর মেলানো → মুছে ফেলা
+ANS: B
+EXP: পোলিয়ার চার ধাপ হলো: Understand the problem → Devise a plan → Carry out the plan → Look back (যাচাই করা)।
+---
+ID: SET1_MATH_22
+T: math_error_remedial
+Q: দ্বিতীয় শ্রেণির একটি শিশু ৩৫ + ২৭ = ৫১২ লিখল। এই ভুলের মূল কারণ কী?
+A: শিশুটির যোগের কোনো ধারণাই নেই
+B: শিশুটির স্থানীয় মান ও হাতে রেখে যোগ (Regrouping)-এর ধারণা স্পষ্ট হয়নি
+C: শিশুটি অঙ্কগুলো পড়তে পারছে না
+D: শিশুটির দৃষ্টিশক্তির সমস্যা রয়েছে
+ANS: B
+EXP: এককের ঘরের ৫+৭=১২ এবং দশকের ঘরের ৩+২=৫ পাশাপাশি বসিয়ে ৫১২ লেখা প্রমাণ করে যে শিশুটির পুনর্গঠন বা হাতে রাখার (Regrouping) ধারণা তৈরি হয়নি।
+---
+ID: SET1_MATH_23
+T: math_pedagogy_nature
+Q: নিচের কোনটি একটি 'মুক্তপ্রান্ত প্রশ্নের' (Open-ended Question) উদাহরণ?
+A: ১৫ × ৪ এর মান কত?
+B: এমন দুটি সংখ্যা লেখো যাদের যোগফল ২৪ হয়।
+C: একটি সমকোণের মান কত ডিগ্রি?
+D: ৭-এর বর্গ কত?
+ANS: B
+EXP: যে প্রশ্নের একাধিক সঠিক উত্তর সম্ভব (যেমন ১০+১৪, ১২+১২, ২০+৪) তাকে মুক্তপ্রান্ত প্রশ্ন বলে, যা সৃজনশীল গাণিতিক চিন্তন বাড়ায়।
+---
+ID: SET1_MATH_24
+T: math_error_remedial
+Q: প্রাথমিক শিক্ষার্থীদের মধ্যে 'গণিত ভীতি' (Math Anxiety) দূর করার সবচেয়ে কার্যকর উপায় কোনটি?
+A: প্রতিদিন কঠিন সময়বদ্ধ পরীক্ষা নেওয়া
+B: দৈনন্দিন জীবনের খেলা, গল্প ও মূর্ত উপকরণের মাধ্যমে আনন্দদায়ক পরিবেশে গণিত শেখানো
+C: ভুল হলেই শাস্তি দেওয়া
+D: দুর্বল শিক্ষার্থীদের বোর্ডে অঙ্ক করতে না ডাকা
+ANS: B
+EXP: ভয়মুক্ত পরিবেশে বাস্তব উদাহরণ, খেলা ও হাতে-কলমে কাজের মাধ্যমে গণিত শেখালে শিক্ষার্থীদের আত্মবিশ্বাস বাড়ে এবং গণিত ভীতি দূর হয়।
+---
+ID: SET1_MATH_25
+T: math_error_remedial
+Q: সংখ্যা চিনতে, সাধারণ যোগ-বিয়োগ করতে এবং ঘড়ির সময় বা টাকার হিসাব বুঝতে ক্রমাগত অসুবিধা হওয়া কোন শিখন অক্ষমতার লক্ষণ?
+A: ডিসলেক্সিয়া
+B: ডিসক্যালকুলিয়া (Dyscalculia)
+C: ডিসগ্রাফিয়া
+D: অ্যাফেসিয়া
+ANS: B
+EXP: গাণিতিক সংখ্যাবোধ, গণনা ও যুক্তিবোধ সম্পর্কিত শিখন অক্ষমতাকে ডিসক্যালকুলিয়া (Dyscalculia) বলা হয়।
+---
+ID: SET1_MATH_26
+T: van_hiele_geometry
+Q: প্রাচীন চিনা ধাঁধা 'ট্যানগ্রাম' (Tangram) শ্রেণিকক্ষে ব্যবহার করলে শিক্ষার্থীর কোন দক্ষতা সবচেয়ে বেশি বিকশিত হয়?
+A: স্থানিক উপলব্ধি (Spatial Understanding) ও জ্যামিতিক আকৃতির সম্পর্ক বোঝা
+B: দ্রুত দীর্ঘ ভাগ করার ক্ষমতা
+C: সরল সুদ নির্ণয়ের গতি
+D: গ.সা.গু নির্ণয়
+ANS: A
+EXP: ৭টি জ্যামিতিক টুকরো সাজিয়ে বিভিন্ন আকৃতি তৈরির খেলা ট্যানগ্রাম শিশুদের স্থানিক দক্ষতা (Spatial reasoning) ও সৃজনশীলতা বাড়ায়।
+---
+ID: SET1_MATH_27
+T: math_pedagogy_nature
+Q: গণিতের প্রকৃতি সম্পর্কিত নিচের কোন বক্তব্যটি সঠিক নয়?
+A: গণিত যুক্তিনির্ভর ও ক্রমবিন্যস্ত (Hierarchical) বিষয়
+B: গণিতের নিজস্ব প্রতীকী ভাষা রয়েছে
+C: গাণিতিক সত্য স্থান ও কাল ভেদে পরিবর্তিত হয়
+D: গণিত বিমূর্ত ধারণার বিকাশ ঘটায়
+ANS: C
+EXP: গাণিতিক সত্য সর্বজনীন ও যুক্তিসিদ্ধ; এটি স্থান বা কাল ভেদে পরিবর্তিত হয় না (যেমন ২+২=৪ সর্বত্রই সত্য)।
+---
+ID: SET1_MATH_28
+T: math_error_remedial
+Q: গণিতে নির্ণায়ক অভীক্ষার (Diagnostic Test) মূল লক্ষ্য কী?
+A: শ্রেণিতে প্রথম-দ্বিতীয়-তৃতীয় বাছাই করা
+B: কোনো নির্দিষ্ট গাণিতিক ধারণায় শিক্ষার্থীর দুর্বলতার সঠিক ক্ষেত্র খুঁজে বের করা
+C: বার্ষিক ফলাফলের গ্রেড দেওয়া
+D: অভিভাবকদের সতর্ক করা
+ANS: B
+EXP: নির্ণায়ক অভীক্ষা নম্বর দেওয়ার জন্য নয়, বরং শিক্ষার্থীর নির্দিষ্ট গাণিতিক ত্রুটির কারণ নির্ণয় করে সংশোধনমূলক পাঠদানের ভিত্তি তৈরি করে।
+---
+ID: SET1_MATH_29
+T: math_pedagogy_nature
+Q: 'অজানা থেকে জানার দিকে' অগ্রসর হয়ে গাণিতিক সমস্যাকে ক্ষুদ্র ক্ষুদ্র অংশে ভেঙে সমাধান খোঁজার পদ্ধতিকে কী বলে?
+A: সংশ্লেষণ পদ্ধতি (Synthetic Method)
+B: বিশ্লেষণ পদ্ধতি (Analytic Method)
+C: বক্তৃতা পদ্ধতি
+D: প্রকল্প পদ্ধতি
+ANS: B
+EXP: বিশ্লেষণ পদ্ধতিতে (Analytic Method) অজানা বা যা প্রমাণ করতে হবে সেখান থেকে শুরু করে জানা তথ্যে পৌঁছানো হয়, যা যুক্তি তৈরিতে সহায়ক।
+---
+ID: SET1_MATH_30
+T: math_pedagogy_nature
+Q: চতুর্থ শ্রেণির শিক্ষার্থীদের 'ভগ্নাংশের সমতুল্যতা' (Equivalent Fractions) বোঝাতে শিক্ষকের কোন কাজটি সবচেয়ে উপযুক্ত হবে?
+A: শুধু লব ও হরকে একই সংখ্যা দিয়ে গুণ করার নিয়ম বোর্ডে লিখে দেওয়া
+B: সমান মাপের কাগজ ভাঁজ করে ১/২, ২/৪ ও ৪/৮ অংশ রঙ করে তুলনা করানো
+C: ২০টি সমতুল্য ভগ্নাংশ মুখস্থ করতে বলা
+D: উচ্চতর শ্রেণির বই থেকে সংজ্ঞা পড়ানো
+ANS: B
+EXP: কাগজ ভাঁজ (Paper folding) ও ভগ্নাংশ-পট্টি ব্যবহার করে মূর্ত অভিজ্ঞতা দিলে শিশুরা চোখে দেখে বুঝতে পারে যে ১/২ ও ২/৪ সমান পরিমাণ।
+---
+SUBJECT: evs
+ID: SET1_EVS_01
+T: atmosphere_layers
+Q: বায়ুমণ্ডলের কোন স্তরে ওজোন গ্যাসের স্তর অবস্থান করে, যা সূর্যের ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে?
+A: ট্রপোস্ফিয়ার
+B: স্ট্র্যাটোস্ফিয়ার
+C: মেসোস্ফিয়ার
+D: এক্সোস্ফিয়ার
+ANS: B
+EXP: স্ট্র্যাটোস্ফিয়ারে (ভূপৃষ্ঠ থেকে প্রায় ২০–৩৫ কিমি উচ্চতায়) ওজোন স্তর অবস্থান করে এবং জীবজগৎকে অতিবেগুনি রশ্মি থেকে রক্ষা করে।
+---
+ID: SET1_EVS_02
+T: food_chain_web
+Q: বাস্তুতন্ত্রের খাদ্যশৃঙ্খলে একটি পুষ্টিস্তর থেকে পরবর্তী পুষ্টিস্তরে মাত্র ১০% শক্তি স্থানান্তরিত হয় — এই সূত্রটি কে প্রবর্তন করেন?
+A: এ. জি. ট্যান্সলে
+B: রেমন্ড লিন্ডেম্যান
+C: চার্লস ডারউইন
+D: আর্নেস্ট হেকেল
+ANS: B
+EXP: ১৯৪২ সালে বাস্তুবিদ রেমন্ড লিন্ডেম্যান শক্তির দশ শতাংশ সূত্র (10% Energy Law) প্রবর্তন করেন।
+---
+ID: SET1_EVS_03
+T: ecosystem_biomes
+Q: 'ইকোসিস্টেম' বা 'বাস্তুতন্ত্র' (Ecosystem) শব্দটি সর্বপ্রথম কে ব্যবহার করেন?
+A: এ. জি. ট্যান্সলে
+B: ওডাম
+C: লিনিয়াস
+D: গ্রেগর মেন্ডেল
+ANS: A
+EXP: ১৯৩৫ সালে ব্রিটিশ উদ্ভিদবিদ আর্থার জর্জ ট্যান্সলে সর্বপ্রথম 'Ecosystem' শব্দটি প্রবর্তন করেন।
+---
+ID: SET1_EVS_04
+T: water_pollution_conserv
+Q: জলে কোন বিষাক্ত ধাতুর দূষণের ফলে 'মিনামাটা' (Minamata) রোগ হয়?
+A: ক্যাডমিয়াম
+B: পারদ (Mercury)
+C: আর্সেনিক
+D: সীসা
+ANS: B
+EXP: জাপানের মিনামাটা উপসাগরে পারদ (মিথাইল মার্কারি) দূষিত মাছ খাওয়ার ফলে মিনামাটা রোগ দেখা দিয়েছিল; আর ক্যাডমিয়াম দূষণে 'ইতাই-ইতাই' রোগ হয়।
+---
+ID: SET1_EVS_05
+T: rivers_wetlands
+Q: পশ্চিমবঙ্গের কোন জলাভূমিটি আন্তর্জাতিক গুরুত্বসম্পন্ন 'রামসার সাইট' (Ramsar Site) হিসেবে স্বীকৃত?
+A: পূর্ব কলকাতা জলাভূমি ও সুন্দরবন জলাভূমি
+B: কেবল দিঘা সমুদ্রসৈকত
+C: কেবল দার্জিলিং পাহাড়
+D: পুরুলিয়ার অযোধ্যা পাহাড়
+ANS: A
+EXP: পূর্ব কলকাতা জলাভূমি (২০০২) এবং সুন্দরবন জলাভূমি (২০১৯) — পশ্চিমবঙ্গের এই দুটি অঞ্চল আন্তর্জাতিক রামসার সাইট হিসেবে স্বীকৃত।
+---
+ID: SET1_EVS_06
+T: national_parks_wb
+Q: পশ্চিমবঙ্গের কোন জাতীয় উদ্যানটি একশৃঙ্গ গণ্ডার (One-horned Rhinoceros) সংরক্ষণের জন্য বিখ্যাত?
+A: সিঙ্গালীলা জাতীয় উদ্যান
+B: জলদাপাড়া জাতীয় উদ্যান
+C: নেওড়া ভ্যালি জাতীয় উদ্যান
+D: সুন্দরবন জাতীয় উদ্যান
+ANS: B
+EXP: আলিপুরদুয়ার জেলার জলদাপাড়া জাতীয় উদ্যান (এবং গরুমারা) পশ্চিমবঙ্গে একশৃঙ্গ গণ্ডার সংরক্ষণের প্রধান কেন্দ্র।
+---
+ID: SET1_EVS_07
+T: air_noise_pollution
+Q: অম্লবৃষ্টি বা অ্যাসিড বৃষ্টির (Acid Rain) জন্য প্রধানত কোন দুটি গ্যাস দায়ী?
+A: অক্সিজেন ও হাইড্রোজেন
+B: সালফার ডাই-অক্সাইড (SO₂) ও নাইট্রোজেনের অক্সাইড (NOₓ)
+C: হিলিয়াম ও আর্গন
+D: মিথেন ও অ্যামোনিয়া
+ANS: B
+EXP: কলকারখানা ও যানবাহন থেকে নির্গত SO₂ ও NOₓ জলীয় বাষ্পের সঙ্গে বিক্রিয়া করে সালফিউরিক ও নাইট্রিক অ্যাসিড তৈরি করে, যা অম্লবৃষ্টি রূপে ঝরে।
+---
+ID: SET1_EVS_08
+T: renewable_energy
+Q: নিচের কোনটি একটি অচিরাচরিত ও নবায়নযোগ্য (Renewable) শক্তির উৎস?
+A: কয়লা
+B: খনিজ তেল
+C: সৌরশক্তি
+D: প্রাকৃতিক গ্যাস
+ANS: C
+EXP: সৌরশক্তি, বায়ুশক্তি ও জোয়ার-ভাটা শক্তি অফুরন্ত ও পরিবেশবান্ধব নবায়নযোগ্য শক্তির উৎস; কয়লা ও পেট্রোলিয়াম জীবাশ্ম জ্বালানি।
+---
+ID: SET1_EVS_09
+T: vitamins_nutrition
+Q: কোন ভিটামিনের অভাবে 'স্কার্ভি' (Scurvy) রোগ হয়, যার ফলে দাঁতের মাড়ি ফুলে রক্ত পড়ে?
+A: ভিটামিন A
+B: ভিটামিন B₁
+C: ভিটামিন C
+D: ভিটামিন D
+ANS: C
+EXP: ভিটামিন C (অ্যাসকরবিক অ্যাসিড)-এর অভাবে স্কার্ভি হয়; লেবু, আমলকি ও টকজাতীয় ফলে প্রচুর ভিটামিন C থাকে।
+---
+ID: SET1_EVS_10
+T: diseases_immunity
+Q: ম্যালেরিয়া রোগের জীবাণু (Plasmodium) কোন মশার মাধ্যমে মানুষের দেহে ছড়ায়?
+A: স্ত্রী এডিস মশা
+B: স্ত্রী অ্যানোফিলিস মশা
+C: কিউলেক্স মশা
+D: পুরুষ অ্যানোফিলিস মশা
+ANS: B
+EXP: স্ত্রী অ্যানোফিলিস মশা ম্যালেরিয়ার বাহক, আর স্ত্রী এডিস মশা ডেঙ্গু ও চিকুনগুনিয়া রোগ ছড়ায়।
+---
+ID: SET1_EVS_11
+T: plant_structure_photo
+Q: উদ্ভিদের কোন কলার মাধ্যমে মূল দ্বারা শোষিত জল ও খনিজ লবণ পাতায় পৌঁছায়?
+A: ফ্লোয়েম (Phloem)
+B: জাইলেম (Xylem)
+C: পত্ররন্ধ্র
+D: ক্লোরোপ্লাস্ট
+ANS: B
+EXP: জাইলেম কলা জল ও খনিজ লবণ ঊর্ধ্বমুখে পাতায় পরিবহণ করে, আর ফ্লোয়েম কলা পাতায় তৈরি খাদ্য উদ্ভিদের সর্বত্র পৌঁছে দেয়।
+---
+ID: SET1_EVS_12
+T: env_movements
+Q: ১৯৭০-এর দশকে উত্তরাখণ্ডে গাছ কাটার বিরুদ্ধে গড়ে ওঠা 'চিপকো আন্দোলন'-এর অন্যতম প্রধান নেতা কে ছিলেন?
+A: মেধা পাটকর
+B: সুন্দরলাল বহুগুণা
+C: সেলিম আলি
+D: এম. এস. স্বামীনাথন
+ANS: B
+EXP: সুন্দরলাল বহুগুণা ও চণ্ডীপ্রসাদ ভট্ট চিপকো আন্দোলনের নেতৃত্ব দেন, যেখানে গ্রামবাসীরা গাছ জড়িয়ে ধরে অরণ্য রক্ষা করেছিলেন।
+---
+ID: SET1_EVS_13
+T: env_laws_summits
+Q: ভারতে 'পরিবেশ সুরক্ষা আইন' (Environment Protection Act) কত সালে প্রণীত হয়?
+A: ১৯৭২ সালে
+B: ১৯৮০ সালে
+C: ১৯৮৬ সালে
+D: ১৯৯২ সালে
+ANS: C
+EXP: ১৯৮৪ সালের ভোপাল গ্যাস দুর্ঘটনার পর পরিবেশ সংরক্ষণে কঠোর ব্যবস্থা নিতে ১৯৮৬ সালে পরিবেশ সুরক্ষা আইন প্রণীত হয়।
+---
+ID: SET1_EVS_14
+T: natural_disasters
+Q: ভূমিকম্পের তীব্রতা (Magnitude) কোন স্কেলে পরিমাপ করা হয়?
+A: ব্যারোমিটার
+B: রিখটার স্কেল (Richter Scale)
+C: অ্যানিমোমিটার
+D: হাইগ্রোমিটার
+ANS: B
+EXP: সিসমোগ্রাফ যন্ত্রে ভূমিকম্প লিপিবদ্ধ করা হয় এবং এর মাত্রা বা তীব্রতা রিখটার স্কেলে মাপা হয়।
+---
+ID: SET1_EVS_15
+T: agriculture_crops
+Q: নিচের কোনটি ভারতের একটি প্রধান 'খারিফ ফসল' (বর্ষাকালীন ফসল)?
+A: গম
+B: সরিষা
+C: আমন ধান ও পাট
+D: ছোলা
+ANS: C
+EXP: বর্ষাকালে (জুন–জুলাই) চাষ হয় এমন ফসলকে খারিফ ফসল (ধান, পাট, ভুট্টা) এবং শীতকালীন ফসলকে রবি ফসল (গম, সরিষা, ছোলা) বলে।
+---
+ID: SET1_EVS_16
+T: evs_pedagogy_ncf
+Q: NCF 2005 অনুসারে প্রাথমিক স্তরে (তৃতীয় থেকে পঞ্চম শ্রেণি) পরিবেশ বিদ্যার (EVS) পাঠ্যক্রম কয়টি প্রধান থিমের (Broad Themes) ওপর ভিত্তি করে গঠিত?
+A: ৪টি
+B: ৬টি
+C: ৮টি
+D: ১০টি
+ANS: B
+EXP: NCF 2005 অনুযায়ী EVS-এর ৬টি মূল থিম হলো: পরিবার ও বন্ধু, খাদ্য, আশ্রয়, জল, ভ্রমণ এবং আমরা যা তৈরি করি ও করি।
+---
+ID: SET1_EVS_17
+T: evs_pedagogy_ncf
+Q: প্রাথমিক স্তরে পরিবেশ বিদ্যাকে 'সমন্বিত বিষয়' (Integrated Subject) হিসেবে পড়ানো হয়, কারণ এতে কোন তিনটি ক্ষেত্রের ধারণা একত্রে যুক্ত থাকে?
+A: গণিত, বাংলা ও ইংরেজি
+B: বিজ্ঞান, সমাজবিজ্ঞান ও পরিবেশ শিক্ষা
+C: পদার্থবিদ্যা, রসায়ন ও জ্যোতির্বিদ্যা
+D: ইতিহাস, সংগীত ও শরীরশিক্ষা
+ANS: B
+EXP: শিশুরা পরিবেশকে খণ্ডিতভাবে নয়, সমগ্রভাবে দেখে—তাই প্রাথমিক EVS-এ বিজ্ঞান, সমাজবিজ্ঞান ও পরিবেশ শিক্ষাকে সমন্বিত করা হয়েছে।
+---
+ID: SET1_EVS_18
+T: evs_pedagogy_ncf
+Q: NCF 2005 অনুযায়ী প্রথম ও দ্বিতীয় শ্রেণিতে পরিবেশ বিদ্যার আলাদা পাঠ্যপুস্তক না থাকার মূল কারণ কী?
+A: ছোট শিশুদের পরিবেশ জানার প্রয়োজন নেই
+B: এই বয়সে ভাষা ও গণিতের পাঠের মধ্য দিয়েই প্রাসঙ্গিকভাবে পরিবেশের ধারণা দেওয়া হয়
+C: বিদ্যালয়ে বই রাখার জায়গা কম
+D: পরিবেশ বিদ্যা খুব কঠিন বিষয়
+ANS: B
+EXP: ১ম ও ২য় শ্রেণিতে শিশুর বোঝা কমাতে ভাষা ও গণিত শিক্ষার মধ্যেই তাদের পরিচিত পরিবেশের অভিজ্ঞতাগুলো যুক্ত করে শেখানো হয়।
+---
+ID: SET1_EVS_19
+T: evs_activity_eval
+Q: পরিবেশ বিদ্যা শিক্ষাদানে 'শিক্ষামূলক ভ্রমণ' (Field Trip)-এর সবচেয়ে গুরুত্বপূর্ণ শিক্ষাগত মূল্য কী?
+A: শিক্ষার্থীরা পড়াশোনা থেকে একদিনের ছুটি পায়
+B: শিক্ষার্থীরা প্রত্যক্ষ পর্যবেক্ষণ ও বাস্তব অভিজ্ঞতার মাধ্যমে সক্রিয়ভাবে শেখে
+C: শিক্ষকের ক্লাস নেওয়ার পরিশ্রম কমে
+D: কেবল ছবি তোলার সুযোগ হয়
+ANS: B
+EXP: পার্ক, জলাশয়, খামার বা জাদুঘর পরিদর্শনের মাধ্যমে শিশুরা প্রত্যক্ষ অভিজ্ঞতা (First-hand experience) অর্জন করে, যা দীর্ঘস্থায়ী শিখন ঘটায়।
+---
+ID: SET1_EVS_20
+T: evs_activity_eval
+Q: তৃতীয় শ্রেণির শিক্ষার্থীদের 'বীজের অঙ্কুরোদগম' (Seed Germination) শেখানোর সেরা পদ্ধতি কোনটি?
+A: বোর্ডে অঙ্কুরোদগমের সংজ্ঞা লিখে মুখস্থ করানো
+B: শিক্ষার্থীদের ভেজা তুলোয় ছোলা বা মুগ বীজ রেখে প্রতিদিন পরিবর্তন পর্যবেক্ষণ ও নথিভুক্ত করতে দেওয়া
+C: শুধু বইয়ের ছবি দেখিয়ে অধ্যায় শেষ করা
+D: মুখস্থ করে পরীক্ষার খাতায় লিখতে বলা
+ANS: B
+EXP: হাতে-কলমে পরীক্ষণ ও ধারাবাহিক পর্যবেক্ষণের মাধ্যমে শিক্ষার্থীরা বৈজ্ঞানিক প্রক্রিয়াগত দক্ষতা (Process skills) ও প্রকৃত ধারণা অর্জন করে।
+---
+ID: SET1_EVS_21
+T: evs_activity_eval
+Q: নিচের কোনটি পরিবেশ বিদ্যার একটি 'প্রক্রিয়াগত দক্ষতা' (Process Skill) নয়?
+A: পর্যবেক্ষণ (Observing)
+B: শ্রেণিবিন্যাস (Classifying)
+C: অনুমান গঠন (Hypothesizing)
+D: সংজ্ঞা না বুঝে মুখস্থ করা (Rote Memorization)
+ANS: D
+EXP: পর্যবেক্ষণ, শ্রেণিবিন্যাস, পরিমাপ, অনুমান ও সিদ্ধান্ত গ্রহণ EVS-এর মূল প্রক্রিয়াগত দক্ষতা; মুখস্থবিদ্যা এর পরিপন্থী।
+---
+ID: SET1_EVS_22
+T: evs_pedagogy_ncf
+Q: পরিবেশ বিদ্যার ক্লাসে স্থানীয় কৃষক, কুমোর বা স্বাস্থ্যকর্মীকে আমন্ত্রণ জানিয়ে কথা বলানো কীসের উদাহরণ?
+A: সময়ের অপচয়
+B: সম্প্রদায়কে শিক্ষণের সম্পদ (Community as a Learning Resource) হিসেবে ব্যবহার
+C: পাঠ্যক্রম বহির্ভূত কাজ
+D: কেবল বিনোদনমূলক অনুষ্ঠান
+ANS: B
+EXP: স্থানীয় পেশাজীবীদের বাস্তব অভিজ্ঞতা বিদ্যালয়ের বইয়ের জ্ঞানকে জীবনের সঙ্গে যুক্ত করে এবং শ্রমের প্রতি শ্রদ্ধা জাগায়।
+---
+ID: SET1_EVS_23
+T: evs_activity_eval
+Q: শ্রেণিকক্ষে বা খেলার মাঠে শিক্ষার্থীর কোনো উল্লেখযোগ্য আচরণ বা বিশেষ পর্যবেক্ষণের সংক্ষিপ্ত লিখিত বিবরণকে মূল্যায়নের ভাষায় কী বলে?
+A: উপাখ্যানমূলক নথি (Anecdotal Record)
+B: বার্ষিক মার্কশিট
+C: নৈর্ব্যক্তিক প্রশ্নপত্র
+D: হাজিরা খাতা
+ANS: A
+EXP: Anecdotal Record হলো শিক্ষকের দ্বারা লিপিবদ্ধ শিক্ষার্থীর নির্দিষ্ট ও তাৎপর্যপূর্ণ আচরণগত ঘটনার বস্তুনিষ্ঠ সংক্ষিপ্ত বিবরণ।
+---
+ID: SET1_EVS_24
+T: evs_pedagogy_ncf
+Q: একটি আদর্শ প্রাথমিক পরিবেশ বিদ্যা পাঠ্যপুস্তকে নিচের কোন বৈশিষ্ট্যটি থাকা উচিত নয়?
+A: বাস্তব জীবনের গল্প ও সংলাপ
+B: প্রশ্ন করার ও অনুসন্ধানের সুযোগ
+C: কঠিন বৈজ্ঞানিক সংজ্ঞা ও প্রযুক্তিগত পরিভাষার ভারী তালিকা
+D: স্থানীয় বৈচিত্র্যের প্রতিফলন
+ANS: C
+EXP: NCF 2005 অনুযায়ী প্রাথমিক EVS বইয়ে ভারী সংজ্ঞা ও বিমূর্ত পরিভাষা এড়িয়ে সহজ ভাষা ও কৌতূহল-উদ্দীপক কাজের ওপর জোর দেওয়া উচিত।
+---
+ID: SET1_EVS_25
+T: evs_activity_eval
+Q: 'জল সংরক্ষণ' বিষয়ে শিক্ষার্থীদের সচেতন ও সংবেদনশীল করতে একজন শিক্ষকের কোন প্রকল্পটি সবচেয়ে কার্যকর?
+A: জলের রাসায়নিক সংকেত ১০ বার লেখানো
+B: বাড়ি ও বিদ্যালয়ে কোথায় জল অপচয় হচ্ছে তা খুঁজে বের করে তা রোধের উপায় পোস্টার ও আলোচনায় তুলে ধরা
+C: বিশ্বের সমস্ত মহাসাগরের গভীরতা মুখস্থ করানো
+D: শুধু বক্তৃতা দিয়ে ক্লাস শেষ করা
+ANS: B
+EXP: নিজের আশপাশের জল অপচয় পর্যবেক্ষণ ও সমাধানের পরিকল্পনা তৈরি করলে শিক্ষার্থীর মধ্যে পরিবেশগত দায়িত্ববোধ ও সক্রিয় অভ্যাস তৈরি হয়।
+---
+ID: SET1_EVS_26
+T: evs_pedagogy_ncf
+Q: পরিবেশ বিদ্যার ক্লাসে একজন দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীর অংশগ্রহণ নিশ্চিত করতে শিক্ষক কী করবেন?
+A: তাকে শুধু চুপ করে পেছনের বেঞ্চে বসিয়ে রাখবেন
+B: স্পর্শযোগ্য (Tactile) পাতা, বীজ, মাটির মডেল ও মৌখিক বিবরণের মাধ্যমে শেখার সুযোগ দেবেন
+C: তাকে কেবল লিখিত পরীক্ষা থেকে বাদ দেবেন
+D: তাকে অন্য শ্রেণিতে পাঠিয়ে দেবেন
+ANS: B
+EXP: বহুমুখী ইন্দ্রিয়নির্ভর উপকরণ (স্পর্শ, ঘ্রাণ, শ্রবণ) ব্যবহার করলে দৃষ্টিপ্রতিবন্ধী শিক্ষার্থীরাও সক্রিয়ভাবে পরিবেশ বুঝতে পারে।
+---
+ID: SET1_EVS_27
+T: evs_pedagogy_ncf
+Q: পরিবেশ বিদ্যা পাঠদানে 'গল্প ও আখ্যান' (Stories and Narratives) ব্যবহারের প্রধান উপযোগিতা কী?
+A: এতে শিশুরা কল্পনার জগতে হারিয়ে যায় এবং বাস্তব ভুলে যায়
+B: এতে শিশুরা চরিত্রের সঙ্গে একাত্ম হয়ে সংবেদনশীলতা, সহমর্মিতা ও সামাজিক প্রেক্ষাপট সহজে উপলব্ধি করে
+C: এতে সিলেবাস দ্রুত শেষ করা যায়
+D: এতে কোনো প্রশ্নোত্তরের প্রয়োজন হয় না
+ANS: B
+EXP: গল্পের মাধ্যমে জটিল সামাজিক ও পরিবেশগত বিষয় (যেমন অরণ্য রক্ষা, জলকষ্ট) শিশুদের হৃদয়ে গভীর সংবেদনশীলতা ও আগ্রহ সৃষ্টি করে।
+---
+ID: SET1_EVS_28
+T: evs_activity_eval
+Q: একজন শিক্ষার্থী ধারণা করে যে "গাছ মাটি থেকে তৈরি খাবারই শুধু খায়, নিজেরা খাবার তৈরি করে না"। একজন নির্মিতিবাদী শিক্ষক হিসেবে আপনি কী করবেন?
+A: শিক্ষার্থীকে বকা দিয়ে বই মুখস্থ করতে বলবেন
+B: শিক্ষার্থীর পূর্বধারণাটিকে গুরুত্ব দিয়ে সূর্যালোক ও পাতার ভূমিকা নিয়ে সহজ পরীক্ষা ও আলোচনার মাধ্যমে সঠিক ধারণায় নিয়ে আসবেন
+C: তার কথা শুনে হেসে অন্য প্রসঙ্গে চলে যাবেন
+D: বিষয়টি উচ্চমাধ্যমিকে শেখার জন্য রেখে দেবেন
+ANS: B
+EXP: নির্মিতিবাদী দৃষ্টিভঙ্গিতে শিক্ষার্থীর ভ্রান্ত ধারণা (Alternative conception) সংশোধনের সেরা উপায় হলো অনুসন্ধান, প্রশ্ন ও পরীক্ষার মাধ্যমে নতুন ধারণা নির্মাণ করা।
+---
+ID: SET1_EVS_29
+T: evs_activity_eval
+Q: EVS-এ 'মূল্যায়নের সূচক' (Indicators of Assessment) হিসেবে নিচের কোনটি সবচেয়ে বেশি প্রাসঙ্গিক?
+A: সুন্দর হাতের লেখায় বই হুবহু নকল করা
+B: প্রশ্ন করা, পর্যবেক্ষণ, সহযোগিতা, ন্যায়বিচার ও পরিবেশের প্রতি সংবেদনশীলতা
+C: শুধু সঠিক বানান লেখা
+D: শ্রেণিকক্ষে সম্পূর্ণ চুপ করে বসে থাকা
+ANS: B
+EXP: NCERT অনুযায়ী EVS মূল্যায়নের মূল সূচকগুলো হলো পর্যবেক্ষণ, রিপোর্টিং, আলোচনা, ব্যাখ্যা, শ্রেণীকরণ, প্রশ্ন করা, পরীক্ষা-নিরীক্ষা ও পরিবেশের প্রতি উদ্বেগ।
+---
+ID: SET1_EVS_30
+T: evs_pedagogy_ncf
+Q: 'পরিবেশ শিক্ষা' বলতে প্রকৃতপক্ষে কোন তিনটি দিককে একত্রে বোঝানো হয়?
+A: পরিবেশ সম্পর্কে শিক্ষা, পরিবেশের মাধ্যমে শিক্ষা এবং পরিবেশের জন্য শিক্ষা
+B: কেবল বইয়ের শিক্ষা, পরীক্ষার শিক্ষা ও নম্বরের শিক্ষা
+C: কেবল কৃষি শিক্ষা, শিল্প শিক্ষা ও বাণিজ্য শিক্ষা
+D: কেবল ভূগোল শিক্ষা, ইতিহাস শিক্ষা ও নাগরিকত্ব শিক্ষা
+ANS: A
+EXP: পরিবেশ শিক্ষার তিনটি স্তম্ভ হলো — Education ABOUT the environment (জ্ঞান), Education THROUGH the environment (অভিজ্ঞতা), এবং Education FOR the environment (সংরক্ষণ ও দায়িত্ববোধ)।
+---
