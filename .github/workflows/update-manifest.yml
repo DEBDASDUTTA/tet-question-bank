@@ -1,4 +1,4 @@
-name: Auto Update manifest.json
+name: Validate, Deduplicate & Update manifest.json
 
 on:
   push:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 jobs:
-  update-manifest:
+  validate-and-update:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,120 +21,222 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Update manifest.json
+      - name: Validate, deduplicate & update manifest.json
         env:
           BEFORE_SHA: ${{ github.event.before }}
           CURRENT_SHA: ${{ github.sha }}
         run: |
           python3 - <<'EOF'
-          import json, os, re, subprocess
+          import hashlib, json, os, re, subprocess, sys
           from pathlib import Path
 
           SUBJECTS = ["cdp", "bengali", "english", "math", "evs"]
           SET_RE = re.compile(r"^set(\d+)\.txt$", re.IGNORECASE)
+          SEP_RE = re.compile(r"(?m)^[ \t]*---+[ \t]*$")
+          SUBJ_RE = re.compile(r"(?im)^[ \t]*SUBJECT[ \t]*:[ \t]*([A-Za-z]+)[ \t]*$")
+          ANS_RE = re.compile(r"(?<![A-Z])[A-D](?![A-Z])")
+          END_PSG = {"END_PASSAGE", "ENDPASSAGE", "PASSAGE_END", "END PASSAGE", "PASSAGE: NONE", "PASSAGE: END"}
+
+          def q_key(cid: str, q_text: str) -> str:
+              if cid.strip():
+                  return "id:" + cid.strip().lower()
+              norm = re.sub(r"\s+", " ", q_text.strip()).lower()
+              return hashlib.sha256(norm.encode("utf-8")).hexdigest()[:16]
+
+          def clean_and_validate_section(raw: str, label: str, seen_global: set):
+              errors = []
+              cleaned = raw.lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
+              blocks = SEP_RE.split(cleaned)
+              out_blocks = []
+              valid_count = 0
+              removed_dupes = 0
+
+              for idx, block in enumerate(blocks, 1):
+                  lines = [l.strip() for l in block.splitlines()]
+                  non_empty = [i for i, l in enumerate(lines) if l]
+                  if not non_empty:
+                      continue
+                  lines = lines[non_empty[0] : non_empty[-1] + 1]
+
+                  if all((not l) or (l.upper() in END_PSG) for l in lines):
+                      out_blocks.append("\n".join(lines))
+                      continue
+
+                  saw_psg = False
+                  q_lines, opts, ans, cid = [], {"A": "", "B": "", "C": "", "D": ""}, "", ""
+                  field = ""
+                  q_headers = 0
+
+                  for line in lines:
+                      if not line:
+                          continue
+                      up = line.upper()
+                      if up in END_PSG:
+                          field = ""
+                          continue
+                      if up.startswith("PASSAGE:"):
+                          field = "PASSAGE"
+                          saw_psg = True
+                      elif up.startswith("ID:"):
+                          field = "ID"
+                          cid = line[3:].strip()
+                      elif up.startswith("Q:"):
+                          field = "Q"
+                          q_headers += 1
+                          q_lines.append(line[2:].strip())
+                      elif up.startswith("ANS:"):
+                          field = "ANS"
+                          ans = line[4:].strip().upper()
+                      elif up.startswith("EXP:"):
+                          field = "EXP"
+                      elif up.startswith(("TOPIC:", "T:")):
+                          field = "T"
+                      elif up.startswith(("A:", "B:", "C:", "D:")):
+                          field = up[0]
+                          opts[field] = line[2:].strip()
+                      else:
+                          if field == "Q":
+                              q_lines.append(line)
+                          elif field in opts:
+                              opts[field] = (opts[field] + " " + line).strip()
+
+                  if saw_psg and not q_lines:
+                      out_blocks.append("\n".join(lines))
+                      continue
+
+                  if q_headers > 1:
+                      errors.append(f"[{label}] Block #{idx}: Missing '---' separator ({q_headers} Q: lines merged).")
+                      continue
+
+                  q_text = "\n".join(q_lines).strip()
+                  if not q_text or any(not opts[k] for k in ("A", "B", "C", "D")) or not ANS_RE.search(ans):
+                      preview = q_text[:45].replace("\n", " ")
+                      errors.append(f"[{label}] Block #{idx} ('{preview}...'): Missing Q/A/B/C/D or valid ANS.")
+                      continue
+
+                  k = q_key(cid, q_text)
+                  if k in seen_global:
+                      removed_dupes += 1
+                      continue
+                  seen_global.add(k)
+                  valid_count += 1
+                  out_blocks.append("\n".join(lines))
+
+              rebuilt = "\n---\n".join(out_blocks)
+              if rebuilt:
+                  rebuilt += "\n---\n"
+              return rebuilt, valid_count, removed_dupes, errors
+
+          all_errors = []
+          for med in ("bn", "en"):
+              med_dir = Path(med)
+              if not med_dir.is_dir():
+                  continue
+              # Validate & deduplicate subject pools
+              for subj in SUBJECTS:
+                  p = med_dir / f"{subj}.txt"
+                  if p.is_file() and p.stat().st_size > 0:
+                      raw = p.read_text(encoding="utf-8")
+                      rebuilt, cnt, dupes, errs = clean_and_validate_section(raw, f"{med}/{subj}.txt", set())
+                      all_errors.extend(errs)
+                      if dupes > 0 and not errs:
+                          p.write_text(rebuilt, encoding="utf-8")
+                          print(f"Removed {dupes} duplicate(s) from {med}/{subj}.txt ({cnt} valid Qs kept)")
+
+              # Validate & deduplicate curated 150-mark sets
+              sets_dir = med_dir / "sets"
+              if sets_dir.is_dir():
+                  for f in sorted(sets_dir.glob("*.txt")):
+                      if not SET_RE.match(f.name) or f.stat().st_size == 0:
+                          continue
+                      raw = f.read_text(encoding="utf-8")
+                      cleaned = raw.lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
+                      matches = list(SUBJ_RE.finditer(cleaned))
+                      if not matches:
+                          all_errors.append(f"[{med}/sets/{f.name}] Missing SUBJECT: headers.")
+                          continue
+                      seen_in_set = set()
+                      new_parts = []
+                      total_dupes = 0
+                      for i, m in enumerate(matches):
+                          sid = m.group(1).lower()
+                          if sid not in SUBJECTS:
+                              all_errors.append(f"[{med}/sets/{f.name}] Invalid SUBJECT: {sid}")
+                              continue
+                          start = m.end()
+                          end = matches[i + 1].start() if i + 1 < len(matches) else len(cleaned)
+                          rebuilt, cnt, dupes, errs = clean_and_validate_section(
+                              cleaned[start:end], f"{med}/sets/{f.name}:{sid}", seen_in_set
+                          )
+                          all_errors.extend(errs)
+                          total_dupes += dupes
+                          new_parts.append(f"SUBJECT: {sid}\n{rebuilt}")
+                      if total_dupes > 0 and not all_errors:
+                          f.write_text("\n".join(new_parts), encoding="utf-8")
+                          print(f"Removed {total_dupes} duplicate(s) from {med}/sets/{f.name}")
+
+          if all_errors:
+              print("VALIDATION FAILED — manifest.json was NOT updated so the app stays safe:")
+              for e in all_errors:
+                  print("  ERROR:", e)
+              sys.exit(1)
+
+          # Update manifest.json only when all files pass validation
           manifest_path = Path("manifest.json")
-
-          if manifest_path.exists():
-              try:
-                  old = json.loads(manifest_path.read_text(encoding="utf-8"))
-              except Exception:
-                  old = {}
-          else:
-              old = {}
-
+          old = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
           changed = set()
-          before = os.environ.get("BEFORE_SHA", "")
-          current = os.environ.get("CURRENT_SHA", "")
+          before, current = os.environ.get("BEFORE_SHA", ""), os.environ.get("CURRENT_SHA", "")
           if before and current and set(before) != {"0"}:
-              res = subprocess.run(
-                  ["git", "diff", "--name-only", before, current],
-                  capture_output=True,
-                  text=True,
-              )
+              res = subprocess.run(["git", "diff", "--name-only", before, current], capture_output=True, text=True)
               if res.returncode == 0:
-                  changed = {line.strip() for line in res.stdout.splitlines() if line.strip()}
+                  changed = {l.strip() for l in res.stdout.splitlines() if l.strip()}
 
           new_manifest = {"version": int(old.get("version", 0))}
-
           for med in ("bn", "en"):
               old_med = old.get(med, {}) if isinstance(old.get(med), dict) else {}
               old_pools = old_med.get("pools", {}) if isinstance(old_med.get("pools"), dict) else {}
               old_sets = old_med.get("sets", {}) if isinstance(old_med.get("sets"), dict) else {}
 
-              # 1) Subject pools
               pools = {}
               for subj in SUBJECTS:
                   rel = f"{med}/{subj}.txt"
                   p = Path(rel)
                   prev = int(old_pools.get(subj, 0)) if str(old_pools.get(subj, 0)).isdigit() else 0
                   if p.is_file() and p.stat().st_size > 0:
-                      if prev <= 0:
-                          pools[subj] = 1
-                      elif rel in changed:
-                          pools[subj] = prev + 1
-                      else:
-                          pools[subj] = prev
+                      pools[subj] = 1 if prev <= 0 else (prev + 1 if rel in changed else prev)
                   else:
                       pools[subj] = 0
 
-              # 2) Curated 150-mark sets (sets/set1.txt, set2.txt ...)
               sets = {}
               sets_dir = Path(med) / "sets"
               if sets_dir.is_dir():
-                  found_nums = []
-                  for f in sets_dir.iterdir():
-                      m = SET_RE.match(f.name)
-                      if m and f.is_file() and f.stat().st_size > 0:
-                          found_nums.append((int(m.group(1)), f.name))
-                  for num, fname in sorted(found_nums):
-                      key = str(num)
-                      rel = f"{med}/sets/{fname}"
+                  found = [(int(m.group(1)), f.name) for f in sets_dir.iterdir()
+                           if (m := SET_RE.match(f.name)) and f.is_file() and f.stat().st_size > 0]
+                  for num, fname in sorted(found):
+                      key, rel = str(num), f"{med}/sets/{fname}"
                       prev = int(old_sets.get(key, 0)) if str(old_sets.get(key, 0)).isdigit() else 0
-                      if prev <= 0:
-                          sets[key] = 1
-                      elif rel in changed:
-                          sets[key] = prev + 1
-                      else:
-                          sets[key] = prev
+                      sets[key] = 1 if prev <= 0 else (prev + 1 if rel in changed else prev)
 
-              # 3) Optional quick revision notes.txt
-              notes_rel = f"{med}/notes.txt"
-              notes_p = Path(notes_rel)
+              notes_rel, notes_p = f"{med}/notes.txt", Path(f"{med}/notes.txt")
               prev_notes = int(old_med.get("notes", 0)) if str(old_med.get("notes", 0)).isdigit() else 0
-              if notes_p.is_file() and notes_p.stat().st_size > 0:
-                  if prev_notes <= 0:
-                      notes_ver = 1
-                  elif notes_rel in changed:
-                      notes_ver = prev_notes + 1
-                  else:
-                      notes_ver = prev_notes
-              else:
-                  notes_ver = 0
+              notes_ver = (1 if prev_notes <= 0 else (prev_notes + 1 if notes_rel in changed else prev_notes)) if (notes_p.is_file() and notes_p.stat().st_size > 0) else 0
 
-              new_manifest[med] = {
-                  "pools": pools,
-                  "sets": sets,
-                  "notes": notes_ver,
-              }
+              new_manifest[med] = {"pools": pools, "sets": sets, "notes": notes_ver}
 
-          old_body = {k: old.get(k) for k in ("bn", "en")}
-          new_body = {k: new_manifest.get(k) for k in ("bn", "en")}
-          if old_body != new_body or not manifest_path.exists():
+          if {k: old.get(k) for k in ("bn", "en")} != {k: new_manifest.get(k) for k in ("bn", "en")} or not manifest_path.exists():
               new_manifest["version"] = int(old.get("version", 0)) + 1
               manifest_path.write_text(json.dumps(new_manifest, indent=2) + "\n", encoding="utf-8")
               print("Updated manifest.json to version", new_manifest["version"])
-          else:
-              print("No manifest changes needed.")
           EOF
 
-      - name: Commit updated manifest.json
+      - name: Commit deduplicated files & manifest.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain manifest.json)" ]; then
-            git add manifest.json
-            git commit -m "Auto-update manifest.json [skip ci]"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "Auto-deduplicate & update manifest.json [skip ci]"
             git push
           else
-            echo "manifest.json already up to date."
+            echo "Everything clean and up to date."
           fi
