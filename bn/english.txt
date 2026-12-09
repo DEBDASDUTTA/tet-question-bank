@@ -374,30 +374,6 @@ D: separate
 ANS: D
 EXP: The correct spelling is 'separate' (with 'a' after 'p').
 ---
-Q: Select the correctly spelt word.
-A: repeatitive
-B: repetitive
-C: repititive
-D: repietitive
-ANS: B
-EXP: The correct spelling of the adjective derived from 'repeat' is 'repetitive'.
----
-Q: Select the correctly spelt word.
-A: vigilance
-B: vigilence
-C: vigelance
-D: vigillence
-ANS: A
-EXP: 'Vigilance' (meaning careful watchfulness) is spelt with '-ance'.
----
-Q: Select the correctly spelt word.
-A: consollidate
-B: consoledate
-C: consolidate
-D: consalidate
-ANS: C
-EXP: 'Consolidate' (to combine or strengthen) is spelt with a single 'l' and 'i' before 'd'.
----
 Q: Read the passage: "A child's mother tongue builds critical thinking and literacy that easily transfer to a second language. Native speech is as inseparable from a person as their own shadow, and education must grant it primary importance." According to the passage, a person's native speech is likened to what?
 A: a soul
 B: a shadow
@@ -573,30 +549,6 @@ C: finished
 D: finishes
 ANS: C
 EXP: After the auxiliary 'had' in an inverted past perfect clause ('Hardly had + subject'), the past participle ('finished') is used.
----
-Q: Select the correctly spelt word.
-A: assimilate
-B: asimillate
-C: assimilliate
-D: asimilate
-ANS: A
-EXP: 'Assimilate' (to absorb or integrate) is spelt with double 's' and a single 'l'.
----
-Q: Select the correctly spelt word.
-A: apalling
-B: appalinng
-C: appalling
-D: appaling
-ANS: C
-EXP: 'Appalling' (horrifying or shocking) has double 'p' and double 'l'.
----
-Q: Select the correctly spelt word.
-A: rejuvinate
-B: rejuvenate
-C: rujuvinate
-D: rejuvenete
-ANS: B
-EXP: 'Rejuvenate' (to restore youth or vitality) is spelt with '-juven-'.
 ---
 Q: Identify the segment containing an error: (A) Samir has to / (B) trudge over the / (C) steep mountain path. / (D) No error
 A: Samir has to
@@ -1590,62 +1542,6 @@ D: Ram was annoyed in his conduct.
 ANS: B
 EXP: We are annoyed 'with' a person, but annoyed 'at' someone's conduct or a thing.
 ---
-Q: Choose the grammatically correct sentence.
-A: No sooner did he saw me than he began to run.
-B: No sooner did he see me than he began to run.
-C: No sooner did he seen me than he began to run.
-D: No sooner did he see me when he began to run.
-ANS: B
-EXP: 'Did' takes the base verb 'see', and 'no sooner' always pairs with the conjunction 'than'.
----
-Q: Choose the grammatically correct sentence.
-A: Please distribute these apples between the four boys.
-B: Please distribute these apples among the two boys.
-C: Please distribute these apples among the four boys.
-D: Please distribute these apples into the four boys.
-ANS: C
-EXP: 'Between' is generally used for two entities, while 'among' is used for more than two.
----
-Q: Choose the grammatically correct sentence.
-A: The house is filled with smoke.
-B: The house is filled by smoke.
-C: The house is filled at smoke.
-D: The house is filled in smoke.
-ANS: A
-EXP: The adjective/participle 'filled' takes the fixed preposition 'with' for the substance inside.
----
-Q: Choose the grammatically correct sentence.
-A: I have been working for a solicitor since 2015.
-B: I am working for a solicitor since 2015.
-C: I was working for a solicitor since 2015.
-D: I work for a solicitor since 2015.
-ANS: A
-EXP: An action that began at a past point ('since 2015') and continues to the present requires the present perfect continuous tense.
----
-Q: Choose the grammatically correct sentence.
-A: Unless we hurry, we miss the train.
-B: Unless we do not hurry, we shall miss the train.
-C: Unless we hurry, we shall miss the train.
-D: Unless we hurried, we shall miss the train.
-ANS: C
-EXP: 'Unless' already carries negative meaning ('if not'), so it takes a positive present-tense clause paired with 'shall/will' in the main clause.
----
-Q: Choose the grammatically correct sentence.
-A: His hairs have turned grey.
-B: His hair have turned grey.
-C: His hair has turned grey.
-D: His hair is turn grey.
-ANS: C
-EXP: 'Hair' referring collectively to the hair on a person's head is uncountable and takes the singular verb 'has'.
----
-Q: Choose the grammatically correct sentence.
-A: My house's roof is leaking.
-B: The roof of my house is leaking.
-C: My house roof are leaking.
-D: Roof of mine house is leaking.
-ANS: B
-EXP: Inanimate objects usually show possession using the 'of' phrase ('The roof of my house') rather than apostrophe-s.
----
 Q: Choose the meaning closest to the phrasal noun 'bust-up'.
 A: a noisy quarrel or breakup
 B: a quiet cemetery
@@ -1926,14 +1822,6 @@ D: There is a few pencil in the box.
 ANS: B
 EXP: 'A few' denotes a small positive quantity with plural countable nouns, whereas 'few' implies almost none.
 ---
-Q: Choose the grammatically correct sentence.
-A: The cow is a useful animal.
-B: The cow is an useful animal.
-C: A cow is an useful animal.
-D: Cow is an useful animal.
-ANS: A
-EXP: 'Useful' begins with the consonant sound /j/ ('yoo'), so it takes the indefinite article 'a', not 'an'.
----
 Q: Choose the grammatically correct sentence using correlative conjunctions.
 A: I bought gifts both for Rahul and Priya.
 B: I bought gifts for both Rahul and for Priya.
@@ -1941,14 +1829,6 @@ C: I bought gifts both for Rahul and for Priya.
 D: I bought both gifts for Rahul and Priya.
 ANS: C
 EXP: Correlative conjunctions ('both... and') must connect grammatically parallel structures ('for Rahul' and 'for Priya').
----
-Q: Choose the grammatically correct sentence.
-A: The poet compared his love to a blooming rose.
-B: The poet compared his love with a blooming rose.
-C: The poet compared his love on a blooming rose.
-D: The poet compared his love into a blooming rose.
-ANS: A
-EXP: 'Compare to' is used to show resemblance between two dissimilar things, whereas 'compare with' compares similar things.
 ---
 Q: Choose the correct sentence using the verb 'blame'.
 A: Do not blame a person to an accidental mistake.
@@ -4949,126 +4829,6 @@ C: ant
 D: owl
 ANS: D
 EXP: 'As wise as an owl' is a classic English simile associating owls with wisdom.
----
-Q: Select the correctly spelt word.
-A: accommodate
-B: accomodate
-C: acommodate
-D: accommodete
-ANS: A
-EXP: 'Accommodate' takes double 'c' and double 'm'.
----
-Q: Select the correctly spelt word.
-A: comittee
-B: commitee
-C: committee
-D: committe
-ANS: C
-EXP: 'Committee' contains double 'm', double 't', and double 'e'.
----
-Q: Select the correctly spelt word.
-A: embarass
-B: embarrass
-C: embarras
-D: embaress
-ANS: B
-EXP: 'Embarrass' is spelt with double 'r' and double 's'.
----
-Q: Select the correctly spelt word.
-A: grammer
-B: gramer
-C: grammaer
-D: grammar
-ANS: D
-EXP: 'Grammar' ends in '-ar', not '-er'.
----
-Q: Select the correctly spelt word.
-A: occurrence
-B: occurence
-C: ocurrance
-D: occurrance
-ANS: A
-EXP: 'Occurrence' has double 'c', double 'r', and ends in '-ence'.
----
-Q: Select the correctly spelt word.
-A: millenium
-B: milennium
-C: millennium
-D: millenniem
-ANS: C
-EXP: 'Millennium' (a period of a thousand years) has double 'l' and double 'n'.
----
-Q: Select the correctly spelt word.
-A: mischevious
-B: mischievous
-C: mischeivous
-D: mischivous
-ANS: B
-EXP: 'Mischievous' has three syllables and no 'i' after 'v' ('mis-chie-vous').
----
-Q: Select the correctly spelt word.
-A: supercede
-B: superceed
-C: superside
-D: supersede
-ANS: D
-EXP: 'Supersede' (to replace) is uniquely spelt with '-sede', not '-cede'.
----
-Q: Select the correctly spelt word.
-A: lieutenant
-B: lieutenent
-C: leutenant
-D: liutenant
-ANS: A
-EXP: 'Lieutenant' is spelt 'lieu-ten-ant'.
----
-Q: Select the correctly spelt word.
-A: questionaire
-B: questionnare
-C: questionnaire
-D: questioneer
-ANS: C
-EXP: 'Questionnaire' has double 'n' and ends in '-aire'.
----
-Q: Select the correctly spelt word.
-A: rythm
-B: rhythm
-C: rhythym
-D: rithm
-ANS: B
-EXP: 'Rhythm' begins with 'rh-' and uses 'y' as its only vowel letter.
----
-Q: Select the correctly spelt word.
-A: vaccum
-B: vaccuum
-C: vacume
-D: vacuum
-ANS: D
-EXP: 'Vacuum' is spelt with a single 'c' and double 'u'.
----
-Q: Select the correctly spelt word.
-A: bureaucracy
-B: burocrecy
-C: beurocracy
-D: bureaucrasy
-ANS: A
-EXP: 'Bureaucracy' combines the French root 'bureau' with '-cracy'.
----
-Q: Select the correctly spelt word.
-A: maintainance
-B: maintenence
-C: maintenance
-D: maintanance
-ANS: C
-EXP: Although derived from 'maintain', the noun is spelt 'maintenance' (with '-ten-').
----
-Q: Select the correctly spelt word.
-A: enterpreneur
-B: entrepreneur
-C: entreprenuer
-D: entreprineur
-ANS: B
-EXP: 'Entrepreneur' starts with 'entre-' and ends in '-neur'.
 ---
 Q: Arrange the words in dictionary order: (i) literary, (ii) literature, (iii) literal, (iv) literacy.
 A: (iii), (iv), (i), (ii)
