@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "bn": {
     "pools": {
       "cdp": 1,
@@ -17,7 +17,7 @@
   "en": {
     "pools": {
       "cdp": 0,
-      "bengali": 0,
+      "bengali": 1,
       "english": 0,
       "math": 1,
       "evs": 0
