@@ -15846,5 +15846,156 @@ D: By how pin-drop silent the classroom remains
 ANS: C
 EXP: Inspiring fearless curiosity, logical reasoning, and real-world confidence is the highest achievement of a math teacher.
 ---
-
+Q: What is the sum of the place values of 4 and 9 in the number 45920?
+A: 40,090
+B: 40,900
+C: 49,000
+D: 4,900
+ANS: B
+EXP: Place value of 4 is 40,000 and place value of 9 is 900. Sum = 40,000 + 900 = 40,900.
+---
+Q: What is the smallest 4-digit number completely divisible by 12, 15, and 20?
+A: 1,000
+B: 1,020
+C: 1,040
+D: 1,060
+ANS: B
+EXP: LCM(12, 15, 20) = 60. Dividing 1,000 by 60 leaves remainder 40; smallest 4-digit multiple = 1,000 + (60 - 40) = 1,020.
+---
+Q: If 3/4 of a number exceeds 1/2 of the same number by 27, what is the number?
+A: 81
+B: 96
+C: 108
+D: 120
+ANS: C
+EXP: (3/4 - 1/2)x = 27 ⇒ (1/4)x = 27 ⇒ x = 27 × 4 = 108.
+---
+Q: Express the pure recurring decimal 0.2̇7̇ (bar on 27) as a fraction in lowest terms.
+A: 3/10
+B: 3/11
+C: 27/100
+D: 9/11
+ANS: B
+EXP: 0.2̇7̇ = 27/99 = 3/11.
+---
+Q: A 240 m long train running at 72 km/h crosses a 160 m long bridge in how many seconds?
+A: 15 sec
+B: 18 sec
+C: 20 sec
+D: 25 sec
+ANS: C
+EXP: Speed = 72 × (5/18) = 20 m/s. Total distance = 240 + 160 = 400 m. Time = 400 ÷ 20 = 20 seconds.
+---
+Q: A square has the same perimeter as a rectangle of length 19 cm and breadth 11 cm. What is the area of the square?
+A: 196 sq cm
+B: 209 sq cm
+C: 225 sq cm
+D: 256 sq cm
+ANS: C
+EXP: Perimeter = 2(19 + 11) = 60 cm ⇒ side of square = 60 ÷ 4 = 15 cm. Area = 15² = 225 sq cm.
+---
+Q: What is the volume of a cuboid measuring 14 cm × 10 cm × 5 cm?
+A: 600 cu cm
+B: 650 cu cm
+C: 700 cu cm
+D: 750 cu cm
+ANS: C
+EXP: Volume = length × breadth × height = 14 × 10 × 5 = 700 cu cm.
+---
+Q: What is the simple interest on ₹6,400 for 2 years at 7.5% per annum?
+A: ₹860
+B: ₹920
+C: ₹960
+D: ₹1,020
+ANS: C
+EXP: SI = (6400 × 7.5 × 2) ÷ 100 = 64 × 15 = ₹960.
+---
+Q: What is the smaller angle between the hour and minute hands of a clock at 9:20?
+A: 150°
+B: 155°
+C: 160°
+D: 165°
+ANS: C
+EXP: |30H - 5.5M| = |30 × 9 - 5.5 × 20| = |270 - 110| = 160°.
+---
+Q: In a pie chart of 720 students, 108 students prefer drawing. What is the central angle for drawing?
+A: 48°
+B: 54°
+C: 60°
+D: 72°
+ANS: B
+EXP: Central angle = (108 / 720) × 360° = 108 ÷ 2 = 54°.
+---
+Q: Which mathematical property is demonstrated by the equation (4 + 7) + 3 = 4 + (7 + 3)?
+A: Commutative property of addition
+B: Associative property of addition
+C: Distributive property
+D: Additive identity property
+ANS: B
+EXP: Regrouping addends without changing their order or sum demonstrates the associative property of addition.
+---
+Q: In primary mathematics, what does 'Skip Counting' (such as 2, 4, 6, 8 or 5, 10, 15, 20) directly build the foundation for?
+A: Multiplication tables, multiples, and reading minutes on a clock
+B: Formal geometric proofs only
+C: Solving quadratic equations only
+D: Memorising Roman numerals
+ANS: A
+EXP: Skip counting develops number patterns that directly support multiplication, multiples, and clock reading.
+---
+Q: According to NCF 2005, why should primary mathematics textbooks include 'open-ended' tasks alongside standard exercises?
+A: To confuse students during exams
+B: To encourage multiple solution strategies, divergent thinking, and deeper conceptual exploration
+C: To reduce the number of pages
+D: To eliminate arithmetic calculations
+ANS: B
+EXP: Open-ended tasks invite varied valid responses and nurture mathematical creativity beyond single-answer drills.
+---
+Q: A Class II student counts 8 pebbles and then spreads them far apart on the table, claiming there are now 'more' pebbles. Which Piagetian concept has the child NOT yet achieved?
+A: Conservation of Number
+B: Seriation
+C: Symbolic play
+D: Object permanence
+ANS: A
+EXP: Conservation of number is the understanding that quantity remains unchanged despite spatial rearrangement.
+---
+Q: What is the primary purpose of using a 'Place Value Chart' (Ones, Tens, Hundreds, Thousands) while teaching multi-digit addition?
+A: Decorating the classroom wall
+B: Helping students align digits accurately by place value and understand carrying/regrouping concretely
+C: Making addition slower
+D: Replacing mental math permanently
+ANS: B
+EXP: Clear place-value columns prevent alignment errors and make base-ten regrouping visually transparent.
+---
+Q: Which of the following is the best indicator of a child's 'Spatial Understanding' at the primary level?
+A: Reciting multiplication tables up to 15 rapidly
+B: Visualising how 2D shapes combine, rotate, tessellate, or fold into 3D solids
+C: Memorising the spelling of 'parallelogram'
+D: Computing long division mechanically
+ANS: B
+EXP: Spatial understanding involves mental manipulation of shapes, orientations, symmetry, and 2D–3D relationships.
+---
+Q: Why is it pedagogically important to encourage primary students to explain their answers aloud in mathematics class?
+A: To make the classroom noisy
+B: Articulating reasoning strengthens conceptual clarity, builds mathematical communication, and helps the teacher spot misconceptions early
+C: To test students' voice volume
+D: To pass extra time
+ANS: B
+EXP: Verbalising thought processes deepens understanding and makes thinking visible for formative feedback.
+---
+Q: What does 'Formative Feedback' in a primary mathematics classroom focus on?
+A: Labelling students as fast or slow
+B: Guiding learners on what they did well, where a gap exists, and the next concrete step to improve
+C: Comparing ranks with classmates
+D: Recording only a final year-end percentage
+ANS: B
+EXP: Constructive formative feedback is specific, timely, and aimed directly at advancing learning.
+---
+Q: When a primary teacher uses a calendar in class to explore multiples of 7 and rectangular number patterns, which pedagogical principle is being applied?
+A: Connecting mathematics to familiar everyday resources and pattern discovery
+B: Pure rote memorisation
+C: Dogmatic instruction
+D: Abstract-to-concrete teaching
+ANS: A
+EXP: Exploring a familiar calendar turns everyday life into an engaging discovery of arithmetic patterns and multiples.
+---
 
