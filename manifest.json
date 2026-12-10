@@ -1,12 +1,12 @@
 {
-  "version": 21,
+  "version": 22,
   "bn": {
     "pools": {
       "cdp": 1,
       "bengali": 3,
       "english": 1,
       "math": 2,
-      "evs": 5
+      "evs": 6
     },
     "sets": {
       "1": 2,
