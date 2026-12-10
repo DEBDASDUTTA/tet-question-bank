@@ -5813,3 +5813,1227 @@ ANS: B
 EXP: Integrating knowledge, critical thinking, empathy, and sustainable action prepares children to care for both humanity and planet Earth.
 
 ---
+Q: Which environmental scientist defined environment as "the sum total of conditions which surround man at a given point in space and time"?
+A: A. Goudie
+B: C. C. Park
+C: Ernst Haeckel
+D: Douglas and Holland
+ANS: B
+EXP: C. C. Park (1980) framed environment in terms of the spatial and temporal sum of all conditions surrounding human beings.
+---
+Q: Who defined culture as "that complex whole which includes knowledge, belief, art, morals, law, custom, and any other capabilities acquired by man as a member of society"?
+A: Edward B. Tylor
+B: Vidal de la Blache
+C: Ellen Churchill Semple
+D: Griffith Taylor
+ANS: A
+EXP: Anthropologist Edward Tylor's classic definition forms the foundation of the socio-cultural environment.
+---
+Q: In environmental studies, what is the completely artificial, human-engineered environment of cities, factories, roads, and machines collectively called?
+A: Biosphere
+B: Lithosphere
+C: Technosphere
+D: Hydrosphere
+ANS: C
+EXP: The technosphere encompasses all human-built technological and industrial structures interacting with natural spheres.
+---
+Q: What geographical term refers to the permanently inhabited, cultivable portion of Earth's land surface where human civilisations flourish?
+A: Ecumene
+B: Biome
+C: Ecotone
+D: Regolith
+ANS: A
+EXP: Derived from Greek 'Oikoumene', ecumene denotes the habitable parts of Earth expanded over time through agriculture and technology.
+---
+Q: The word 'Tundra' comes from the Finnish 'Tunturi'; what does it literally mean?
+A: Dense evergreen rainforest
+B: Treeless upland or barren plain
+C: Fertile alluvial delta
+D: Saline coastal marsh
+ANS: B
+EXP: Spanning roughly 10% of Earth's land around 60°–70° latitude, tundra supports only mosses, lichens, sedges, and dwarf willows.
+---
+Q: Which pairing accurately contrasts native Arctic (North Pole) wildlife with Antarctic (South Pole) wildlife?
+A: Arctic: Caribou, Reindeer, Lemming, and Polar Bear; Antarctic: Penguins
+B: Arctic: Penguins; Antarctic: Polar Bears
+C: Arctic: Kangaroos; Antarctic: Camels
+D: Both poles naturally share giraffes and zebras
+ANS: A
+EXP: Polar bears live exclusively in the Northern Hemisphere's Arctic, while penguins live almost exclusively in the Southern Hemisphere; they never meet in the wild.
+---
+Q: What is the local name for the dense equatorial tropical rainforest of Brazil's Amazon Basin, often called the 'Lungs of the Earth'?
+A: Taiga
+B: Selva
+C: Veld
+D: Prairie
+ANS: B
+EXP: Growing within 10° N–S of the Equator under heavy rainfall (200–250 cm) and warmth, the Amazon Selva hosts unmatched biodiversity.
+---
+Q: What is the vast sub-arctic belt of coniferous evergreen trees (pine, spruce, fir, larch) stretching across Canada, Alaska, and northern Russia called?
+A: Selva
+B: Savanna
+C: Taiga (Boreal Forest)
+D: Maquis
+ANS: C
+EXP: Softwood from the Taiga biome supplies the bulk of the world's paper, pulp, and timber industries.
+---
+Q: Which unique biome occurs on western continental margins between 30° and 40° latitude, characterised by hot dry summers, mild wet winters, olive trees, and citrus orchards?
+A: Mediterranean Forest / Woodland
+B: Equatorial Rainforest
+C: Mangrove Forest
+D: Tundra
+ANS: A
+EXP: Mediterranean scrubland is known locally as Chaparral (California), Maquis (Europe), and Fynbos (South Africa).
+---
+Q: Which tropical grassland biome with scattered acacia and baobab trees (10°–20° latitude) is famous as 'Big Game Country' for its abundant herbivores and predators?
+A: Prairie
+B: Steppe
+C: Savanna
+D: Downs
+ANS: C
+EXP: African Savannas support vast herds of zebras, giraffes, antelopes, lions, and cheetahs.
+---
+Q: Which Australian temperate grassland in the Murray–Darling Basin is famous for Merino sheep rearing, wheat farming, kangaroos, emus, and eucalyptus trees?
+A: Downs
+B: Pampas
+C: Veld
+D: Steppe
+ANS: A
+EXP: Meanwhile, Argentina's Pampas means 'treeless plain', South Africa's Veld means 'open field', and North America's Prairies are the 'Breadbasket of the World'.
+---
+Q: Which of the following is an example of a 'Cold Desert' receiving less than 25 cm of annual precipitation?
+A: Sahara and Arabian Deserts
+B: Gobi Desert (Mongolia–China) and Ladakh (India)
+C: Thar Desert
+D: Kalahari Desert
+ANS: B
+EXP: Cold deserts (Gobi, Ladakh, Patagonia) experience freezing winters and rain-shadow aridity, unlike hot subtropical deserts like the Sahara and Thar.
+---
+Q: In marine ecology, what is the shallow, sunlit ocean zone extending from the low-tide mark across the continental shelf to ~200 m depth where most commercial fish and coral reefs thrive?
+A: Abyssal zone
+B: Neritic zone
+C: Profundal zone
+D: Hadal zone
+ANS: B
+EXP: Sunlight and coastal nutrient runoff make the neritic zone the most biologically productive part of the ocean.
+---
+Q: Freshwater ecosystems are divided into flowing waters (rivers, streams) and standing waters (ponds, lakes); what are these two zones called respectively?
+A: Lentic and Lotic
+B: Lotic (flowing) and Lentic (standing)
+C: Pelagic and Benthic
+D: Neritic and Littoral
+ANS: B
+EXP: Lotic waters have higher dissolved oxygen due to turbulence, while lentic waters exhibit clear depth stratification (littoral, limnetic, and dark profundal zones).
+---
+Q: Under R. H. Whittaker's Five-Kingdom classification, prokaryotic organisms lacking a true nucleus (bacteria and cyanobacteria) belong to which kingdom?
+A: Protista
+B: Monera
+C: Fungi
+D: Plantae
+ANS: B
+EXP: The five kingdoms are Monera (prokaryotes), Protista (unicellular eukaryotes like Amoeba and Euglena), Fungi, Plantae, and Animalia.
+---
+Q: Which fine-grained extrusive igneous rock forms when molten lava erupts onto Earth's surface and cools rapidly?
+A: Granite
+B: Basalt
+C: Porphyry
+D: Quartzite
+ANS: B
+EXP: Granite is a coarse-grained plutonic (intrusive) rock cooled slowly deep underground, whereas basalt cools quickly at the surface.
+---
+Q: In biogeochemical cycles, what is the large, slow-moving storage component (such as crustal rocks or deep ocean sediments) called?
+A: Cycling pool
+B: Reservoir pool
+C: Food web
+D: Biomass pyramid
+ANS: B
+EXP: Rapidly exchanged biological compartments form the cycling pool, while huge geological stores form the reservoir pool.
+---
+Q: In the Nitrogen Cycle, which process converts organic proteins in dead plants and animals into ammonia (aided by Bacillus mycoides), and in which ionic forms do plants primarily absorb nitrogen from soil?
+A: Ammonification; Nitrate (NO3−) and Ammonium (NH4+) ions
+B: Denitrification; pure N2 gas directly
+C: Nitrification; cyanide ions
+D: Photosynthesis; nitrous oxide gas
+ANS: A
+EXP: Nitrosomonas oxidises ammonia to nitrite, Nitrobacter oxidises nitrite to nitrate, and Pseudomonas performs denitrification back to N2 gas.
+---
+Q: Which sedimentary-cycle element is essential for cellular ATP energy currency, DNA/RNA backbones, and vertebrate bones and teeth?
+A: Phosphorus
+B: Argon
+C: Neon
+D: Lead
+ANS: A
+EXP: Unlike carbon and nitrogen, the phosphorus cycle has no significant gaseous atmospheric phase—it cycles mainly through phosphate rocks, soil, water, and organisms.
+---
+Q: Which chemical element is the most abundant gas in the entire Universe (as distinct from Earth's atmosphere where Nitrogen leads)?
+A: Nitrogen
+B: Oxygen
+C: Hydrogen
+D: Carbon dioxide
+ANS: C
+EXP: Roughly 74–75% of normal baryonic matter in the universe is hydrogen and ~24% is helium.
+---
+Q: Which German-Swiss chemist first discovered and named Ozone (O3, from Greek 'Ozein' meaning 'to smell') in 1839–40?
+A: Christian Friedrich Schönbein
+B: G. M. B. Dobson
+C: A. G. Tansley
+D: Eugene Odum
+ANS: A
+EXP: Schönbein noticed ozone's pungent odour during water electrolysis; ozone is a pale blue gas that shields life from UV radiation.
+---
+Q: What is the unusual meteorological condition in the lower troposphere where air temperature INCREASES with altitude instead of decreasing, trapping fog and smog in valleys?
+A: Temperature Inversion
+B: Normal lapse rate
+C: Greenhouse effect
+D: Adiabatic cooling
+ANS: A
+EXP: Cold dense air settles in valley bottoms beneath warmer air aloft on calm clear winter nights, causing persistent inversion smog.
+---
+Q: What is the average salinity (dissolved salts, predominantly sodium chloride) of normal ocean seawater?
+A: 5 grams per litre (5‰)
+B: 15 grams per litre (15‰)
+C: 35 grams per litre (35‰ or 3.5%)
+D: 100 grams per litre (100‰)
+ANS: C
+EXP: Sodium chloride accounts for about 77.8% of total dissolved oceanic salts.
+---
+Q: Plants adapted to grow naturally in acidic soils are termed 'Oxylophytes', while plants growing in rocky crevices are called:
+A: Chasmophytes
+B: Psammophytes (sandy soil)
+C: Halophytes (saline soil)
+D: Lithophytes (rock surfaces)
+ANS: A
+EXP: Ecological plant groups are named precisely after their preferred soil or substrate conditions.
+---
+Q: Which two foul-smelling or flammable gases are generated chiefly by anaerobic decomposition inside open garbage landfills?
+A: Oxygen and helium
+B: Methane (CH4) and Hydrogen sulphide (H2S)
+C: Ozone and argon
+D: Nitrogen and neon
+ANS: B
+EXP: Methane causes spontaneous landfill fires and warming, while H2S produces the characteristic rotten-egg odour.
+---
+Q: Which Danish chemist introduced the 0–14 pH scale in 1909 to measure soil and water acidity or alkalinity?
+A: S. P. L. Sørensen
+B: Robert Boyle
+C: Dmitri Mendeleev
+D: Antoine Lavoisier
+ANS: A
+EXP: Most agricultural crops grow best in nearly neutral soil with pH between 6.0 and 7.5.
+---
+Q: What is the 'Cosmic Year' in astronomy?
+A: Time Earth takes to orbit the Sun once
+B: Time our entire Solar System takes to complete one revolution around the centre of the Milky Way Galaxy (~225–250 million years)
+C: Time the Moon takes to orbit Earth
+D: Time between two solar eclipses
+ANS: B
+EXP: Moving at ~230 km/s, our Solar System completes one galactic orbit every Cosmic Year.
+---
+Q: Which 1851 experiment by French physicist Léon Foucault provided the first direct physical proof of Earth's axial rotation?
+A: Foucault Pendulum experiment
+B: Prism dispersion experiment
+C: Mercury barometer experiment
+D: Galvanometer test
+ANS: A
+EXP: The apparent gradual shift in the swing plane of a freely suspended long pendulum visually demonstrated Earth rotating beneath it.
+---
+Q: Which two instruments do marine navigators use to measure latitude (from Sun/Pole Star angle) and longitude (from accurate Greenwich time) respectively?
+A: Sextant (latitude) and Chronometer (longitude)
+B: Barometer and Hygrometer
+C: Anemometer and Rain gauge
+D: Seismograph and Lactometer
+ANS: A
+EXP: Meanwhile, a Fathometer or SONAR measures ocean depth using sound-wave echoes (1 fathom = 6 feet).
+---
+Q: Why are shallow submerged 'Banks' formed where warm and cold ocean currents meet (such as the Grand Banks off Newfoundland) among the world's richest fishing grounds?
+A: Mixing currents and melting icebergs supply abundant nutrients and plankton that attract huge shoals of fish
+B: They have zero water movement
+C: They are freshwater lakes
+D: They are devoid of fog and clouds
+ANS: A
+EXP: The meeting of the warm Gulf Stream and cold Labrador Current creates both dense fog and booming commercial fisheries.
+---
+Q: Which towering, anvil-shaped dark vertical cloud stretches through the troposphere to produce thunderstorms, lightning, hail, and tornadoes?
+A: Cirrus
+B: Cumulonimbus
+C: Altostratus
+D: Cirrocumulus
+ANS: B
+EXP: Cumulonimbus thunderheads drive intense pre-monsoon Kalbaisakhi storms and tropical cloudbursts.
+---
+Q: Which early photosynthetic microorganisms first released free oxygen into Earth's primitive atmosphere roughly 2.4 billion years ago (the 'Great Oxidation Event')?
+A: Cyanobacteria (Blue-green algae)
+B: Viruses
+C: Amoeba
+D: Yeasts
+ANS: A
+EXP: Cyanobacterial oxygenation eventually enabled the formation of the ozone layer and complex aerobic life.
+---
+Q: What is the continuous urban belt formed when several neighbouring cities and towns expand and merge physically (e.g., Kolkata–Howrah–Hooghly or Delhi–Noida–Gurugram) called?
+A: Hamlet
+B: Conurbation (term coined by Patrick Geddes, 1915)
+C: Panchayat
+D: Oasis
+ANS: B
+EXP: The commercial heart at the centre of a major city is called the Central Business District (CBD).
+---
+Q: Moving from north to south across the Himalayas, which parallel range is the youngest and southernmost foothill belt (600–1,500 m)?
+A: Himadri (Greater Himalaya)
+B: Trans-Himalaya
+C: Shiwalik (Outer Himalaya)
+D: Karakoram
+ANS: C
+EXP: Longitudinal flat valleys between the Lesser Himalaya (Himachal) and Shiwaliks are called 'Duns' (e.g., Dehradun) in the west and 'Dooars' in the east.
+---
+Q: Which geological thrust faults separate the Greater–Lesser Himalayas, Lesser–Shiwaliks, and Shiwaliks–Ganga Plains respectively?
+A: Main Central Thrust (MCT), Main Boundary Thrust (MBT), and Himalayan Frontal Fault (HFF)
+B: HFF, MCT, and Radcliffe Line
+C: Palk Strait, MCT, and MBT
+D: Durand Line and HFF
+ANS: A
+EXP: Additionally, the Indus–Tsangpo Suture Zone (ITSZ) separates the Trans-Himalayas from the Greater Himalayas.
+---
+Q: Which glacier in the Nubra Valley of the Karakoram Range (~76 km long) is India's longest glacier?
+A: Gangotri Glacier
+B: Siachen Glacier
+C: Zemu Glacier
+D: Milam Glacier
+ANS: B
+EXP: Meanwhile, fertile glacial-lake deposits called 'Karewas' in the Kashmir Valley are world-famous for cultivating Saffron (Kesar).
+---
+Q: Which matching of major Himalayan mountain passes and their states/UTs is completely accurate?
+A: Zoji La & Banihal — J&K/Ladakh; Rohtang & Shipki La — Himachal Pradesh; Mana & Niti — Uttarakhand; Nathu La & Jelep La — Sikkim
+B: Nathu La — Himachal; Rohtang — Sikkim; Zoji La — Uttarakhand
+C: Shipki La — Arunachal; Jelep La — Ladakh
+D: Banihal — Rajasthan; Nathu La — Kerala
+ANS: A
+EXP: The Sutlej River enters India through Shipki La, and the Jawahar Tunnel passes through Banihal Pass.
+---
+Q: What are the shifting sand dunes and dry saline playa lakes of Rajasthan's Thar Desert called locally?
+A: Dhrian (shifting dunes) and Dhand (playa lakes)
+B: Khadar and Bhangar
+C: Doab and Tal
+D: Kayal and Delta
+ANS: A
+EXP: Jaisalmer is India's driest town, while the rocky desert surface is termed 'Hamada'.
+---
+Q: Which is India's oldest fold mountain range (now a residual range) and what is its highest peak at Mount Abu?
+A: Aravalli Range; Guru Shikhar (1,722 m)
+B: Satpura Range; Dhupgarh (1,350 m, Madhya Pradesh)
+C: Vindhya Range; Sadbhavna Shikhar
+D: Nilgiri Hills; Doddabetta
+ANS: A
+EXP: Mount Abu is also celebrated for the exquisite white-marble Jain Dilwara Temples.
+---
+Q: What is the highest hill of Jharkhand's Chota Nagpur Plateau (1,365 m, Giridih district), and what are the flat-topped western plateau uplands called?
+A: Parasnath Hill and Pat Region
+B: Ayodhya Hill and Rarh Region
+C: Girnar Hill and Kutch Region
+D: Nilgiri Hill and Malabar Region
+ANS: A
+EXP: Meanwhile, Karnataka's plateau divides into the forested hilly west ('Malnad') and the drier rolling eastern plain ('Maidan').
+---
+Q: Which three famous mountain passes (ghats) cut through the Western Ghats (Sahyadri) to connect Mumbai–Nasik, Mumbai–Pune, and Kerala–Tamil Nadu respectively?
+A: Thal Ghat, Bhor Ghat, and Pal Ghat (Palakkad Gap)
+B: Nathu La, Zoji La, and Rohtang Pass
+C: All three lie in Jammu & Kashmir
+D: All three lie in Assam
+ANS: A
+EXP: Kalsubai (1,646 m) is the highest peak of the Western Ghats in Maharashtra, while the Eastern Ghats are classically known as 'Malayadri'.
+---
+Q: Moving north to south, what are the three sections of India's Western Coastal Plain, and what are Kerala's coastal brackish lagoons (e.g., Vembanad, Ashtamudi) called?
+A: Konkan, Kanara (Karnataka), and Malabar Coasts; Kayals
+B: Utkal, Northern Circars, and Coromandel Coasts; Tals
+C: Only Gujarat and Sundarban Coasts; Dhands
+D: Only Goa and Digha Coasts; Bils
+ANS: A
+EXP: Vembanad (96 km) is India's longest Kayal, famous for the Nehru Trophy Boat Race.
+---
+Q: On which barrier island beside Pulicat Lake in Andhra Pradesh is ISRO's Satish Dhawan Space Centre located, and where is India's missile testing range (APJ Abdul Kalam Island / Wheeler Island)?
+A: Sriharikota Island (Andhra Pradesh) and APJ Abdul Kalam Island (off Odisha coast)
+B: Sagar Island and Majuli Island
+C: Barren Island and Minicoy Island
+D: Pamban Island and Diu Island
+ANS: A
+EXP: In the Arabian Sea, the 8° Channel separates Minicoy from Maldives, and the 9° Channel separates Minicoy from main Lakshadweep.
+---
+Q: Which matching of Indian National Parks and states is completely accurate?
+A: Betla — Jharkhand; Valmiki — Bihar; Orang — Assam; Dudhwa — Uttar Pradesh
+B: Orang — Andaman; Dudhwa — Tamil Nadu; Betla — Gujarat
+C: Eravikulam — Punjab; Tadoba — Assam; Indravati — Sikkim
+D: Balpakram — Rajasthan; Pin Valley — Odisha
+ANS: A
+EXP: Eravikulam (Kerala) protects the Nilgiri Tahr, Tadoba (Maharashtra) is a premier tiger reserve, and Salim Ali National Park is in Srinagar (J&K).
+---
+Q: Under the Indus Waters Treaty signed on 19 September 1960 between India and Pakistan (brokered by the World Bank), which three eastern rivers were allocated for India's unrestricted use?
+A: Sutlej, Beas, and Ravi
+B: Indus, Jhelum, and Chenab
+C: Ganga, Yamuna, and Son
+D: Narmada, Tapi, and Mahi
+ANS: A
+EXP: Of the five Punjab tributaries of the Indus, the Beas is the only river that originates and ends entirely within Indian territory (joining the Sutlej at Harike).
+---
+Q: Which is India's highest concrete straight gravity dam (226 m tall, on the Sutlej River)?
+A: Maithon Dam
+B: Bhakra Dam (Himachal Pradesh)
+C: Mettur Dam
+D: Farakka Barrage
+ANS: B
+EXP: Tehri Dam (260.5 m) is India's tallest rock-fill dam, while Bhakra is India's tallest gravity dam.
+---
+Q: Which pairing of Indian public-sector steel plants established during the Second Five-Year Plan and their collaborating nations is accurate?
+A: Rourkela (Odisha) — West Germany; Bhilai (Chhattisgarh) — USSR; Durgapur (West Bengal) — United Kingdom
+B: Rourkela — USA; Bhilai — Japan; Durgapur — France
+C: All three were built with Chinese collaboration
+D: Rourkela — UK; Bhilai — Germany; Durgapur — USSR
+ANS: A
+EXP: Meanwhile, TISCO Jamshedpur (1907) was India's first large private steel plant, and Kulti (1870, Bengal) was India's first successful modern ironworks.
+---
+Q: Which pairing of major Indian research institutes and their headquarters is completely correct?
+A: Central Rice Research Institute — Cuttack (Odisha); Indian Institute of Forest Management — Bhopal; CAZRI (Arid Zone) — Jodhpur; Survey of India — Dehradun
+B: Rice Research — Delhi; CAZRI — Shillong; Survey of India — Mumbai
+C: All four are located in Kolkata
+D: Forest Management — Jaipur; Rice Research — Shimla
+ANS: A
+EXP: Additionally, the National Remote Sensing Centre (NRSC) and Tsunami Warning Centre (INCOIS) are located in Hyderabad.
+---
+Q: Which matching of indigenous Indian tribes and their traditional homelands is completely accurate?
+A: Jarawa & Onge — Andaman Islands; Toda — Nilgiri Hills (Tamil Nadu); Kuki — Manipur; Santhal — Jharkhand & West Bengal
+B: Jarawa — Rajasthan; Toda — Ladakh; Kuki — Gujarat
+C: Toda — Assam; Khasi — Maharashtra; Jarawa — Sikkim
+D: Kuki — Punjab; Santhal — Goa
+ANS: A
+EXP: According to Census 2011, India's mean population density is 382 persons/sq km (Bihar highest at 1,106; West Bengal second at 1,028; Arunachal Pradesh lowest at 17), and Kerala leads in sex ratio (1,084) and literacy (94%).
+---
+Q: In tropical rainforests, what is the topmost layer of tallest sun-exposed trees called, and what is the dense umbrella-like middle layer where most forest wildlife lives?
+A: Emergent Layer (topmost) and Canopy Layer (umbrella-like)
+B: Forest Floor and Understory
+C: Litter Layer and Root Layer
+D: Shrub Layer and Moss Layer
+ANS: A
+EXP: The canopy absorbs 70–90% of sunlight and shelters monkeys, hornbills, sloths, and epiphytic orchids.
+---
+Q: What is the difference between 'Afforestation' and 'Reforestation'?
+A: Afforestation plants trees on land that had no previous forest cover, whereas Reforestation replants trees on recently cleared or degraded forest land
+B: Both mean cutting down old forests
+C: Afforestation occurs only underwater
+D: Reforestation uses only synthetic plastic trees
+ANS: A
+EXP: Growing crops and trees together on the same farmland is called 'Agroforestry', while dense native urban mini-forest planting is the 'Miyawaki Method'.
+---
+Q: Why are healthy forests referred to as crucial 'Carbon Sinks'?
+A: They absorb more atmospheric CO2 through photosynthesis and store it in wood and soil than they release
+B: They emit pure carbon monoxide
+C: They convert oxygen into coal daily
+D: They block all rainfall
+ANS: A
+EXP: Clearing narrow strips of vegetation inside forests to stop wildfires from spreading across blocks creates a 'Firebreak' or 'Fire Line'.
+---
+Q: Under India's Forest Rights Act, 2006 (FRA), whose legal rights over traditional forest land and minor forest produce (honey, bamboo, tendu leaves) are recognised?
+A: Forest-dwelling Scheduled Tribes and other traditional forest dwellers
+B: Foreign timber logging corporations only
+C: Urban real-estate developers only
+D: Highway contractors only
+ANS: A
+EXP: Meanwhile, the International Day of Forests is observed annually on 21 March.
+---
+Q: Which North Atlantic sea is the world's only sea with NO land coastline, bounded entirely by circulating ocean currents and filled with floating Sargassum seaweed?
+A: Black Sea
+B: Red Sea
+C: Sargasso Sea
+D: Arabian Sea
+ANS: C
+EXP: Meanwhile, the Dead Sea (Jordan–Israel border) has ~340 g/L salinity, giving swimmers effortless buoyancy.
+---
+Q: Which is the world's largest coral reef system (>2,300 km long, off Queensland, Australia), and what is a ring-shaped coral reef enclosing a central lagoon (as in Lakshadweep) called?
+A: Great Barrier Reef and Atoll
+B: Red Sea Reef and Fjord
+C: Belize Reef and Gorge
+D: Sundarban Reef and Delta
+ANS: A
+EXP: Coral reefs are threatened globally by 'Coral Bleaching' caused by ocean warming and acidification.
+---
+Q: Which warm Atlantic ocean current keeps western European ports (Britain, Norway) ice-free in winter ('Warm Blanket of Europe'), and what is the upward rise of cold nutrient-rich deep water boosting fisheries off Peru called?
+A: Gulf Stream (North Atlantic Drift) and Upwelling
+B: Labrador Current and Downwelling
+C: Peru Current and Evaporation
+D: Benguela Current and Salinisation
+ANS: A
+EXP: Deep-sea 'Hydrothermal Vents' (Black Smokers) support unique chemosynthetic ecosystems without any sunlight.
+---
+Q: On Full Moon and New Moon days, when the Sun, Moon, and Earth align in a straight line ('Syzygy'), which strongest tidal range occurs?
+A: Neap Tide
+B: Spring Tide
+C: Low Tide only
+D: Zero Tide
+ANS: B
+EXP: At first and third quarter moons (Sun and Moon at right angles), gravitational pulls partially cancel out to produce weak 'Neap Tides'.
+---
+Q: On high mountains, what is the altitude boundary above which extreme cold and wind prevent any trees from growing called?
+A: Tree Line (Timberline)
+B: Equator
+C: Isobar
+D: Isohyet
+ANS: A
+EXP: In the Himalayas, the tree line occurs around 3,600–4,000 m, followed by alpine meadows and the permanent snowline above 4,500–5,500 m.
+---
+Q: What type of rainfall occurs when moist air rises up a mountain slope, cools, and condenses, leaving a dry 'Rain-shadow Area' on the leeward side (e.g., Pune behind Western Ghats, Shillong behind Cherrapunji)?
+A: Orographic Rainfall (Relief Rainfall)
+B: Convectional Rainfall
+C: Cyclonic Rainfall
+D: Acid Rainfall
+ANS: A
+EXP: Mountains are called 'Water Towers of the World' because glacial meltwater and springs feed perennial rivers sustaining half of humanity (International Mountain Day: 11 December).
+---
+Q: What letter shapes characterise river-eroded mountain valleys and glacier-eroded mountain valleys respectively?
+A: River valley is 'V'-shaped; Glacial valley is 'U'-shaped
+B: River valley is 'U'-shaped; Glacial valley is 'V'-shaped
+C: Both are 'O'-shaped
+D: Both are 'S'-shaped
+ANS: A
+EXP: Rock debris deposited by glaciers forms 'Moraines', while seasonal upward-downward movement of Himalayan pastoralists (Gujjars, Bakarwals, Gaddis) with livestock is called 'Transhumance'.
+---
+Q: In which stage of a river's course do sinuous bends ('Meanders'), cut-off 'Ox-bow Lakes', and raised 'Natural Levees' form?
+A: Upper (mountain) course
+B: Middle and Lower (plains) course
+C: Glacial source only
+D: Deep ocean trench
+ANS: B
+EXP: The entire land area draining rainwater into a main river and its tributaries is its 'River Basin' or 'Watershed'.
+---
+Q: What is the scientific study of inland freshwater bodies (lakes, ponds, rivers) called, and how do 'Oligotrophic' lakes differ from 'Eutrophic' lakes?
+A: Limnology; Oligotrophic lakes are clear, deep, nutrient-poor, and oxygen-rich, whereas Eutrophic lakes are nutrient-overloaded, algae-rich, and oxygen-depleted
+B: Oceanography; both lake types are identical
+C: Pedology; Oligotrophic lakes are always dry
+D: Seismology; Eutrophic lakes are frozen glaciers
+ANS: A
+EXP: North America's five Great Lakes (Superior, Huron, Michigan, Erie, Ontario), South America's Lake Titicaca (highest navigable lake), and Africa's Lake Tanganyika (longest freshwater lake) are major global freshwater lakes.
+---
+Q: What catastrophic mountain flood (such as Sikkim's South Lhonak Lake disaster in 2023) happens when a moraine dam holding back a glacial lake suddenly bursts?
+A: GLOF (Glacial Lake Outburst Flood)
+B: Drought
+C: Tsunami
+D: Heatwave
+ANS: A
+EXP: Similarly, an extreme localised downpour exceeding 100 mm of rain within a single hour (as at Kedarnath in 2013) is called a 'Cloudburst'.
+---
+Q: According to the India Meteorological Department (IMD), a rainfall deficiency exceeding what percentage below the long-term normal defines a 'Meteorological Drought'?
+A: 5% deficiency
+B: More than 25% deficiency (>50% is severe drought)
+C: Less than 10% deficiency
+D: 1% deficiency
+ANS: B
+EXP: Drought is a 'slow-onset disaster' categorised into meteorological, agricultural, and hydrological droughts.
+---
+Q: Which Nobel Laureate economist demonstrated through his 'Entitlement Approach' (1981) that famines—such as the tragic 1943 Bengal Famine—stem not merely from food shortage but from collapsed purchasing power and failure of democratic distribution?
+A: Prof. Amartya Sen
+B: Prof. Abhijit Banerjee
+C: P. C. Mahalanobis
+D: Dadabhai Naoroji
+ANS: A
+EXP: Amartya Sen highlighted that a free press and responsive democratic accountability prevent severe famines.
+---
+Q: What minimum sea-surface temperature is required for a Tropical Cyclone to form, and why do cyclones NEVER form directly on the Equator (0°–5° latitude)?
+A: At least 26.5°–27 °C; Coriolis force is zero at the Equator so winds cannot spin into a vortex
+B: 5 °C; Equatorial seas are frozen
+C: 50 °C; there is no air at the Equator
+D: 10 °C; mountains block the Equator
+ANS: A
+EXP: The calm, clear centre of a cyclone is its 'Eye', surrounded by the violent 'Eyewall'; the deadly wall of seawater pushed ashore is called a 'Storm Surge'.
+---
+Q: In IMD's four-level colour-coded weather warnings (Green, Yellow, Orange, Red), what does a 'Red Alert' signify?
+A: Normal weather
+B: Be Aware
+C: Be Prepared
+D: Highest warning — Take Immediate Action
+ANS: D
+EXP: Meanwhile, wind speeds on land and sea are graded from 0 (calm) to 12 (hurricane) on the Beaufort Scale, and severe land-based funnel storms (Tornadoes) are rated on the Enhanced Fujita (EF) Scale.
+---
+Q: What is the large circular depression formed when a volcano's summit collapses after a massive eruption called, and what is a fast-moving volcanic mudflow of ash and water called?
+A: Caldera and Lahar
+B: Canyon and Moraine
+C: Gorge and Delta
+D: Crater and Levee
+ANS: A
+EXP: Superheated clouds of volcanic ash and gas racing downhill are 'Pyroclastic Flows' (which buried Pompeii in 79 CE), while periodic hot-water fountains like Yellowstone's Old Faithful are 'Geysers'.
+---
+Q: How did the colossal 1815 eruption of Mount Tambora (Indonesia) cause 1816 to be recorded as the 'Year Without a Summer'?
+A: Stratospheric sulphur aerosols and ash reflected incoming sunlight back to space, causing temporary global cooling ('Volcanic Winter')
+B: Lava covered Europe directly
+C: The Earth stopped rotating
+D: Oceans evaporated completely
+ANS: A
+EXP: Despite volcanic hazards, weathered volcanic ash creates extraordinarily fertile mineral-rich soils (as in Java, Indonesia).
+---
+Q: What are the three internationally recommended immediate safety actions ('Drop, Cover, and Hold On') if an earthquake strikes while you are indoors?
+A: Drop to hands and knees, take Cover under a sturdy desk/table protecting head and neck, and Hold On until shaking stops (never use lifts)
+B: Rush immediately into an elevator
+C: Stand right next to tall glass windows
+D: Light matches and run on stairs while shaking continues
+ANS: A
+EXP: BIS classifies India into four seismic zones—Zones II, III, IV, and V (Zone V being the highest risk, covering Northeast India, J&K, Himachal, Uttarakhand, Kutch, and Andamans).
+---
+Q: Under India's Disaster Management Act, 2005 (enacted after the 2004 Indian Ocean Tsunami), who serves as the ex-officio Chairperson of the National Disaster Management Authority (NDMA), and which specialised force handles rescue operations?
+A: Prime Minister of India (NDMA Chairperson) and NDRF (National Disaster Response Force)
+B: Chief Justice of India and NCC
+C: Defence Secretary and RPF
+D: Governor of RBI and CBI
+ANS: A
+EXP: Internationally, the Sendai Framework (2015–2030) guides disaster risk reduction, and 13 October is the International Day for Disaster Risk Reduction.
+---
+Q: Roughly 80% of all marine (ocean) pollution originates from which source?
+A: Land-based sources—untreated sewage, industrial effluents, agricultural runoff, and river-borne plastics
+B: Deep-sea volcanoes alone
+C: Outer-space meteorites
+D: Natural fish waste alone
+ANS: A
+EXP: Ocean gyres trap millions of tonnes of floating plastic, forming massive zones like the Great Pacific Garbage Patch, while abandoned fishing nets ('Ghost Nets') entangle turtles and dolphins.
+---
+Q: What major ecological threat is posed when cargo ships discharge untreated 'Ballast Water' taken from distant foreign ports into local coastal waters?
+A: Introduction of invasive alien aquatic species and pathogens that disrupt native marine ecosystems
+B: Turning ocean water into freshwater
+C: Drying up the continental shelf
+D: Causing instant tsunamis
+ANS: A
+EXP: Ship-source marine pollution (oil, chemicals, sewage, garbage) is regulated globally by the MARPOL Convention (1973/78) under the IMO.
+---
+Q: Why do marine oil spills rapidly kill seabirds and sea otters, and what two mechanical tools are used first to contain and collect floating oil?
+A: Oil destroys the waterproofing and thermal insulation of feathers and fur (causing hypothermia and drowning); Containment Booms (to encircle oil) and Skimmers (to collect it)
+B: Oil makes birds fly faster; trawlers and anchors
+C: Oil freezes the sea; heaters and fans
+D: Oil turns into coral; hammers and chisels
+ANS: A
+EXP: Chemical dispersants break oil into droplets that sink and harm benthic life; coastal 'Blue Carbon' ecosystems (mangroves, salt marshes, seagrass meadows) store carbon even faster than terrestrial forests.
+---
+Q: Why did persistent organochlorine pesticides like DDT (whose insecticidal action won Paul Müller the 1948 Nobel Prize) devastate populations of eagles, falcons, and pelicans?
+A: DDT disrupted calcium metabolism, causing extreme 'eggshell thinning' so eggs broke under incubating parents
+B: DDT turned feathers neon green
+C: DDT made birds lay ten times more eggs
+D: DDT froze river water
+ANS: A
+EXP: Similarly, aerial spraying of Endosulfan over cashew plantations in Kasaragod, Kerala caused severe congenital disorders, leading the Supreme Court to ban it nationwide in 2011.
+---
+Q: Which modern systemic class of insecticides is widely linked to global honeybee declines and 'Colony Collapse Disorder' (CCD)?
+A: Neonicotinoids (e.g., Imidacloprid)
+B: Cow dung manure
+C: Vermicompost
+D: Neem oil
+ANS: A
+EXP: Meanwhile, repeated overuse of chemical pesticides triggers 'Pesticide Resistance', trapping farmers on a toxic 'Pesticide Treadmill'.
+---
+Q: What is the eco-friendly farming strategy that combines crop rotation, natural predators (like Ladybird beetles against aphids), pheromone traps, neem extracts (Azadirachtin), and Bacillus thuringiensis (Bt) to keep pests below damaging levels with minimal chemicals?
+A: Integrated Pest Management (IPM)
+B: Intensive Monoculture Spraying
+C: Slash-and-burn farming
+D: Open dumping
+ANS: A
+EXP: Maximum safe legal traces of pesticides permitted in food are regulated as MRL (Maximum Residue Limit) by FSSAI in India.
+---
+Q: Which two highly carcinogenic Persistent Organic Pollutants (POPs) are released into the air when PVC and other plastics are burned in the open?
+A: Dioxins and Furans
+B: Oxygen and Nitrogen
+C: Helium and Neon
+D: Pure water vapour and Argon
+ANS: A
+EXP: Thermoplastics (PET, HDPE, PP) can be remelted and recycled, whereas thermosetting plastics (Bakelite, Melamine) cannot be remelted.
+---
+Q: From which date did India enforce a nationwide ban on 19 identified single-use plastic items (including straws, cutlery, thermocol plates, and earbuds with plastic sticks)?
+A: 1 July 2022
+B: 15 August 2010
+C: 1 January 2015
+D: 2 October 2025
+ANS: A
+EXP: Tiny plastic spheres (<1 mm) added to cosmetics are 'Microbeads', synthetic laundry sheds 'Microfibres', and particles <1 micrometre are 'Nanoplastics'; plant-starch polymers like PLA and PHA are true biodegradable bioplastics.
+---
+Q: Which remarkable bacterium discovered in Japan in 2016 produces PETase enzymes capable of breaking down PET plastic bottles as a food source?
+A: Ideonella sakaiensis
+B: Lactobacillus
+C: Rhizobium
+D: Vibrio cholerae
+ANS: A
+EXP: Meanwhile, globally, 175 nations initiated negotiations at UNEA 5.2 (Nairobi, 2022) toward a legally binding UN Global Plastics Treaty.
+---
+Q: What causes coastal 'Red Tides', and which neurotoxin produced by Karenia brevis blooms causes mass fish kills and respiratory irritation?
+A: Rapid overgrowth (bloom) of pigmented dinoflagellate algae fuelled by warm water and nutrient runoff; Brevetoxin
+B: Volcanic iron rust; Penicillin
+C: Lunar spring tides; Insulin
+D: Glacial meltwater; Quinine
+ANS: A
+EXP: Freshwater cyanobacterial blooms (Microcystis) release liver-damaging 'Microcystin', while marine diatom blooms (Pseudo-nitzschia) produce 'Domoic Acid' (Amnesic Shellfish Poisoning).
+---
+Q: Why do fish kills in eutrophic ponds suffering from an Algal Bloom occur most acutely during early morning hours (pre-dawn)?
+A: At night without sunlight, photosynthesis stops while dense algae and decomposing bacteria consume remaining dissolved oxygen through respiration, causing hypoxia or anoxia
+B: Pond water freezes every night
+C: Fish forget how to swim at night
+D: Algae physically eat large fish at night
+ANS: A
+EXP: When dissolved oxygen falls below 2 mg/L it is 'Hypoxia', and at 0 mg/L it is 'Anoxia', creating coastal 'Marine Dead Zones'.
+---
+Q: What does the Spanish term 'El-Niño' literally mean, and how does a strong El-Niño event typically affect India's Southwest Monsoon?
+A: 'The Little Boy' (Christ Child); it weakens Walker Circulation and tends to suppress Indian monsoon rainfall, raising drought risk
+B: 'The Little Girl'; it causes blizzards across India
+C: 'Great Flood'; it doubles Indian monsoon rain
+D: 'Cold Current'; it has zero link to tropical weather
+ANS: A
+EXP: Conversely, 'La-Niña' (cooling of eastern equatorial Pacific) generally strengthens Indian monsoon rains, while a positive Indian Ocean Dipole (IOD) can offset El-Niño's drying effect on India.
+---
+Q: In Bioremediation, what is the difference between 'In-situ' (e.g., Bioventing, Biosparging) and 'Ex-situ' (e.g., Landfarming, Bioreactors) cleanup methods?
+A: In-situ treats contaminated soil or groundwater right at the polluted site without excavation; Ex-situ excavates and moves contaminated material to a controlled treatment facility
+B: Both methods burn waste in open air
+C: In-situ uses only heavy concrete walls
+D: Ex-situ leaves waste untouched forever
+ANS: A
+EXP: Adding nutrients to boost native microbes is 'Biostimulation', while introducing specially selected microbes is 'Bioaugmentation'.
+---
+Q: Which consortium of five oil-eating bacterial strains developed by TERI (New Delhi) degrades toxic crude oil spills into harmless CO2 and water?
+A: Oilzapper (and Oilivorous-S)
+B: DDT powder
+C: Corexit dispersant
+D: Bleaching powder
+ANS: A
+EXP: Meanwhile, the radiation-resistant bacterium Deinococcus radiodurans is studied for bioremediation of radioactive waste sites.
+---
+Q: In Phytoremediation (using plants to clean pollution), what are 'Phytoextraction', 'Rhizofiltration', and 'Mycoremediation'?
+A: Phytoextraction = hyperaccumulator plants (like Brake fern Pteris vittata for arsenic or Indian mustard for lead) absorb heavy metals into shoots; Rhizofiltration = plant roots (e.g., sunflower) filter contaminated water; Mycoremediation = using fungi/mushrooms to degrade toxic organics
+B: All three refer strictly to burning forest wood
+C: All three are types of chemical fertilisers
+D: All three are methods of deep-sea mining
+ANS: A
+EXP: Using earthworms to detoxify contaminated soils is called 'Vermiremediation'; bioremediation is eco-friendly and low-cost, though slower than chemical methods and unable to destroy elemental heavy metals (only immobilise or extract them).
+---
+Q: Which bird completes the longest annual migration in the animal kingdom, travelling roughly 70,000 to 90,000 km pole-to-pole between the Arctic and Antarctica?
+A: Siberian Crane
+B: Arctic Tern
+C: Greater Flamingo
+D: Pied Cuckoo
+ANS: B
+EXP: By experiencing both Arctic and Antarctic summers, the Arctic Tern sees more daylight in a year than any other creature on Earth.
+---
+Q: Which migratory bird flies at extraordinary altitudes (up to 8,000–9,000 m) directly over the Himalayas to winter in Indian wetlands?
+A: Bar-headed Goose
+B: Openbill Stork
+C: House Sparrow
+D: Indian Peacock
+ANS: A
+EXP: Specialised haemoglobin with high oxygen affinity allows the Bar-headed Goose to fly effortlessly through thin high-altitude Himalayan air.
+---
+Q: Which small raptor stops in lakhs at Nagaland's Doyang Reservoir each autumn during its non-stop trans-oceanic flight from Siberia to southern Africa?
+A: Amur Falcon
+B: Penguin
+C: Ostrich
+D: Great Indian Bustard
+ANS: A
+EXP: Community-led conservation ended hunting in Nagaland, earning the state the title 'Falcon Capital of the World'.
+---
+Q: Which major international bird migration corridor links Arctic/Siberian breeding grounds to Indian wetlands such as Chilika, Bharatpur, and Santragachi Jheel?
+A: Atlantic Flyway
+B: Central Asian Flyway (CAF)
+C: Americas Flyway
+D: East Pacific Flyway
+ANS: B
+EXP: India occupies a central position along the Central Asian Flyway, one of the world's nine major avian flyways.
+---
+Q: Fishes that spend most of their lives in freshwater rivers but migrate to saltwater oceans to spawn (such as freshwater eels) are termed:
+A: Anadromous fishes
+B: Potamodromous fishes
+C: Catadromous fishes
+D: Oceanodromous fishes
+ANS: C
+EXP: Anadromous fishes (Hilsa, Salmon) swim from sea to river to breed; Catadromous fishes (Eels) swim from river to sea to breed; Potamodromous fishes migrate solely within freshwater.
+---
+Q: Which North American butterfly completes a famous ~4,000 km multi-generational migration from Canada and the USA to overwinter in Mexican forests?
+A: Swallowtail Butterfly
+B: Monarch Butterfly
+C: Blue Mormon
+D: Common Jezebel
+ANS: B
+EXP: Meanwhile, the Globe Skimmer dragonfly (Pantala flavescens) achieves the longest insect oceanic migration across the Indian Ocean between India and East Africa.
+---
+Q: How do migratory birds navigate accurately over thousands of kilometres on overcast nights or across featureless oceans?
+A: By sensing Earth's geomagnetic field (magnetoreception via retinal cryptochrome proteins), alongside Sun and Star compasses
+B: By following urban streetlights alone
+C: By listening to ocean waves alone
+D: By using human radio towers
+ANS: A
+EXP: In addition, salmon return to their exact birth stream using olfactory imprinting (scent memory) of the home water's chemistry.
+---
+Q: What is the mass synchronised nesting event of thousands of Olive Ridley sea turtles along Odisha's Gahirmatha and Rushikulya beaches called?
+A: Arribada
+B: El-Niño
+C: Syzygy
+D: Transhumance
+ANS: A
+EXP: Female Olive Ridley turtles exhibit natal homing, returning to the exact beaches where they hatched to lay eggs.
+---
+Q: Why do migrating geese and cranes fly in a characteristic 'V' formation?
+A: The lead bird's wingtips generate upward air currents (upwash) that reduce drag and save 20–30% energy for trailing birds
+B: Simply to look decorative in the sky
+C: To scare away eagles
+D: To avoid rainwater
+ANS: A
+EXP: Birds rotate leadership periodically when the front bird tires; pre-migratory fat-loading through heavy eating is called 'Hyperphagia'.
+---
+Q: What special structure is built alongside river dams to help migratory anadromous fishes (like Hilsa and Salmon) swim upstream past the barrier?
+A: Fish Ladder (Fishway)
+B: Spillway
+C: Caldera
+D: Leachate drain
+ANS: A
+EXP: Similarly, forested wildlife corridors (Elephant Corridors) and highway overpasses ('Ecoducts') allow terrestrial animals to move safely across fragmented habitats.
+---
+Q: What is the precise distinction between human 'Emigration' and 'Immigration'?
+A: Emigration is leaving (exiting) one's home country to live elsewhere; Immigration is entering (moving into) a new destination country
+B: Emigration is entering and Immigration is leaving
+C: Both mean daily commuting to work
+D: Both mean short-term tourism
+ANS: A
+EXP: Net Migration equals Immigration minus Emigration; World Migrants Day is observed on 18 December and Pravasi Bharatiya Divas in India on 9 January.
+---
+Q: In Everett Lee's Migration Theory (1966), what are unfavourable conditions forcing people to leave their home (unemployment, drought, conflict) called, versus attractive opportunities at the destination (jobs, safety, education)?
+A: Push Factors (compelling departure) and Pull Factors (attracting arrival)
+B: Pull Factors and Push Factors
+C: Natural Growth and Death Rate
+D: Birth Rate and Literacy Rate
+ANS: A
+EXP: Distance, visa laws, and travel costs act as 'Intervening Obstacles' between origin and destination.
+---
+Q: What economic term describes the permanent emigration of highly skilled doctors, engineers, and scientists from developing nations to wealthier countries?
+A: Brain Drain
+B: Brain Gain
+C: Urbanisation
+D: Counter-urbanisation
+ANS: A
+EXP: Money sent back home by overseas workers is called 'Remittances'—India is the world's largest recipient of remittances.
+---
+Q: People forced to flee across international borders due to war or persecution are 'Refugees' (protected by UNHCR; World Refugee Day: 20 June); what are people displaced permanently by sea-level rise, river erosion, or desertification called?
+A: Climate Refugees (Environmental Migrants)
+B: Commuters
+C: Tourists
+D: Nomads
+ANS: A
+EXP: In India's internal migration (Census 2011), marriage is the leading cause of rural-to-rural migration (predominantly women), while employment drives rural-to-urban migration (predominantly men).
+---
+Q: In the Demographic Transition Model (DTM), during which stage does a 'Population Explosion' occur?
+A: Stage 1 (high birth, high death)
+B: Stage 2 (birth rate stays high while death rate drops rapidly due to better healthcare and sanitation)
+C: Stage 4 (low birth, low death)
+D: Stage 5 (declining population)
+ANS: B
+EXP: An age-sex pyramid with a very broad base and narrow top indicates a rapidly growing young population, while a large working-age share (15–59/64) creates a 'Demographic Dividend'.
+---
+Q: What warning did British economist Thomas Robert Malthus issue in his 1798 Essay on Population?
+A: Population grows geometrically (1, 2, 4, 8...) while food supply grows arithmetically (1, 2, 3, 4...), risking famine and epidemics unless checked
+B: Food supply always outpaces population tenfold
+C: Population growth never affects resources
+D: Migration stops all births
+ANS: A
+EXP: World Population Day is observed on 11 July, India's Census occurs every 10 years (first complete census 1881), and 1921 is known as the 'Year of Great Divide' in Indian demography.
+---
+Q: What is the key advantage of sowing seeds using a mechanical 'Seed Drill' rather than manual broadcasting?
+A: Seeds are placed at uniform spacing and proper soil depth, protecting them from birds and ensuring equal sunlight, water, and nutrients
+B: It wastes twice as many seeds
+C: It destroys soil microbes
+D: It works only on rocky cliffs
+ANS: A
+EXP: Transplanting seedlings from a nursery (as in paddy, tomato, brinjal) and the eco-friendly 'SRI' (System of Rice Intensification) method save water and boost yields.
+---
+Q: Ploughing leguminous crops like Dhaincha or Sunn hemp into the soil before flowering to enrich nitrogen and humus is called:
+A: Green Manuring
+B: Synthetic fertilisation
+C: Monoculture
+D: Threshing
+ANS: A
+EXP: Meanwhile, spreading dry straw or leaves over topsoil to conserve moisture and suppress weeds is 'Mulching', and planting without deep ploughing or stubble burning is 'Zero Tillage'.
+---
+Q: Which modern agricultural method suspends plant roots in air and sprays them directly with a fine nutrient-rich mist, using up to 95% less water?
+A: Aeroponics
+B: Hydroponics
+C: Jhum farming
+D: Flood irrigation
+ANS: A
+EXP: Combining fish farming (aquaculture) with soil-less plant growing (hydroponics) in a zero-waste closed loop is called 'Aquaponics'.
+---
+Q: Which pairing of specialised branches of plant cultivation is completely accurate?
+A: Pomology — Fruits; Olericulture — Vegetables; Floriculture — Flowers; Viticulture — Grapes; Silviculture — Forest trees
+B: Pomology — Fish; Viticulture — Rice; Floriculture — Bees
+C: Olericulture — Silk; Silviculture — Dairy
+D: All five are types of cattle rearing
+ANS: A
+EXP: Meanwhile, growing miniature trees in shallow trays through careful pruning is 'Bonsai', and designing self-sustaining ecological farms is 'Permaculture'.
+---
+Q: In vegetative propagation of fruit trees like mango and guava, joining a superior shoot ('Scion') onto a hardy rooted base ('Stock') is called:
+A: Grafting
+B: Layering (Gootee / Air layering — common in litchi & lemon)
+C: Tissue culture
+D: Winnowing
+ANS: A
+EXP: In Plant Tissue Culture (micropropagation, conceptualised by Gottlieb Haberlandt), a tiny explant forms an undifferentiated cell mass called 'Callus' that regenerates into thousands of virus-free clones.
+---
+Q: In artificial plant hybridisation, removing anthers from a bisexual flower before pollen matures to prevent self-pollination is called:
+A: Emasculation (followed by 'Bagging' to block unwanted pollen)
+B: Grafting
+C: Pruning
+D: Scarification
+ANS: A
+EXP: Superior vigour, yield, and disease resistance in the resulting hybrid offspring over both parents is called 'Heterosis' (Hybrid Vigour).
+---
+Q: Which gaseous plant hormone is used safely to ripen fruits like bananas and mangoes (unlike banned toxic calcium carbide)?
+A: Ethylene
+B: Auxin
+C: Gibberellin
+D: Abscisic acid
+ANS: A
+EXP: The three primary soil macronutrients supplied by fertilisers are NPK (Nitrogen, Phosphorus, Potassium), tracked for Indian farmers via the Soil Health Card Scheme (2015).
+---
+Q: Which group consists exclusively of high-yielding INDIGENOUS Indian milch (dairy) cow breeds?
+A: Sahiwal, Gir, Red Sindhi, and Deoni
+B: Holstein Friesian, Jersey, and Brown Swiss (exotic breeds)
+C: Murrah and Jaffarabadi (buffalo breeds)
+D: Black Bengal and Jamunapari (goat breeds)
+ANS: A
+EXP: Murrah (Haryana/Punjab) is India's top milk-yielding buffalo ('Black Gold'), and West Bengal's 'Black Bengal' goat is prized worldwide for meat, leather, and multiple births.
+---
+Q: In poultry farming, what are egg-laying hens (e.g., White Leghorn) and fast-growing meat birds (e.g., Aseel, Kadaknath) called respectively?
+A: Layers (eggs) and Broilers (meat)
+B: Broilers (eggs) and Layers (meat)
+C: Raptors and Scavengers
+D: Anadromous and Catadromous
+ANS: A
+EXP: Major poultry diseases include Ranikhet (Newcastle) disease and Bird Flu; major cattle diseases include viral Foot-and-Mouth Disease (FMD) and bacterial Anthrax.
+---
+Q: In 'Composite Fish Culture' (polyculture in a single pond), which three Indian Major Carps feed at the surface, middle column, and bottom respectively without competing?
+A: Catla (surface), Rohu (middle column), and Mrigal (bottom)
+B: Mrigal (surface), Catla (middle), and Rohu (bottom)
+C: Hilsa, Bhetki, and Tilapia
+D: Magur, Singhi, and Koi
+ANS: A
+EXP: Induced breeding (Hypophysation) of Indian carps was pioneered in 1957 by Dr Hiralal Chaudhuri and Dr K. H. Alikunhi; modern tank-based microbial fish farming is 'Biofloc Technology'.
+---
+Q: Which gentle, high-yielding European (Italian) honeybee species is most widely reared in wooden boxes for commercial Apiculture in India?
+A: Apis mellifera
+B: Apis dorsata (giant rock bee — aggressive, open-nesting)
+C: Apis florea
+D: Wasp
+ANS: A
+EXP: Karl von Frisch won the 1973 Nobel Prize for decoding honeybees' 'Round Dance' and 'Waggle Dance' used to communicate nectar direction and distance.
+---
+Q: India is the only country producing all four natural commercial silks; which pairing of silk type and host plant is accurate?
+A: Mulberry silk (Bombyx mori) — Mulberry; Tasar — Arjun/Asan/Sal; Eri (Peace Silk) — Castor; Muga (Golden silk of Assam) — Som/Soalu
+B: Muga — Paddy; Tasar — Cactus; Eri — Sundari
+C: All four feed solely on bamboo leaves
+D: All four feed solely on pine needles
+ANS: A
+EXP: Meanwhile, natural Lac (shellac) is a resinous secretion of the scale insect Kerria lacca reared on Ber, Palash, and Kusum trees (leading states: Jharkhand & Purulia in West Bengal).
+---
+Q: What is the difference between 'Primary Energy' (coal, sunlight, wind) and 'Secondary Energy'?
+A: Secondary energy (such as electricity, petrol, diesel, and hydrogen) is produced by converting or refining primary energy sources
+B: Secondary energy occurs naturally underground without processing
+C: Primary energy is always non-renewable
+D: Both terms are identical
+ANS: A
+EXP: Inside refineries, crude petroleum is separated into LPG, petrol, kerosene, diesel, and bitumen by 'Fractional Distillation'.
+---
+Q: In a nuclear fission power reactor (using Uranium-235), what materials act as 'Moderator' (to slow neutrons) and 'Control Rods' (to absorb excess neutrons)?
+A: Heavy water (D2O) or Graphite (moderator) and Cadmium or Boron rods (control rods)
+B: Common salt and wooden sticks
+C: Petrol and plastic rods
+D: Mercury and copper rods
+ANS: A
+EXP: Dr Homi J. Bhabha designed India's three-stage nuclear programme to eventually utilise India's vast coastal Thorium-232 reserves (Kerala monazite sands).
+---
+Q: Where is the permanent headquarters of the International Solar Alliance (ISA), jointly launched by India and France at COP-21 (2015)?
+A: New Delhi
+B: Gurugram (Haryana)
+C: Ahmedabad
+D: Bengaluru
+ANS: B
+EXP: Hydrogen produced by splitting water (electrolysis) using renewable solar or wind power is called 'Green Hydrogen', and hydrogen fuel cells emit only pure water vapour.
+---
+Q: Why are LED bulbs far more eco-friendly than incandescent bulbs and CFLs?
+A: LEDs consume 80–85% less electricity, last much longer, and contain NO toxic mercury (unlike CFLs)
+B: LEDs emit oxygen gas
+C: LEDs generate intense room heat
+D: LEDs work without electricity
+ANS: A
+EXP: India enacted the Energy Conservation Act in 2001 (National Energy Conservation Day: 14 December), and the Bureau of Energy Efficiency (BEE) issues star-rating labels.
+---
+Q: Under the IUCN Red List, which three categories are collectively grouped as 'Threatened Species'?
+A: Critically Endangered (CR), Endangered (EN), and Vulnerable (VU)
+B: Extinct, Least Concern, and Data Deficient
+C: Only Extinct and Extinct in the Wild
+D: Near Threatened and Least Concern
+ANS: A
+EXP: India's Chambal Sanctuary protects the Critically Endangered Gharial, Manas protects the Pygmy Hog, Seshachalam Hills protect endemic Red Sanders, and Rajabhatkhawa (Buxa) & Pinjore run Vulture Conservation Breeding Centres.
+---
+Q: Under India's Biological Diversity Act, 2002, what is the local legal document prepared by village/municipal Biodiversity Management Committees (BMCs) to catalogue native species and prevent biopiracy?
+A: People's Biodiversity Register (PBR)
+B: Voter Roll
+C: Land Tax Ledger
+D: Ration Card
+ANS: A
+EXP: Meanwhile, the statutory National Tiger Conservation Authority (NTCA, 2005–06) oversees Project Tiger, and the Wildlife Crime Control Bureau (WCCB, 2007) combats wildlife trafficking.
+---
+Q: Which three landmark legal principles have been firmly established by the Supreme Court of India in environmental jurisprudence (e.g., M. C. Mehta and Vellore Citizens cases)?
+A: Polluter Pays Principle, Precautionary Principle, and Public Trust Doctrine (plus Right to Clean Air/Water under Article 21)
+B: Only profit maximisation principles
+C: Unregulated dumping principles
+D: Private ownership of all rivers
+ANS: A
+EXP: Additionally, Environmental Impact Assessment (EIA) mandates scientific and public evaluation before clearing major industrial or infrastructure projects.
+---
+Q: Which global environmental initiative proposed by India at COP-26 encourages mindful, sustainable everyday habits ('Pro-Planet People') to combat climate change?
+A: Mission LiFE (Lifestyle for Environment)
+B: Project Cheetah
+C: Operation Flood
+D: Green Muffler
+ANS: A
+EXP: India's National Action Plan on Climate Change (NAPCC, 2008) comprises 8 core National Missions, including the National Solar Mission and Green India Mission.
+---
+Q: In public health, what are the three pillars of the 'WASH' framework essential for preventing diarrhoeal and parasitic diseases in schools and communities?
+A: Safe Water, Hygienic Sanitation, and Personal/Food Hygiene
+B: Wildlife, Agriculture, and Solar Heating
+C: Wind, Air, Soil, and Habitat
+D: Only soap manufacturing
+ANS: A
+EXP: Under BIS IS 10500 standards, safe drinking water should have pH 6.5–8.5, acceptable TDS up to 500 mg/L, Arsenic <=0.01 mg/L, and Fluoride <=1.0–1.5 mg/L.
+---
+Q: Which zoonotic viral disease is harboured naturally by fruit bats (Pteropus) and can spread to humans via contaminated raw date-palm sap?
+A: Nipah Virus
+B: Poliomyelitis
+C: Rickets
+D: Scurvy
+ANS: A
+EXP: The 'One Health Approach' recognises that human health, animal health, and ecosystem health are deeply interconnected; similarly, weekly 'Dry Days' break the Aedes mosquito dengue cycle, and Gambusia fish biologically eat mosquito larvae.
+---
+Q: What is the difference between 'Greywater' and 'Blackwater' in household sanitation?
+A: Greywater is lightly used water from sinks, baths, and laundry (easily filtered for gardening/flushing); Blackwater is toilet wastewater containing faecal matter
+B: Both are pure drinking water
+C: Greywater is seawater
+D: Blackwater is rainwater
+ANS: A
+EXP: In rural sanitation, 'Twin-Pit Pour-Flush Latrines' safely compost waste in alternating pits into pathogen-free manure ('Sona Khad'), while 'SODIS' uses sunlight in clear PET bottles to disinfect drinking water.
+---
+Q: In advanced waste management, what is the 'Circular Economy' model, and what sits at the very TOP (highest priority) of the Waste Management Hierarchy?
+A: A restorative 'cradle-to-cradle' model where waste becomes raw material; Prevention / Reduction (Reduce) sits at the top, while Landfilling sits at the bottom
+B: A 'take–make–dispose' linear model; open burning sits at the top
+C: Sending all waste to oceans
+D: Burying all plastics permanently
+ANS: A
+EXP: Extracting gold, copper, and rare metals from e-waste is 'Urban Mining', clearing legacy dumpsites using microbes and trommel screens is 'Biomining', and zero-effluent industrial water recycling is 'Zero Liquid Discharge (ZLD)'.
+---
+Q: What is the fundamental distinction between 'Growth' and 'Development' in child psychology?
+A: Growth is quantitative physical increase in size/height/weight that stops at maturity; Development is a lifelong qualitative and functional progression
+B: Growth is lifelong and Development stops at age 5
+C: Both are completely unrelated
+D: Development measures only body weight
+ANS: A
+EXP: Elizabeth Hurlock defined development as a lifelong series of progressive changes driven by maturation and experience.
+---
+Q: To realise a child's innate biological potentialities fully during adaptation to the world, what is essential?
+A: Active cooperation and stimulation from a supportive environment
+B: Environmental barriers and isolation
+C: Complete absence of environmental influence
+D: Heredity alone without any environment
+ANS: A
+EXP: Woodworth and Marquis famously expressed personality and development as the product (H × E) of Heredity and Environment rather than a simple sum.
+---
+Q: What is the biological unfolding of genetically programmed traits and readiness (such as sitting, crawling, walking) independent of formal training called?
+A: Maturation
+B: Conditioning
+C: Socialisation
+D: Rote memorisation
+ANS: A
+EXP: While maturation sets biological readiness, learning requires practice and experience; motor skills develop sequentially from head to toe (Cephalocaudal) and centre to periphery (Proximodistal).
+---
+Q: Which statement about teaching motor skills to primary school children (ages 6–11) is INCORRECT?
+A: Physical readiness is necessary
+B: Regular practice opportunities help mastery
+C: An encouraging, stress-free climate aids progress
+D: Children should be forced to learn multiple complex motor skills all at the exact same time
+ANS: D
+EXP: Motor skills are best acquired one by one in a graded sequence rather than simultaneously.
+---
+Q: Who conducted the foundational experiments on dominant and recessive genes in pea plants, and do parents' acquired skills (like swimming or music) alter their germ-line genes?
+A: Gregor Johann Mendel; acquired practice does NOT alter germ-line genes at all
+B: Dmitri Mendeleev; genes change completely with practice
+C: Ivan Pavlov; genes change partially
+D: John Watson; genes disappear
+ANS: A
+EXP: Humans have 23 pairs of chromosomes, and the father's sex chromosome (X or Y) biologically determines the child's sex—a vital scientific fact for ending gender bias in EVS.
+---
+Q: According to sociologist Émile Durkheim, education is essentially a process of methodical:
+A: Socialisation of the younger generation into capable, cooperative members of society
+B: Social isolation
+C: Commercial competition
+D: Genetic modification
+ANS: A
+EXP: Family is the informal primary agency of socialisation, while school is the formal agency ('Miniature Society'); cooperative learning and group projects nurture healthy socialisation.
+---
+Q: In Jean Piaget's theory of cognitive development, when a child sees a bat flying and calls it a 'bird' using an existing mental schema, it is 'Assimilation'; when the child modifies the schema after learning bats are mammals, it is called:
+A: Accommodation
+B: Conservation
+C: Egocentrism
+D: Reflex action
+ANS: A
+EXP: Primary school children (ages 7–11) are in Piaget's 'Concrete Operational Stage', where they master conservation, classification, seriation, and reversibility using concrete hands-on objects.
+---
+Q: Why do children in Piaget's Pre-operational Stage (2–7 years) say things like "the clouds are following me" or "the table hurt me so it is naughty"?
+A: Due to Egocentrism and Animism (attributing life/intentions to non-living objects)
+B: Due to formal hypothetico-deductive reasoning
+C: Due to high conservation skill
+D: Due to lack of language
+ANS: A
+EXP: Hands-on living vs non-living observation in early EVS gently helps children transition out of animistic thinking.
+---
+Q: In Lawrence Kohlberg's Theory of Moral Development (3 levels, 6 stages), a child who refrains from plucking school flowers ONLY out of fear of being scolded by the teacher is at which stage?
+A: Stage 1 — Punishment and Obedience Orientation (Pre-conventional Level)
+B: Stage 3 — Good Boy / Good Girl Orientation
+C: Stage 5 — Social Contract Orientation
+D: Stage 6 — Universal Ethical Principles
+ANS: A
+EXP: Open discussion of real-life environmental dilemmas in EVS helps learners gradually progress from fear-based compliance toward principled environmental ethics.
+---
+Q: According to Lev Vygotsky's Socio-Cultural Constructivism, every higher mental function appears twice in a child's development—in which exact sequence?
+A: First on the social plane between people (Interpsychological), and then internally within the individual child (Intrapsychological)
+B: First privately alone, and later socially
+C: Strictly through genetic genes without social contact
+D: Strictly through physical punishment
+ANS: A
+EXP: Effective teaching operates within the child's Zone of Proximal Development (ZPD) using language, culture, and temporary Scaffolding from a More Knowledgeable Other (MKO).
+---
+Q: When a 5-year-old child talks aloud to herself while drawing an EVS chart ("Now I will colour the leaf green"), how does Vygotsky interpret this 'Private Speech'?
+A: As a vital self-regulatory tool guiding the child's thinking and problem-solving (which later becomes silent Inner Speech)
+B: As meaningless egocentric chatter
+C: As a speech disorder
+D: As classroom indiscipline
+ANS: A
+EXP: Unlike Piaget (who viewed it as immature egocentric speech), Vygotsky valued private speech as the bridge between social language and independent thought.
+---
+Q: In Noam Chomsky's linguistic theory (Transformational Generative Grammar), what is the innate mental capacity enabling every healthy child to acquire language naturally, and what are its two aspects?
+A: Language Acquisition Device (LAD) / Universal Grammar; Competence (underlying potential) and Performance (actual speech use)
+B: Operant conditioning; Reward and Punishment
+C: Assimilation and Accommodation
+D: Real Self and Ideal Self
+ANS: A
+EXP: Meanwhile, John Carroll's 'Model of School Learning' (1963) emphasised that learning success depends on the ratio of Time Spent to Time Needed, shaped by quality of instruction.
+---
+Q: Humanistic psychologist Carl Rogers (1950s) proposed the 'Self-Theory' of personality and 'Learner-Centred' education; what are the two components of Self in his theory?
+A: Real Self (who I currently am) and Ideal Self (who I aspire to become)
+B: Id and Superego
+C: Conscious and Unconscious
+D: G-factor and S-factor
+ANS: A
+EXP: Unconditional positive regard and empathy from the teacher reduce anxiety and support learners' self-actualisation (aligned with Abraham Maslow's Hierarchy of Needs).
+---
+Q: In Erik Erikson's psychosocial stages, primary school children (ages 6–12) navigate which developmental crisis?
+A: Industry vs. Inferiority
+B: Trust vs. Mistrust
+C: Identity vs. Role Confusion
+D: Generativity vs. Stagnation
+ANS: A
+EXP: Experiencing small successes and encouragement in EVS projects builds 'Industry' (competence), whereas constant criticism breeds 'Inferiority'.
+---
+Q: Which set accurately matches Specific Learning Disabilities (SLDs) in an inclusive classroom?
+A: Dyslexia — reading difficulty; Dysgraphia — writing/spelling difficulty; Dyscalculia — mathematical calculation difficulty; Dyspraxia — motor coordination difficulty
+B: Dyslexia — maths difficulty; Dyscalculia — reading difficulty
+C: Dysgraphia — hearing loss; Dyspraxia — blindness
+D: All four are types of low IQ
+ANS: A
+EXP: Inclusive education adapts teaching methods, multi-sensory TLM, and flexible assessments so children with SLD, ADHD, or ASD thrive alongside peers in regular classrooms.
+---
+Q: How should a constructivist EVS teacher interpret learners' 'Errors' during classroom discussions or worksheets?
+A: As natural, informative windows into how the child is thinking, guiding targeted diagnostic and remedial support
+B: As proof of laziness deserving corporal punishment (note: corporal punishment is strictly banned under Section 17 of the RTE Act, 2009)
+C: As reasons to humiliate the child publicly
+D: As signs that the child cannot learn EVS
+ANS: A
+EXP: Similarly, 'Metacognition' (Flavell—thinking about one's own learning) and 'Emotional Intelligence' (Daniel Goleman—empathy, self-regulation) strengthen reflective, responsible EVS learning.
+---
+Q: Under India's National Education Policy (NEP 2020) and NCF-SE 2023 (5+3+3+4 structure), what is Environmental Studies called in the Preparatory Stage (Grades 3–5)?
+A: The World Around Us (TWAU)
+B: Pure Physics and Chemistry
+C: General Knowledge (GK)
+D: Ancient Civics
+ANS: A
+EXP: TWAU (NCERT textbook: *Our Wondrous World*) integrates natural science, social understanding, and hands-on prevocational capacities (gardening, clay modelling, local crafts).
+---
+Q: Under NEP 2020, which national mission ensures Foundational Literacy and Numeracy (FLN) for all children up to Grade 3, and which national assessment centre promotes competency-based 'Holistic Progress Cards' (360-degree assessment)?
+A: NIPUN Bharat Mission (FLN) and PARAKH (National Assessment Centre)
+B: Swachh Bharat and ISRO
+C: Namami Gange and CPCB
+D: Mission Indradhanush and NABARD
+ANS: A
+EXP: Holistic Progress Cards combine teacher observation, self-assessment, peer feedback, and parent input across cognitive, affective, and psychomotor domains.
+---
+Q: A Class IV student insists, "Woollen sweaters generate their own heat to keep us warm in winter." Which hands-on discrepant event best corrects this misconception?
+A: Record room temperature on a thermometer, wrap the thermometer in a woollen sweater for 30 minutes, and show that the reading does not rise—proving wool traps body heat rather than producing heat
+B: Make the student write "Wool is an insulator" 20 times
+C: Scold the student for guessing wrongly
+D: Skip the topic until Class X
+ANS: A
+EXP: Direct observable evidence triggers cognitive dissonance that helps learners reconstruct scientifically accurate concepts.
+---
+Q: To help primary pupils understand why a solid iron nail sinks while a giant iron ship floats, which classroom activity is most effective?
+A: Give students two identical pieces of aluminium foil or clay—roll one into a tight solid ball (sinks) and shape the other into a hollow boat (floats)
+B: Make them memorise Archimedes' mathematical formula word for word
+C: Only draw a ship on the blackboard
+D: Tell them ships float because of magic
+ANS: A
+EXP: Manipulating the same mass into different shapes makes volume displacement and buoyancy concrete for 8–10-year-olds.
+---
+Q: During a Class III lesson on animals, a student says, "My grandmother says a black cat crossing the road brings bad luck." What is the most pedagogically sound response?
+A: Listen respectfully without mocking the grandmother, and guide the class through gentle questioning and everyday evidence to see that cats are ordinary harmless animals unrelated to luck
+B: Call the child's family superstitious and foolish
+C: Agree that black cats bring bad luck
+D: Tell the child to stop speaking in class
+ANS: A
+EXP: Cultivating scientific temper while preserving respect for family elders is a hallmark of sensitive primary teaching.
+---
+Q: What is the pedagogical benefit of pausing silently for 3 to 5 seconds ('Wait Time'—Mary Budd Rowe) after posing a thoughtful EVS question?
+A: More students raise hands, answers become deeper and better reasoned, and slower thinkers get fair processing time
+B: It wastes valuable teaching minutes
+C: It intimidates the class
+D: It stops students from thinking
+ANS: A
+EXP: Following up a student's answer with "How did you arrive at that idea?" is 'Probing Questioning', which deepens justification skills.
+---
+Q: In the 'Jigsaw' cooperative learning method (Elliot Aronson) applied to an EVS unit on 'Four Seasons of India', how do students learn?
+A: Each member of a home group studies one season in an 'Expert Group' with peers from other teams, then returns to teach their home group
+B: Every student memorises all four seasons silently alone
+C: Only the teacher lectures about all four seasons
+D: Groups compete by hiding their notes
+ANS: A
+EXP: Other active EVS strategies include 'K-W-L Charts' (Know–Want to know–Learned), 'Gallery Walks' (peer poster review), 'Puppetry', and 'Art-Integrated Learning'.
+---
+Q: Why is preparing a two-dimensional 'Blueprint' (Table of Specifications) essential before drafting an EVS question paper?
+A: It ensures balanced coverage across chapters, cognitive levels (knowledge, understanding, application, HOTS), and question types, guaranteeing Content Validity
+B: It makes the exam paper longer
+C: It allows teachers to copy old papers
+D: It eliminates the need for marking
+ANS: A
+EXP: In item analysis, an MCQ with ~50% difficulty (facility) value achieves the highest discrimination power between high and low achievers.
+---
+Q: Which teacher feedback comment on a student's Water Cycle drawing is the best example of constructive formative feedback?
+A: "You drew evaporation and cloud formation very clearly! Adding arrows showing how rainwater flows back into rivers and underground soil will make your cycle complete."
+B: "Very poor work, study harder."
+C: Just writing "Good" with no detail
+D: Crossing out the whole page in red ink
+ANS: A
+EXP: Specific, encouraging, actionable feedback tells learners what they did well and exactly how to improve next.
+---
+Q: In the 'TPACK' framework (Mishra & Koehler) for modern EVS classrooms, effective digital teaching requires integrating which three knowledge domains?
+A: Technological Knowledge, Pedagogical Knowledge, and Content Knowledge
+B: Only hardware repair, typing, and printing
+C: Only history, economics, and law
+D: Only English, music, and sports
+ANS: A
+EXP: In rural schools with limited internet, teachers can still leverage ICT effectively using pre-downloaded offline DIKSHA QR videos, audio stories, and portable speakers, while following 'Pre–During–Post Viewing' discussion steps and ensuring Cyber Safety.
+---
+Q: What is the difference between 'Equality' and 'Equity' in an inclusive primary EVS classroom?
+A: Equality gives everyone the exact same resource regardless of need; Equity provides tailored additional support (like large-print worksheets or extra scaffolding) so every child has a fair chance to succeed
+B: Equity means ignoring struggling learners
+C: Equality means teaching only toppers
+D: Both words mean identical seating rows
+ANS: A
+EXP: Combined with 'Citizen Science' (e.g., Campus Bird Count), 'Ecocentric' ethics (respecting all life forms), and community/parental involvement, equitable EVS builds compassionate, scientifically literate global citizens.
+---
