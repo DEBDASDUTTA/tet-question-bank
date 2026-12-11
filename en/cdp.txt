@@ -390,14 +390,6 @@ D: Raymont
 ANS: B
 EXP: Greek philosopher Plato outlined his vision of an ideal state and education system in his famous work 'Republic'.
 ---
-Q: Who is the propounder of the Classical Conditioning theory?
-A: Skinner
-B: Kohler
-C: Pavlov
-D: Thorndike
-ANS: C
-EXP: Russian physiologist Ivan Pavlov formulated the Classical Conditioning theory through experiments on salivation in dogs.
----
 Q: Who is the propounder of the Operant Conditioning theory?
 A: Skinner
 B: Kohler
@@ -15646,14 +15638,6 @@ D: They set no goals at all
 ANS: A
 EXP: The drive to achieve goals and enhance competence is a sign of high achievement motivation.
 ---
-Q: When is the 'Discussion Method' of teaching most effective?
-A: When learners get the opportunity to share their opinions and arguments in an open and respectful environment
-B: When only one person speaks unilaterally
-C: When asking questions is prohibited
-D: When there is no specific topic
-ANS: A
-EXP: Mutual respect and dialogue make a discussion fruitful.
----
 Q: Which capability of learners does the 'Problem-Solving Method' of teaching enhance?
 A: The ability to analyze real or meaningful problems and find solutions using reasoning
 B: The tendency to merely depend on others
@@ -15934,4 +15918,3 @@ D: Pushing them solely into competition
 ANS: A
 EXP: The true fulfillment of education lies in holistic development and the cultivation of human values.
 ---
-
